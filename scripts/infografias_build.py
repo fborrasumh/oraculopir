@@ -221,7 +221,11 @@ sangre posicion centro minima maximo minimo maxima primaria secundaria terciaria
 ausencia presencia capacidad cantidad numero tiempo valor valores escaso continua continuo diaria diario temprana progresiva calidad relacion comunicacion trabajo ambiente entorno elementos conocimiento contacto sirve incluir
 simple multiple directa directo indirecta propio propia espanola espana nacional autonoma comunidad manual aplicar aplica define mide incluye produce exige permite indica requiere depende central local activa activo mantener
 desarrollo refuerzo situacion situaciones hospital domicilio tejido color aparece rapida rapido lenta lento organos organo apoyo seguridad adecuada especial especiales basica basicas basico basicos llamada segura seguro cerca
-mejora reduce retirar revisar buscar iniciar elegir ayuda nuevo nueva nuevos altos bajos debajo encima lateral abierta cerrada libre ideal union mixta mixto igual menudo hechos lugar parte partes orden plazo comun comunes'''.split())
+mejora reduce retirar revisar buscar iniciar elegir ayuda nuevo nueva nuevos altos bajos debajo encima lateral abierta cerrada libre ideal union mixta mixto igual menudo hechos lugar parte partes orden plazo comun comunes
+falso falsos falsa doble vacia vacio puerta punto palabra alternativa componente modelos terapias estados avance exceso curso minuto historia
+falla fallo hecho ultimo desaparece medio primeros cuadrado autor unidas previa conserva acerca inhibe cuadros quita mejores basada decirse objeto largo
+pares manos percibido establecido inversion comprende modera irregulares positivo positivos resistentes impide explicacion condiciones graduales lugares
+publico programacion superior semana ideas razon acuerdo rechaza regula pruebas recomendacion chicas dorsal estable breve medico conexion global compartido'''.split())
 def terminos(s):
     p = re.findall(r'[a-z0-9ñ]+', norm(s))
     u = {x for x in p if len(x) >= 5 and x not in GEN and not x[0].isdigit()}

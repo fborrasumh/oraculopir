@@ -73,6 +73,46 @@
    "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
    "revisada": false,
    "aviso": ""
+  },
+  "2012-001": {
+   "estado": "discutible",
+   "nota": "Los metaanálisis desde Barrick y Mount (1991) señalan la responsabilidad o tesón como el predictor de personalidad más constante del rendimiento laboral, no el neuroticismo.",
+   "opcion_actual": 3,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2024-043": {
+   "estado": "discutible",
+   "nota": "La proporción exacta de 3:1 procede de un modelo matemático refutado en 2013 (Brown, Sokal y Friedman) y retirado en parte por la revista. La pregunta solo pide lo que postulaban los autores.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2011-001": {
+   "estado": "discutible",
+   "nota": "El enfoque idiográfico se define habitualmente por el estudio intensivo del individuo. La estadística de grupos es propia del enfoque nomotético.",
+   "opcion_actual": 2,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2021-071": {
+   "estado": "discutible",
+   "nota": "Los términos depresión anaclítica e introyectiva son de Sidney Blatt, no de Bowlby. La descripción de la respuesta oficial sí corresponde a la depresión introyectiva.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2013-094": {
+   "estado": "discutible",
+   "nota": "La existencia de una personalidad propensa al cáncer no se ha confirmado en estudios prospectivos posteriores. La pregunta describe un modelo histórico.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
   }
  }
 }

@@ -45,6 +45,9 @@ Qué asignaturas caerán en el PIR 2027 (sábado 23 de enero de 2027), estimado 
 11. **Avisar de un error** desde cada pregunta: abre una incidencia de GitHub ya rellenada.
 12. **Instalable y sin conexión** (manifest + service worker): una vez abierta, funciona sin internet.
 13. **Página «Cómo se valida»**, con el cotejo de cada examen frente a lo publicado.
+14. **Temario deducido de los exámenes** ([`temario/`](https://fborrasumh.github.io/oraculopir/temario/)): 210 temas en 16 asignaturas, con 2.774 hechos que citan las preguntas oficiales de las que salen, desarrollo, novedades con su fuente y 1.179 tarjetas de repaso. El mapa interactivo muestra el peso y la tendencia de cada tema. Está redactado con IA, sin revisión de un especialista.
+15. **Infografías por tema** ([`infografias/`](https://fborrasumh.github.io/oraculopir/infografias/)): 210 mapas de relaciones, uno por tema, con buscador, conexiones entre temas y [PDF completo](https://fborrasumh.github.io/oraculopir/infografias/infografias_oraculopir.pdf). Un punto marca las relaciones que ya se han preguntado. Están redactadas con IA a partir del temario: hay que contrastarlas antes de usarlas en la práctica.
+16. **OráculoPIR en una página** ([`flyer/`](https://fborrasumh.github.io/oraculopir/flyer/)): resumen imprimible, con imagen y PDF.
 
 ## Lo que no hace (límites reales)
 
