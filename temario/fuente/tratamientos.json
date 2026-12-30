@@ -1,0 +1,5600 @@
+{
+ "asig": "tratamientos",
+ "temas": [
+  {
+   "id": "tratamientos-01",
+   "nombre": "Reforzamiento, extinción y moldeamiento",
+   "resumen": "Técnicas operantes básicas. Se pide reconocerlas en ejemplos cotidianos.",
+   "hechos": [
+    {
+     "texto": "El moldeamiento refuerza aproximaciones sucesivas cuando la respuesta aún no existe.",
+     "preguntas": [
+      "2013-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El moldeamiento combina reforzamiento y extinción sucesivos.",
+     "preguntas": [
+      "2014-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el encadenamiento hacia atrás se enseña primero el último paso.",
+     "preguntas": [
+      "2010-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reforzar que el alumno escriba, para que no se levante, es reforzamiento diferencial de conductas incompatibles.",
+     "preguntas": [
+      "2009-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reforzar cada recreo sin peleas es reforzamiento diferencial de otras conductas.",
+     "preguntas": [
+      "2017-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reforzamiento diferencial de otras conductas sirve para reducir o eliminar conductas.",
+     "preguntas": [
+      "2015-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un reforzador pierde valor por saciación si se repite demasiado.",
+     "preguntas": [
+      "2009-094",
+      "2013-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La extinción conviene combinarla con reforzamiento positivo.",
+     "preguntas": [
+      "2011-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El castigo paterno se perpetúa porque los padres reciben refuerzo negativo: cesa la conducta molesta.",
+     "preguntas": [
+      "2021-042"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de reforzamiento diferencial",
+     "puntos": [
+      "De otras conductas (omisión): se refuerza la ausencia de la conducta durante un tiempo.",
+      "De conductas incompatibles: la conducta reforzada no puede darse a la vez.",
+      "De tasas bajas: se refuerza que la conducta sea menos frecuente."
+     ]
+    },
+    {
+     "titulo": "Extinción",
+     "puntos": [
+      "Al principio puede aumentar la conducta: es el estallido de extinción.",
+      "Después puede reaparecer: es la recuperación espontánea."
+     ]
+    },
+    {
+     "titulo": "Encadenamiento",
+     "puntos": [
+      "Hacia delante, hacia atrás o de tarea completa."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Reforzar aproximaciones sucesivas",
+     "r": "Moldeamiento"
+    },
+    {
+     "p": "Enseñar primero el último eslabón",
+     "r": "Encadenamiento hacia atrás"
+    },
+    {
+     "p": "Reforzar la ausencia de peleas en el recreo",
+     "r": "Reforzamiento diferencial de otras conductas"
+    },
+    {
+     "p": "Pérdida de valor de un reforzador por repetición",
+     "r": "Saciación"
+    },
+    {
+     "p": "¿Qué refuerzo mantiene el castigo de los padres?",
+     "r": "El refuerzo negativo"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-02",
+   "nombre": "Castigo, tiempo fuera, fichas y contratos",
+   "resumen": "Clasificar bien es la clave: el tiempo fuera y el coste de respuesta son castigo negativo.",
+   "hechos": [
+    {
+     "texto": "El tiempo fuera es una técnica de castigo negativo.",
+     "preguntas": [
+      "2011-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coste de respuesta es una modalidad de castigo negativo.",
+     "preguntas": [
+      "2012-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un recargo por impago es coste de respuesta.",
+     "preguntas": [
+      "2013-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiempo fuera retira a la persona de las condiciones que permiten obtener refuerzo.",
+     "preguntas": [
+      "2012-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el tiempo fuera de exclusión, la persona sigue en el lugar pero no puede ver a los demás.",
+     "preguntas": [
+      "2009-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El criterio habitual del tiempo fuera es un minuto por año de edad.",
+     "preguntas": [
+      "2010-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hacer que el niño limpie lo que ha tirado es sobrecorrección.",
+     "preguntas": [
+      "2017-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sobrecorrección educa y ofrece un modelo positivo a quien observa.",
+     "preguntas": [
+      "2010-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fase de muestreo convierte la ficha en un reforzador generalizado.",
+     "preguntas": [
+      "2011-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los reforzadores de apoyo son los que se compran con las fichas.",
+     "preguntas": [
+      "2012-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La economía de fichas se desvanece al alargar el tiempo entre la entrega y el canje.",
+     "preguntas": [
+      "2021-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No es habitual retirar la economía de fichas cambiando las fichas por dinero.",
+     "preguntas": [
+      "2009-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiempo fuera de gasto de fichas penaliza sin provocar la agresividad de la multa.",
+     "preguntas": [
+      "2010-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El contrato conductual es un acuerdo escrito.",
+     "preguntas": [
+      "2012-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El contrato no necesita implicar a otras personas además del terapeuta.",
+     "preguntas": [
+      "2009-092"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Castigo",
+     "puntos": [
+      "Positivo: aparece algo aversivo. Negativo: se pierde algo agradable."
+     ]
+    },
+    {
+     "titulo": "Tiempo fuera",
+     "puntos": [
+      "De observación: ve la actividad, pero no participa.",
+      "De exclusión: está en la sala, sin ver la actividad.",
+      "De aislamiento: sale a otro lugar."
+     ]
+    },
+    {
+     "titulo": "Fases de la economía de fichas",
+     "puntos": [
+      "Muestreo, aplicación y desvanecimiento."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué tipo de castigo es el coste de respuesta?",
+     "r": "Castigo negativo"
+    },
+    {
+     "p": "Tiempo fuera en la misma sala sin ver a los demás",
+     "r": "De exclusión"
+    },
+    {
+     "p": "Fase que da valor a la ficha",
+     "r": "El muestreo"
+    },
+    {
+     "p": "¿Cómo se desvanece una economía de fichas?",
+     "r": "Alargando el tiempo entre ficha y canje"
+    },
+    {
+     "p": "Forma del contrato conductual",
+     "r": "Escrito"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-03",
+   "nombre": "Técnicas aversivas y encubiertas",
+   "resumen": "Cautela y la sensibilización encubierta concentran las preguntas.",
+   "hechos": [
+    {
+     "texto": "Cautela desarrolló la sensibilización encubierta.",
+     "preguntas": [
+      "2010-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sensibilización encubierta asocia en la imaginación la conducta con algo aversivo, como la náusea.",
+     "preguntas": [
+      "2011-106",
+      "2013-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Su objetivo es crear aversión a un estímulo que antes atraía.",
+     "preguntas": [
+      "2015-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si se añade un estímulo real, como un olor repelente, es sensibilización encubierta asistida.",
+     "preguntas": [
+      "2009-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El supuesto de interacción afirma que lo encubierto influye en lo manifiesto, y al revés.",
+     "preguntas": [
+      "2009-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mayoría de las técnicas encubiertas son operantes.",
+     "preguntas": [
+      "2012-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Practicar una operación en la imaginación es ensayo encubierto.",
+     "preguntas": [
+      "2012-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Imaginarse diciendo «puedo hacerlo» ante lo temido es aserción encubierta.",
+     "preguntas": [
+      "2010-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La detención del pensamiento se aplica en cuanto surge la idea intrusa.",
+     "preguntas": [
+      "2009-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bloqueo facial es una técnica aversiva.",
+     "preguntas": [
+      "2012-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La técnica de la tortuga no es un procedimiento aversivo.",
+     "preguntas": [
+      "2011-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los antecedentes de las técnicas aversivas son de los años 20 y 30.",
+     "preguntas": [
+      "2009-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Max fue de los primeros en aplicar técnicas aversivas a un paciente homosexual.",
+     "preguntas": [
+      "2009-119"
+     ],
+     "nota": "Dato histórico. La homosexualidad no es un trastorno y las llamadas terapias de conversión carecen de aval y son dañinas."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Supuestos de Cautela",
+     "puntos": [
+      "Homogeneidad: lo encubierto sigue las mismas leyes que lo manifiesto.",
+      "Interacción: ambos se influyen.",
+      "Aprendizaje: ambos se aprenden igual."
+     ]
+    },
+    {
+     "titulo": "Técnicas encubiertas",
+     "puntos": [
+      "Reforzamiento positivo y negativo, extinción, coste de respuesta, modelado y sensibilización."
+     ]
+    },
+    {
+     "titulo": "Uso actual",
+     "puntos": [
+      "Las técnicas aversivas son el último recurso y exigen consentimiento."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autor de la sensibilización encubierta",
+     "r": "Cautela"
+    },
+    {
+     "p": "Supuesto por el que lo encubierto y lo manifiesto se influyen",
+     "r": "Interacción"
+    },
+    {
+     "p": "Asociar en la imaginación un placer con náusea",
+     "r": "Sensibilización encubierta"
+    },
+    {
+     "p": "Base de la mayoría de técnicas encubiertas",
+     "r": "Operante"
+    },
+    {
+     "p": "¿Cuándo se aplica la detención del pensamiento?",
+     "r": "En cuanto aparece la idea"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-04",
+   "nombre": "Autocontrol y control de estímulos",
+   "resumen": "Kanfer, y sobre todo reconocer el control de estímulos en ejemplos.",
+   "hechos": [
+    {
+     "texto": "El autocontrol usa estrategias propias para cambiar una respuesta de consecuencias dañinas.",
+     "preguntas": [
+      "2013-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las técnicas de autocontrol se dividen en control estimular y programación conductual.",
+     "preguntas": [
+      "2013-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El control de estímulos modifica el entorno para cambiar la probabilidad de una respuesta.",
+     "preguntas": [
+      "2013-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Apartar la botella, quitar los ceniceros o dejar en casa las tarjetas elimina estímulos discriminativos.",
+     "preguntas": [
+      "2010-108",
+      "2011-131",
+      "2013-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cortar la cadena en sus primeros eslabones aumenta el éxito.",
+     "preguntas": [
+      "2010-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mischel aportó el concepto de demora de la gratificación.",
+     "preguntas": [
+      "2010-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de Kanfer tiene tres fases: autoobservación, autoevaluación y autorreforzamiento.",
+     "preguntas": [
+      "2023-154"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Control estimular",
+     "puntos": [
+      "Elimina, reduce o cambia los estímulos que provocan la conducta.",
+      "También crea señales para la conducta deseada."
+     ]
+    },
+    {
+     "titulo": "Programación conductual",
+     "puntos": [
+      "La persona controla las consecuencias: autorrefuerzo, autocastigo y autocontrato."
+     ]
+    },
+    {
+     "titulo": "Demora de la gratificación",
+     "puntos": [
+      "Consiste en renunciar a un premio pequeño inmediato por otro mayor posterior."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tres fases del modelo de Kanfer",
+     "r": "Autoobservación, autoevaluación y autorreforzamiento"
+    },
+    {
+     "p": "Quitar los ceniceros de casa",
+     "r": "Control de estímulos"
+    },
+    {
+     "p": "Dos grupos de técnicas de autocontrol",
+     "r": "Control estimular y programación conductual"
+    },
+    {
+     "p": "Autor de la demora de la gratificación",
+     "r": "Mischel"
+    },
+    {
+     "p": "¿Dónde conviene cortar la cadena de conducta?",
+     "r": "En los primeros eslabones"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-05",
+   "nombre": "Modelado y habilidades sociales",
+   "resumen": "Efectos y tipos de modelado, componentes del entrenamiento y técnicas asertivas.",
+   "hechos": [
+    {
+     "texto": "En el modelado, la conducta de una persona sirve de estímulo para generar otras parecidas.",
+     "preguntas": [
+      "2012-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelado produce adquisición, inhibición, desinhibición y facilitación.",
+     "preguntas": [
+      "2009-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las fobias, el modelado actúa por desinhibición.",
+     "preguntas": [
+      "2011-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelado simbólico se hace con vídeo, audio u otro soporte.",
+     "preguntas": [
+      "2009-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelado negativo enseña una conducta no deseable, como la violencia.",
+     "preguntas": [
+      "2009-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelado múltiple favorece la generalización.",
+     "preguntas": [
+      "2011-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de afrontamiento es más eficaz que el de dominio en las fobias.",
+     "preguntas": [
+      "2012-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el modelado pasivo, la persona observa sin reproducir la conducta en la sesión.",
+     "preguntas": [
+      "2014-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelado participante suma exposición, modelo, ayudas, ensayo y desensibilización en vivo.",
+     "preguntas": [
+      "2016-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fobia social, el modelo debe ser un poco más competente que la persona e ir mejorando.",
+     "preguntas": [
+      "2015-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ensayo de conducta es un componente básico del entrenamiento en habilidades sociales.",
+     "preguntas": [
+      "2015-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reestructuración cognitiva no es uno de los cinco componentes básicos.",
+     "preguntas": [
+      "2016-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de ansiedad condicionada o de cogniciones inadecuadas explica que la persona tiene la habilidad, pero algo la inhibe.",
+     "preguntas": [
+      "2009-083",
+      "2010-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ajustar el volumen y el tono pertenece al componente paralingüístico.",
+     "preguntas": [
+      "2010-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El disco rayado repite la propia postura: «sí, pero…».",
+     "preguntas": [
+      "2012-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La técnica del sándwich pone una frase positiva antes y después de una negativa.",
+     "preguntas": [
+      "2011-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aserción negativa defiende los propios derechos e intereses.",
+     "preguntas": [
+      "2012-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aserción positiva expresa afecto, aprobación y alabanza.",
+     "preguntas": [
+      "2014-133"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Componentes básicos del entrenamiento",
+     "puntos": [
+      "Instrucciones, modelado, ensayo de conducta, retroalimentación y reforzamiento.",
+      "Las tareas para casa buscan la generalización."
+     ]
+    },
+    {
+     "titulo": "Modelos explicativos",
+     "puntos": [
+      "Déficit de habilidades: no se aprendieron.",
+      "Ansiedad condicionada: la ansiedad las bloquea.",
+      "Cognitivo: las bloquean ideas negativas.",
+      "Percepción social: se leen mal las señales."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Cuatro efectos del modelado",
+     "r": "Adquisición, inhibición, desinhibición y facilitación"
+    },
+    {
+     "p": "Modelo más eficaz en las fobias",
+     "r": "El de afrontamiento"
+    },
+    {
+     "p": "«Sí, pero…» repetido",
+     "r": "Disco rayado"
+    },
+    {
+     "p": "Crítica entre dos frases positivas",
+     "r": "Técnica del sándwich"
+    },
+    {
+     "p": "¿Qué mejora el modelado múltiple?",
+     "r": "La generalización"
+    },
+    {
+     "p": "Componentes básicos del entrenamiento en habilidades sociales",
+     "r": "Instrucciones, modelado, ensayo, retroalimentación y refuerzo"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-06",
+   "nombre": "Relajación, respiración y biofeedback",
+   "resumen": "Diferenciar Jacobson, Schultz y la relajación diferencial.",
+   "hechos": [
+    {
+     "texto": "La relajación diferencial tensa solo los músculos necesarios para una actividad.",
+     "preguntas": [
+      "2011-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es una variación de la relajación progresiva de Jacobson.",
+     "preguntas": [
+      "2012-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bernstein y Borkovec la gradúan por posición, actividad y lugar.",
+     "preguntas": [
+      "2009-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El entrenamiento autógeno induce calor y pesadez.",
+     "preguntas": [
+      "2010-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ciclo superior del entrenamiento autógeno se centra en las funciones mentales.",
+     "preguntas": [
+      "2011-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dirigir los ojos al centro de la frente y hacer surgir un color es del entrenamiento autógeno.",
+     "preguntas": [
+      "2021-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si aparecen calambres, hay que tensar menos y durante menos tiempo.",
+     "preguntas": [
+      "2010-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la persona se duerme al practicar, debe hacerlo a otra hora.",
+     "preguntas": [
+      "2009-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La respiración diafragmática es la más indicada para bajar la activación.",
+     "preguntas": [
+      "2011-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el pánico conviene inspirar brevemente y espirar de forma prolongada.",
+     "preguntas": [
+      "2009-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El biofeedback de temperatura ha sido el más efectivo en la migraña.",
+     "preguntas": [
+      "2011-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estímulo vibrotáctil es la señal menos usada en el biofeedback.",
+     "preguntas": [
+      "2010-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pletismógrafo informa del tamaño del pene.",
+     "preguntas": [
+      "2010-115"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Entrenamiento autógeno (Schultz)",
+     "puntos": [
+      "Ciclo inferior: pesadez, calor, corazón, respiración, abdomen y frente fresca.",
+      "Ciclo superior: imágenes y colores."
+     ]
+    },
+    {
+     "titulo": "Biofeedback",
+     "puntos": [
+      "Electromiográfico: cefalea tensional.",
+      "Temperatura periférica: migraña y enfermedad de Raynaud."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autor del entrenamiento autógeno",
+     "r": "Schultz"
+    },
+    {
+     "p": "Sensaciones del entrenamiento autógeno",
+     "r": "Calor y pesadez"
+    },
+    {
+     "p": "Relajar los músculos que no se usan en una actividad",
+     "r": "Relajación diferencial"
+    },
+    {
+     "p": "Biofeedback más efectivo en la migraña",
+     "r": "El de temperatura"
+    },
+    {
+     "p": "Respiración indicada en la activación excesiva",
+     "r": "La diafragmática"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-07",
+   "nombre": "Desensibilización, implosión e inundación",
+   "resumen": "Quién propuso cada una y cómo se explica su eficacia.",
+   "hechos": [
+    {
+     "texto": "Wolpe explicó la desensibilización sistemática por condicionamiento clásico.",
+     "preguntas": [
+      "2015-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las investigaciones muestran que ni la relajación ni el orden de las escenas son indispensables.",
+     "preguntas": [
+      "2010-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lader y Mathews la explican por habituación.",
+     "preguntas": [
+      "2009-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Watts propone una habituación dual: sensibilización y habituación a la vez.",
+     "preguntas": [
+      "2023-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La desensibilización por contacto es una modalidad de modelado participante.",
+     "preguntas": [
+      "2011-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La desensibilización enriquecida añade estimulación física.",
+     "preguntas": [
+      "2021-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La EMDR es la variación de la desensibilización que incluye pensamientos positivos.",
+     "preguntas": [
+      "2011-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las escenificaciones emotivas, el juego genera las emociones que inhiben la ansiedad.",
+     "preguntas": [
+      "2011-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las escenificaciones emotivas, el estímulo se presenta en vivo.",
+     "preguntas": [
+      "2012-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La implosión, de Stampfl y Levis, solo usa la imaginación.",
+     "preguntas": [
+      "2009-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La implosión supone que los miedos simbólicos tienen un origen psicodinámico.",
+     "preguntas": [
+      "2009-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si un ítem de la implosión dispara la ansiedad y no baja, toca un contenido psicodinámico de origen.",
+     "preguntas": [
+      "2010-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La implosión impide cualquier respuesta de escape.",
+     "preguntas": [
+      "2023-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inundación en vivo suele ser más eficaz que la imaginada.",
+     "preguntas": [
+      "2009-102"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diferencias",
+     "puntos": [
+      "Desensibilización: gradual y con respuesta incompatible.",
+      "Inundación: intensidad alta desde el inicio, en vivo o en imaginación, con estímulos reales.",
+      "Implosión: intensidad alta, solo en imaginación, con contenido dinámico exagerado."
+     ]
+    },
+    {
+     "titulo": "Explicaciones de la desensibilización",
+     "puntos": [
+      "Inhibición recíproca, contracondicionamiento, habituación, extinción y expectativas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autor de la desensibilización sistemática",
+     "r": "Wolpe"
+    },
+    {
+     "p": "Autores de la implosión",
+     "r": "Stampfl y Levis"
+    },
+    {
+     "p": "¿Cómo se presentan los estímulos en la implosión?",
+     "r": "En imaginación"
+    },
+    {
+     "p": "Explicación de Lader y Mathews",
+     "r": "Habituación"
+    },
+    {
+     "p": "¿Es indispensable la relajación en la desensibilización?",
+     "r": "No"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-08",
+   "nombre": "Exposición y fobias específicas",
+   "resumen": "La técnica con más respaldo. Interesan los parámetros que la mejoran y la fobia a la sangre.",
+   "hechos": [
+    {
+     "texto": "La exposición es la intervención con más apoyo en las fobias.",
+     "preguntas": [
+      "2017-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exposición en vivo es la más eficaz en las fobias específicas, incluida la claustrofobia.",
+     "preguntas": [
+      "2009-153",
+      "2010-149",
+      "2012-125",
+      "2012-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lo más eficaz es la exposición en vivo con autoexposición.",
+     "preguntas": [
+      "2013-191",
+      "2023-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las sesiones largas son más eficaces que las breves.",
+     "preguntas": [
+      "2010-150",
+      "2013-159",
+      "2016-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exposición masiva da mejores resultados inmediatos que la espaciada.",
+     "preguntas": [
+      "2015-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ritmo de la exposición depende de la preferencia del paciente y no afecta a su eficacia.",
+     "preguntas": [
+      "2016-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la situación dura poco, como un ascensor, se repite de forma sistemática.",
+     "preguntas": [
+      "2012-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Durante la exposición hay que evitar la distracción.",
+     "preguntas": [
+      "2012-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mejorar tras las primeras exposiciones predice el éxito a largo plazo.",
+     "preguntas": [
+      "2015-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Exponerse en varios contextos reduce el efecto de renovación.",
+     "preguntas": [
+      "2025-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las técnicas cognitivas solo parecen sumar en la claustrofobia y en la fobia a las alturas.",
+     "preguntas": [
+      "2015-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelado participante se añade cuando hay que enseñar habilidades.",
+     "preguntas": [
+      "2013-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la persona teme sus sensaciones físicas, se añade exposición interoceptiva.",
+     "preguntas": [
+      "2012-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La D-cicloserina puede aumentar la eficacia de la exposición.",
+     "preguntas": [
+      "2014-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fobia a la sangre se añade tensión muscular aplicada, de Öst y Sterner.",
+     "preguntas": [
+      "2009-147",
+      "2011-182",
+      "2012-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tensión aplicada previene el desmayo al reducir los síntomas vasovagales.",
+     "preguntas": [
+      "2010-148",
+      "2011-145",
+      "2015-201",
+      "2023-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La posición de Trendelenburg ayuda a prevenir el desmayo.",
+     "preguntas": [
+      "2017-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La realidad virtual se ha aplicado sobre todo en los trastornos de ansiedad.",
+     "preguntas": [
+      "2012-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La realidad virtual es útil en la fobia a volar, por la dificultad de acceso al estímulo.",
+     "preguntas": [
+      "2012-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La realidad virtual es una exposición simbólica en un entorno que construye el terapeuta.",
+     "preguntas": [
+      "2014-115",
+      "2016-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las fobias a animales, la exposición virtual puede ahorrar tiempo y dinero.",
+     "preguntas": [
+      "2009-109"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Por qué funciona",
+     "puntos": [
+      "Habituación, extinción y cambio de expectativas.",
+      "El modelo de aprendizaje inhibitorio crea una asociación nueva de seguridad; la antigua no se borra."
+     ]
+    },
+    {
+     "titulo": "Fobia a la sangre",
+     "puntos": [
+      "Tiene una respuesta bifásica: sube y luego baja la presión arterial.",
+      "Por eso se tensa y no se relaja."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tratamiento de elección en las fobias específicas",
+     "r": "Exposición en vivo"
+    },
+    {
+     "p": "¿Qué se añade en la fobia a la sangre?",
+     "r": "Tensión muscular aplicada"
+    },
+    {
+     "p": "¿Qué previene la tensión aplicada?",
+     "r": "El desmayo"
+    },
+    {
+     "p": "¿Sesiones largas o breves de exposición?",
+     "r": "Largas"
+    },
+    {
+     "p": "¿Cómo se reduce el efecto de renovación?",
+     "r": "Con exposición en varios contextos"
+    },
+    {
+     "p": "Fobia en la que la realidad virtual es especialmente útil",
+     "r": "La fobia a volar"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-09",
+   "nombre": "Terapia cognitiva: conceptos y técnicas",
+   "resumen": "Errores cognitivos, flecha descendente y registro de pensamientos.",
+   "hechos": [
+    {
+     "texto": "Los pensamientos automáticos son productos cognitivos.",
+     "preguntas": [
+      "2015-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pensamiento dicotómico evalúa con categorías extremas.",
+     "preguntas": [
+      "2010-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las escalas de 0 a 10 sirven para corregir el pensamiento dicotómico.",
+     "preguntas": [
+      "2009-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inferencia arbitraria saca conclusiones sin datos.",
+     "preguntas": [
+      "2011-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La personalización atribuye a uno mismo hechos externos sin base.",
+     "preguntas": [
+      "2017-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Si no tiene pareja, nunca será feliz» es una generalización excesiva.",
+     "preguntas": [
+      "2013-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La flecha descendente identifica supuestos, creencias y esquemas.",
+     "preguntas": [
+      "2014-128",
+      "2015-136",
+      "2016-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El registro diario de pensamientos disfuncionales enseña a captar los pensamientos automáticos.",
+     "preguntas": [
+      "2009-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prueba de realidad usa una tarea conductual para cambiar una distorsión.",
+     "preguntas": [
+      "2012-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reatribución es una técnica de tipo cognitivo.",
+     "preguntas": [
+      "2024-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las creencias se cuestionan con empirismo colaborador, no enumerando las razones que las invalidan.",
+     "preguntas": [
+      "2015-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fracaso con casos difíciles suele venir de una conceptualización incompleta.",
+     "preguntas": [
+      "2025-024"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Niveles de Beck",
+     "puntos": [
+      "Productos: pensamientos automáticos e imágenes.",
+      "Procesos: errores o distorsiones.",
+      "Estructuras: esquemas y creencias nucleares."
+     ]
+    },
+    {
+     "titulo": "Otros errores",
+     "puntos": [
+      "Abstracción selectiva: fijarse en un detalle.",
+      "Magnificación y minimización: exagerar lo malo y restar valor a lo bueno."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué busca la flecha descendente?",
+     "r": "Supuestos y esquemas"
+    },
+    {
+     "p": "Sacar conclusiones sin datos",
+     "r": "Inferencia arbitraria"
+    },
+    {
+     "p": "Culparse de hechos externos",
+     "r": "Personalización"
+    },
+    {
+     "p": "Verlo todo en extremos",
+     "r": "Pensamiento dicotómico"
+    },
+    {
+     "p": "Los pensamientos automáticos, ¿producto o estructura?",
+     "r": "Producto"
+    },
+    {
+     "p": "Estilo de la relación en la terapia de Beck",
+     "r": "Empirismo colaborador"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-10",
+   "nombre": "Solución de problemas, inoculación de estrés y autoinstrucciones",
+   "resumen": "Fases y autores. La generación de alternativas ha caído en seis exámenes.",
+   "hechos": [
+    {
+     "texto": "En la generación de alternativas rigen cantidad, variedad y aplazamiento del juicio.",
+     "preguntas": [
+      "2010-103",
+      "2013-183",
+      "2014-113",
+      "2015-145",
+      "2016-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tormenta de ideas se usa en la generación de alternativas.",
+     "preguntas": [
+      "2011-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "D'Zurilla y Nezu describen un estilo racional y dos negativos: evitativo e impulsivo-descuidado.",
+     "preguntas": [
+      "2021-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mahoney propuso un modelo en el que el paciente es un «científico personal».",
+     "preguntas": [
+      "2010-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inoculación de estrés se apoya en el estrés de Lazarus y el afrontamiento de Murphy.",
+     "preguntas": [
+      "2010-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Jaremko sistematizó la fase educativa de la inoculación de estrés.",
+     "preguntas": [
+      "2010-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El entrenamiento en autoinstrucciones termina con autoinstrucciones encubiertas.",
+     "preguntas": [
+      "2014-112"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases de la solución de problemas",
+     "puntos": [
+      "Orientación al problema; definición; generación de alternativas; decisión; puesta en práctica y verificación."
+     ]
+    },
+    {
+     "titulo": "Fases de la inoculación de estrés",
+     "puntos": [
+      "Conceptualización o educativa; adquisición y ensayo de habilidades; aplicación."
+     ]
+    },
+    {
+     "titulo": "Autores",
+     "puntos": [
+      "Autoinstrucciones e inoculación de estrés: Meichenbaum."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Principios de la generación de alternativas",
+     "r": "Cantidad, variedad y aplazamiento del juicio"
+    },
+    {
+     "p": "Estilos negativos de solución de problemas",
+     "r": "Evitativo e impulsivo-descuidado"
+    },
+    {
+     "p": "Autor de la inoculación de estrés",
+     "r": "Meichenbaum"
+    },
+    {
+     "p": "Última fase de las autoinstrucciones",
+     "r": "Encubiertas"
+    },
+    {
+     "p": "Metáfora de Mahoney para el paciente",
+     "r": "Científico personal"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-11",
+   "nombre": "Pánico y agorafobia",
+   "resumen": "Barlow frente a Clark y la exposición interoceptiva.",
+   "hechos": [
+    {
+     "texto": "La exposición interoceptiva provoca sensaciones de pánico para reducir su temor y es propia del trastorno de pánico.",
+     "preguntas": [
+      "2012-129",
+      "2014-232",
+      "2016-133",
+      "2017-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El programa de Barlow da un papel central a la exposición interoceptiva.",
+     "preguntas": [
+      "2011-184",
+      "2017-142",
+      "2021-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Barlow y Clark tienen programas bien establecidos: Barlow subraya lo interoceptivo y Clark, lo cognitivo.",
+     "preguntas": [
+      "2013-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Provocar síntomas permite cuestionar las interpretaciones catastróficas.",
+     "preguntas": [
+      "2012-130",
+      "2015-197",
+      "2015-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La relajación aplicada de Öst es probablemente eficaz en el pánico.",
+     "preguntas": [
+      "2013-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El entrenamiento en respiración es el componente más cuestionado.",
+     "preguntas": [
+      "2014-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La respiración lenta regula la ansiedad, pero no debe convertirse en evitación.",
+     "preguntas": [
+      "2026-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La activación conductual no es frecuente en las terapias del pánico.",
+     "preguntas": [
+      "2015-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de Casey, Oei y Newcombe une interpretación catastrófica y autoeficacia.",
+     "preguntas": [
+      "2021-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia intensiva focalizada en las sensaciones enfrenta desde el inicio lo más temido.",
+     "preguntas": [
+      "2024-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Afrontando los síntomas físicos» no está en la fase de habilidades de afrontamiento del programa de Barlow.",
+     "preguntas": [
+      "2024-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para tratar el pánico en grupo, conviene que no haya otro trastorno que exija tratarse antes.",
+     "preguntas": [
+      "2026-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exposición en vivo es la más eficaz en la agorafobia.",
+     "preguntas": [
+      "2009-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La práctica programada es exposición en vivo con un coterapeuta no profesional, autorregistro y manual.",
+     "preguntas": [
+      "2011-166",
+      "2013-161",
+      "2014-154"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Componentes habituales",
+     "puntos": [
+      "Psicoeducación, reestructuración, exposición interoceptiva y exposición en vivo.",
+      "Ejercicios interoceptivos: hiperventilar, girar en una silla o correr en el sitio."
+     ]
+    },
+    {
+     "titulo": "Modelo de Clark",
+     "puntos": [
+      "Una sensación normal se interpreta como señal de catástrofe y se cierra un círculo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Técnica central del programa de Barlow",
+     "r": "La exposición interoceptiva"
+    },
+    {
+     "p": "¿Qué subraya Clark en el pánico?",
+     "r": "La interpretación catastrófica"
+    },
+    {
+     "p": "Componente del tratamiento más cuestionado",
+     "r": "El entrenamiento en respiración"
+    },
+    {
+     "p": "Exposición con un coterapeuta no profesional",
+     "r": "Práctica programada"
+    },
+    {
+     "p": "Tratamiento más eficaz de la evitación agorafóbica",
+     "r": "Exposición en vivo"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-12",
+   "nombre": "Ansiedad social",
+   "resumen": "Vídeo-feedback, conductas de seguridad y formato de grupo.",
+   "hechos": [
+    {
+     "texto": "La exposición en vivo es el componente esencial.",
+     "preguntas": [
+      "2011-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es la fobia más difícil de programar en vivo, porque las situaciones son variables e impredecibles.",
+     "preguntas": [
+      "2011-170",
+      "2016-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El vídeo-feedback corrige la imagen distorsionada de la propia ejecución.",
+     "preguntas": [
+      "2010-134",
+      "2013-163",
+      "2016-075",
+      "2021-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las conductas de seguridad impiden desconfirmar el temor.",
+     "preguntas": [
+      "2013-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El entrenamiento atencional dirige la atención hacia fuera y reduce la autoconciencia.",
+     "preguntas": [
+      "2014-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El procesamiento posterior al evento necesita intervención cognitiva específica en la ansiedad social.",
+     "preguntas": [
+      "2021-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tratamientos cognitivos reducen las expectativas de perder el control y las metas perfeccionistas.",
+     "preguntas": [
+      "2016-074",
+      "2017-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El programa de Heimberg es grupal: reestructuración cognitiva y exposición con ensayos.",
+     "preguntas": [
+      "2010-147",
+      "2014-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El protocolo de Clark y Wells no se aplica casi siempre en grupo.",
+     "preguntas": [
+      "2014-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El grupo es tan efectivo como el formato individual y más barato.",
+     "preguntas": [
+      "2013-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El propio grupo se considera terapéutico en la fobia social.",
+     "preguntas": [
+      "2010-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mejor predictor de resultado es cumplir las tareas de exposición entre sesiones.",
+     "preguntas": [
+      "2013-160",
+      "2015-193"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Modelo de Clark y Wells",
+     "puntos": [
+      "La atención se centra en uno mismo y crea una imagen negativa.",
+      "Las conductas de seguridad mantienen esa imagen."
+     ]
+    },
+    {
+     "titulo": "Vídeo-feedback",
+     "puntos": [
+      "La persona predice cómo se verá y luego compara con la grabación."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Técnica que corrige la autoimagen en la ansiedad social",
+     "r": "El vídeo-feedback"
+    },
+    {
+     "p": "Autor de la terapia de grupo de referencia",
+     "r": "Heimberg"
+    },
+    {
+     "p": "Predictor de buenos resultados",
+     "r": "Hacer la exposición entre sesiones"
+    },
+    {
+     "p": "¿Qué impiden las conductas de seguridad?",
+     "r": "Desconfirmar el temor"
+    },
+    {
+     "p": "Componente esencial del tratamiento",
+     "r": "La exposición en vivo"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-13",
+   "nombre": "Ansiedad generalizada",
+   "resumen": "Borkovec, Dugas, Wells y Barlow: qué técnica propone cada uno.",
+   "hechos": [
+    {
+     "texto": "Borkovec fue el primero en tratar de forma específica la preocupación.",
+     "preguntas": [
+      "2011-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Meichenbaum desarrolló las autoinstrucciones aplicadas a la ansiedad generalizada.",
+     "preguntas": [
+      "2011-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reevaluación de la preocupación corrige la idea de que preocuparse es útil.",
+     "preguntas": [
+      "2009-137",
+      "2010-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Descatastrofizar es suponer que lo peor ocurre y buscar soluciones realistas.",
+     "preguntas": [
+      "2013-168",
+      "2015-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dejar de llamar para comprobar que todos están bien es prevención de las conductas de preocupación.",
+     "preguntas": [
+      "2013-169",
+      "2016-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para Dugas y Ladouceur, las preocupaciones reales se tratan con solución de problemas y las improbables, con exposición funcional cognitiva.",
+     "preguntas": [
+      "2009-145",
+      "2015-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el problema es real pero inmodificable, la solución de problemas busca aceptarlo y manejar la emoción.",
+     "preguntas": [
+      "2012-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dugas y Robichaud incluyen la exposición a la incertidumbre.",
+     "preguntas": [
+      "2024-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia metacognitiva de Wells trata las creencias positivas y negativas sobre la preocupación.",
+     "preguntas": [
+      "2014-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La preocupación tipo 2 es preocuparse por la propia preocupación.",
+     "preguntas": [
+      "2017-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La preocupación tipo 1 se refiere a situaciones externas o internas no cognitivas.",
+     "preguntas": [
+      "2021-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para Wells, lo que mantiene el trastorno no es el contenido del pensamiento, sino cómo se responde a él.",
+     "preguntas": [
+      "2023-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clark y Beck incorporan el procesamiento elaborativo del presente, de Borkovec.",
+     "preguntas": [
+      "2021-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Newman destaca los problemas interpersonales en la ansiedad generalizada.",
+     "preguntas": [
+      "2024-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia cognitivo-conductual supera a las benzodiacepinas.",
+     "preguntas": [
+      "2017-137"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Modelos",
+     "puntos": [
+      "Borkovec: la preocupación evita imágenes y emociones.",
+      "Dugas: intolerancia a la incertidumbre.",
+      "Wells: metacreencias."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Preocuparse por preocuparse",
+     "r": "Preocupación tipo 2 (Wells)"
+    },
+    {
+     "p": "Modelo de intolerancia a la incertidumbre",
+     "r": "Dugas"
+    },
+    {
+     "p": "Técnica para las preocupaciones improbables",
+     "r": "Exposición funcional cognitiva"
+    },
+    {
+     "p": "Suponer lo peor y buscar soluciones",
+     "r": "Descatastrofización"
+    },
+    {
+     "p": "¿Quién inició el tratamiento específico de la preocupación?",
+     "r": "Borkovec"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-14",
+   "nombre": "Trastorno obsesivo-compulsivo",
+   "resumen": "Exposición con prevención de respuesta y lo que no hay que hacer: tranquilizar ni detener el pensamiento.",
+   "hechos": [
+    {
+     "texto": "La exposición con prevención de respuesta es un tratamiento validado y de los más útiles en el TOC.",
+     "preguntas": [
+      "2012-159",
+      "2016-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lo más eficaz es la exposición con prevención de respuesta, la terapia cognitiva y los fármacos serotoninérgicos.",
+     "preguntas": [
+      "2017-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La persona se expone a la obsesión sin neutralizarla, para que baje la ansiedad.",
+     "preguntas": [
+      "2016-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prevención de respuesta actúa sobre los rituales.",
+     "preguntas": [
+      "2011-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según Abramowitz, funciona porque añade información nueva y crea una relación inhibitoria.",
+     "preguntas": [
+      "2026-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hay pacientes que la rechazan por aversiva; en torno a un 25 % no se adhiere.",
+     "preguntas": [
+      "2015-203",
+      "2017-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El formato individual y el grupal tienen la misma eficacia.",
+     "preguntas": [
+      "2023-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exposición en casa se pide cuando ya ha funcionado en la sesión.",
+     "preguntas": [
+      "2012-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las obsesiones sin compulsión visible se exponen con una grabación de los pensamientos.",
+     "preguntas": [
+      "2010-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las obsesiones puras no es frecuente que la primera sesión sea muy eficaz.",
+     "preguntas": [
+      "2025-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Decirse «para, no pienses en eso» está contraindicado.",
+     "preguntas": [
+      "2012-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hay que identificar las neutralizaciones, como pensar en algo agradable.",
+     "preguntas": [
+      "2023-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El experimento del oso blanco muestra que suprimir un pensamiento lo aumenta.",
+     "preguntas": [
+      "2009-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ejercicio del gato blanco trabaja la importancia excesiva dada a los pensamientos.",
+     "preguntas": [
+      "2022-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El componente educativo normaliza las intrusiones.",
+     "preguntas": [
+      "2009-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia cognitiva cambia cómo se valoran las intrusiones, no su contenido.",
+     "preguntas": [
+      "2021-139",
+      "2022-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El objetivo es tratar las obsesiones como «ruido» y dejarlas ir.",
+     "preguntas": [
+      "2016-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La responsabilidad exagerada se trata con discusión cognitiva y experimentos.",
+     "preguntas": [
+      "2009-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los experimentos conductuales comprueban las predicciones catastrofistas.",
+     "preguntas": [
+      "2016-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las obsesiones autógenas importa cuestionar la fusión pensamiento-acción.",
+     "preguntas": [
+      "2017-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estilo recomendado es empirismo colaborador y descubrimiento guiado.",
+     "preguntas": [
+      "2016-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El terapeuta no debe ser fuente de reaseguración.",
+     "preguntas": [
+      "2017-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el paciente llama para pedir tranquilidad, se le pide que anote sus dudas y se revisan en sesión.",
+     "preguntas": [
+      "2012-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La elección entre exposición y terapia de aceptación depende del terapeuta y del paciente.",
+     "preguntas": [
+      "2025-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La psicocirugía se reserva para casos en los que todo ha fracasado.",
+     "preguntas": [
+      "2013-138"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Creencias que se trabajan",
+     "puntos": [
+      "Responsabilidad excesiva, control del pensamiento, sobrestimación de la amenaza, intolerancia a la incertidumbre y perfeccionismo.",
+      "Fusión pensamiento-acción: moral (pensarlo es tan malo como hacerlo) y de probabilidad (pensarlo lo hace más probable)."
+     ]
+    },
+    {
+     "titulo": "Tipos de obsesiones",
+     "puntos": [
+      "Autógenas: aparecen sin desencadenante claro y repugnan.",
+      "Reactivas: responden a un desencadenante, como la suciedad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tratamiento psicológico de elección del TOC",
+     "r": "Exposición con prevención de respuesta"
+    },
+    {
+     "p": "¿Qué demuestra el oso blanco?",
+     "r": "Que suprimir un pensamiento lo aumenta"
+    },
+    {
+     "p": "Instrucción contraindicada en el TOC",
+     "r": "«Para, no pienses en eso»"
+    },
+    {
+     "p": "Porcentaje aproximado que no se adhiere",
+     "r": "25 %"
+    },
+    {
+     "p": "¿Qué debe evitar el terapeuta ante las dudas?",
+     "r": "Dar reaseguración"
+    },
+    {
+     "p": "Pensarlo es tan malo como hacerlo",
+     "r": "Fusión pensamiento-acción moral"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-15",
+   "nombre": "Estrés postraumático",
+   "resumen": "Exposición prolongada, procesamiento cognitivo y EMDR forman el nivel 1.",
+   "hechos": [
+    {
+     "texto": "La exposición prolongada de Foa es el tratamiento con más apoyo.",
+     "preguntas": [
+      "2009-133",
+      "2010-143",
+      "2022-143",
+      "2026-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Exposición prolongada, terapia de procesamiento cognitivo y EMDR tienen nivel de evidencia 1.",
+     "preguntas": [
+      "2023-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Exposición prolongada y reestructuración cognitiva son igual de eficaces.",
+     "preguntas": [
+      "2017-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reestructuración cognitiva trabaja la peligrosidad del mundo y la falta de control.",
+     "preguntas": [
+      "2009-121",
+      "2010-142",
+      "2016-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de procesamiento cognitivo se recomienda cuando hay culpa.",
+     "preguntas": [
+      "2022-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de procesamiento cognitivo incluye una narrativa escrita del trauma.",
+     "preguntas": [
+      "2023-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sus áreas son seguridad, confianza, poder, autoestima e intimidad.",
+     "preguntas": [
+      "2022-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ira y la culpa predicen mala respuesta a la exposición.",
+     "preguntas": [
+      "2013-164",
+      "2016-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exposición facilita la información correctora; no la elimina.",
+     "preguntas": [
+      "2023-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La narrativa reformulada ayuda a integrar el trauma en la memoria autobiográfica.",
+     "preguntas": [
+      "2015-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La metáfora de la «digestión psicológica» es de Foa y Rothbaum.",
+     "preguntas": [
+      "2016-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la EMDR se discute si los movimientos oculares son necesarios.",
+     "preguntas": [
+      "2013-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fase de instalación de la EMDR une una cognición positiva a la imagen.",
+     "preguntas": [
+      "2015-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inoculación de estrés no es una terapia centrada en el trauma.",
+     "preguntas": [
+      "2024-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tratamientos centrados en el trauma se ofrecen con independencia del tiempo transcurrido.",
+     "preguntas": [
+      "2025-124"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Autores",
+     "puntos": [
+      "Exposición prolongada: Foa. Procesamiento cognitivo: Resick. EMDR: Shapiro."
+     ]
+    },
+    {
+     "titulo": "Lo que no se recomienda",
+     "puntos": [
+      "El debriefing psicológico inmediato no previene el trastorno."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tres terapias con nivel 1 en el estrés postraumático",
+     "r": "Exposición prolongada, procesamiento cognitivo y EMDR"
+    },
+    {
+     "p": "Terapia indicada si hay culpa",
+     "r": "La de procesamiento cognitivo"
+    },
+    {
+     "p": "Predictores de mala respuesta a la exposición",
+     "r": "Ira y culpa"
+    },
+    {
+     "p": "Autora de la exposición prolongada",
+     "r": "Foa"
+    },
+    {
+     "p": "¿Es la inoculación de estrés una terapia centrada en el trauma?",
+     "r": "No"
+    },
+    {
+     "p": "Cinco áreas de Resick",
+     "r": "Seguridad, confianza, poder, autoestima e intimidad"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-16",
+   "nombre": "Hipocondría, somatización y dolor",
+   "resumen": "Warwick y Salkovskis frente a Barsky.",
+   "hechos": [
+    {
+     "texto": "El programa de Warwick y Salkovskis pone a prueba una hipótesis alternativa acordada con el paciente.",
+     "preguntas": [
+      "2013-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Incluye reatribuir los síntomas, pero no exponerse a buscar tranquilidad.",
+     "preguntas": [
+      "2010-132",
+      "2011-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Usa la prevención de respuesta para reducir comprobaciones y búsqueda de información.",
+     "preguntas": [
+      "2015-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Barsky trabaja la amplificación somatosensorial y los factores que aumentan el malestar.",
+     "preguntas": [
+      "2013-153",
+      "2015-175",
+      "2021-164",
+      "2022-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Atender al cuerpo a propósito muestra el efecto de la vigilancia.",
+     "preguntas": [
+      "2013-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las técnicas de distracción muestran el papel de la autoatención.",
+     "preguntas": [
+      "2009-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La «hora de preocuparse», de Botella y Martínez, trabaja la saciación y la exposición imaginada.",
+     "preguntas": [
+      "2010-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La familia aprende a no reforzar la búsqueda de tranquilidad.",
+     "preguntas": [
+      "2012-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ducharse a oscuras para no ver signos es una conducta de seguridad.",
+     "preguntas": [
+      "2026-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las conductas de seguridad no se dejan para el final del tratamiento.",
+     "preguntas": [
+      "2026-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El problema no son los síntomas ni las intrusiones, sino cómo se interpretan.",
+     "preguntas": [
+      "2026-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia afectiva de Woolfolk y Allen para la somatización integra la terapia de Greenberg.",
+     "preguntas": [
+      "2022-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de Woolfolk y Allen no incluye exposición a imágenes de enfermedad.",
+     "preguntas": [
+      "2023-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los síntomas somáticos sin explicación médica, la terapia cognitivo-conductual con antidepresivos alcanza el nivel I.",
+     "preguntas": [
+      "2012-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El programa de Clare Philips se dirige al dolor crónico.",
+     "preguntas": [
+      "2023-189"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Modelo cognitivo",
+     "puntos": [
+      "Un síntoma ambiguo se lee como enfermedad grave.",
+      "La comprobación y la reaseguración alivian un momento y mantienen el problema."
+     ]
+    },
+    {
+     "titulo": "DSM-5",
+     "puntos": [
+      "La hipocondría se divide en trastorno de síntomas somáticos y ansiedad por enfermedad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autor de la amplificación somatosensorial",
+     "r": "Barsky"
+    },
+    {
+     "p": "Programa que acuerda una hipótesis alternativa",
+     "r": "Warwick y Salkovskis"
+    },
+    {
+     "p": "¿Cuándo se abordan las conductas de seguridad?",
+     "r": "Desde el principio, no al final"
+    },
+    {
+     "p": "¿A quién se dirige el programa de Philips?",
+     "r": "A personas con dolor crónico"
+    },
+    {
+     "p": "Autores de la terapia afectiva para la somatización",
+     "r": "Woolfolk y Allen"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-17",
+   "nombre": "Dismorfia corporal, tricotilomanía y tics",
+   "resumen": "Exposición con prevención de respuesta e inversión del hábito.",
+   "hechos": [
+    {
+     "texto": "En el trastorno dismórfico corporal se usa la exposición a lo evitado y la prevención de respuesta.",
+     "preguntas": [
+      "2009-150",
+      "2013-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exposición busca que la persona tolere su imagen.",
+     "preguntas": [
+      "2011-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reestructuración cambia el lenguaje negativo sobre el cuerpo.",
+     "preguntas": [
+      "2010-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El programa de Rosen no incluye solución de problemas.",
+     "preguntas": [
+      "2015-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inversión del hábito es el tratamiento de la tricotilomanía y la excoriación.",
+     "preguntas": [
+      "2009-136",
+      "2016-116",
+      "2022-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reversión del hábito también es de elección en los tics.",
+     "preguntas": [
+      "2021-040"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Trastorno dismórfico corporal",
+     "puntos": [
+      "Está en el grupo obsesivo-compulsivo del DSM-5.",
+      "Los rituales típicos son mirarse al espejo, comparar, acicalarse y buscar cirugía."
+     ]
+    },
+    {
+     "titulo": "Inversión del hábito",
+     "puntos": [
+      "Azrin y Nunn la crearon para tics y hábitos nerviosos.",
+      "Pasos: conciencia, respuesta competitiva y apoyo social."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tratamiento conductual de la tricotilomanía",
+     "r": "La inversión del hábito"
+    },
+    {
+     "p": "Técnica conductual más usada en la dismorfia corporal",
+     "r": "Exposición a las situaciones evitadas"
+    },
+    {
+     "p": "¿Qué busca la exposición en la dismorfia corporal?",
+     "r": "Tolerar la propia imagen"
+    },
+    {
+     "p": "Autores de la inversión del hábito",
+     "r": "Azrin y Nunn"
+    },
+    {
+     "p": "Grupo del DSM-5 de la dismorfia corporal",
+     "r": "Obsesivo-compulsivo y relacionados"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-18",
+   "nombre": "Depresión: terapias conductuales",
+   "resumen": "Todas buscan más refuerzo positivo. Lewinsohn, Rehm y activación conductual.",
+   "hechos": [
+    {
+     "texto": "El objetivo común de los tratamientos conductuales es aumentar el refuerzo positivo.",
+     "preguntas": [
+      "2011-190",
+      "2014-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para Lewinsohn, la causa es una tasa baja de refuerzo positivo contingente.",
+     "preguntas": [
+      "2017-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el modelo integrador de Lewinsohn, los sucesos iniciales interrumpen patrones de conducta importantes.",
+     "preguntas": [
+      "2010-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia conductual reduce lo aversivo y aumenta las actividades agradables.",
+     "preguntas": [
+      "2011-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El curso de afrontamiento de Lewinsohn enseña actividades agradables y habilidades sociales.",
+     "preguntas": [
+      "2014-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las actividades agradables están en el curso de afrontamiento y en la terapia cognitiva.",
+     "preguntas": [
+      "2011-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El curso de afrontamiento sí incluye técnicas cognitivas.",
+     "preguntas": [
+      "2021-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El curso se diseñó para adultos y se ha extendido a otras poblaciones.",
+     "preguntas": [
+      "2023-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las habilidades sociales mejoran la conducta interpersonal para obtener más refuerzo.",
+     "preguntas": [
+      "2010-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de Rehm trata déficits de autocontrol.",
+     "preguntas": [
+      "2012-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la teoría de Rehm, el estrés que precipita la depresión es la pérdida de reforzadores.",
+     "preguntas": [
+      "2010-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los componentes de Rehm por separado son tan eficaces como el conjunto.",
+     "preguntas": [
+      "2015-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de solución de problemas es eficaz en la depresión.",
+     "preguntas": [
+      "2014-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de solución de problemas reduce el impacto de los síntomas sobre los intentos de solución.",
+     "preguntas": [
+      "2015-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La activación conductual usa la guía TRAP-TRAC.",
+     "preguntas": [
+      "2023-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La activación conductual no incluye autocompasión ni rutinas y ritmos sociales.",
+     "preguntas": [
+      "2022-172",
+      "2026-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La activación conductual es la más eficiente en un sistema público, frente a la cognitiva.",
+     "preguntas": [
+      "2025-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si hay depresión y problemas de pareja, se elige la terapia conductual de pareja.",
+     "preguntas": [
+      "2014-222"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "TRAP y TRAC",
+     "puntos": [
+      "TRAP: desencadenante, respuesta y patrón de evitación.",
+      "TRAC: desencadenante, respuesta y afrontamiento alternativo."
+     ]
+    },
+    {
+     "titulo": "Autores",
+     "puntos": [
+      "Activación conductual: Jacobson, Martell y Dimidjian.",
+      "Lejuez desarrolló una versión breve."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Causa de la depresión según Lewinsohn",
+     "r": "Poco refuerzo positivo contingente"
+    },
+    {
+     "p": "Terapia que usa TRAP-TRAC",
+     "r": "La activación conductual"
+    },
+    {
+     "p": "Autor de la terapia de autocontrol de la depresión",
+     "r": "Rehm"
+    },
+    {
+     "p": "Depresión con problemas de pareja",
+     "r": "Terapia conductual de pareja"
+    },
+    {
+     "p": "Objetivo común de las terapias conductuales de la depresión",
+     "r": "Aumentar el refuerzo positivo"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-19",
+   "nombre": "Depresión: terapia cognitiva, interpersonal y eficacia",
+   "resumen": "Cuándo empezar por lo conductual, áreas interpersonales y prevención de recaídas.",
+   "hechos": [
+    {
+     "texto": "En la depresión grave, la terapia de Beck empieza por actividades graduadas.",
+     "preguntas": [
+      "2009-143",
+      "2010-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la programación de actividades se registra el dominio y el agrado.",
+     "preguntas": [
+      "2023-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un error frecuente es no comentar a fondo las evaluaciones del paciente tras las tareas graduales.",
+     "preguntas": [
+      "2013-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de Beck para la depresión grave dura de 15 a 25 sesiones.",
+     "preguntas": [
+      "2022-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Acceder a la emoción adaptativa primaria no es una técnica de Beck.",
+     "preguntas": [
+      "2021-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia cognitiva previene recaídas.",
+     "preguntas": [
+      "2014-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia cognitiva basada en mindfulness se creó para prevenir recaídas.",
+     "preguntas": [
+      "2016-095",
+      "2022-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sus primeras sesiones enseñan a prestar atención de forma consciente.",
+     "preguntas": [
+      "2016-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia interpersonal es estructurada y tiene manual.",
+     "preguntas": [
+      "2017-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia interpersonal es de las que más aval tienen en la depresión.",
+     "preguntas": [
+      "2017-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sus áreas son duelo, transiciones de rol, disputas y déficits interpersonales.",
+     "preguntas": [
+      "2022-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia interpersonal tiene mejor evidencia en la depresión que en la bulimia.",
+     "preguntas": [
+      "2022-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ni la terapia psicodinámica breve ni la sistémica figuran como bien establecidas en esos exámenes.",
+     "preguntas": [
+      "2015-181",
+      "2016-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Funcionan mejor los tratamientos activos, estructurados y limitados en el tiempo.",
+     "preguntas": [
+      "2015-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los fármacos mejoran antes que la psicoterapia.",
+     "preguntas": [
+      "2015-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el estudio del NIMH, la imipramina no superó al placebo a largo plazo.",
+     "preguntas": [
+      "2012-146"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Terapia cognitiva basada en mindfulness",
+     "puntos": [
+      "Autores: Segal, Williams y Teasdale. Son 8 sesiones en grupo.",
+      "Está indicada sobre todo con tres o más episodios previos."
+     ]
+    },
+    {
+     "titulo": "Estudio del NIMH",
+     "puntos": [
+      "Comparó terapia cognitiva, interpersonal, imipramina con apoyo clínico y placebo con apoyo clínico."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Por dónde empieza Beck en la depresión grave?",
+     "r": "Por actividades graduadas"
+    },
+    {
+     "p": "Cuatro áreas de la terapia interpersonal",
+     "r": "Duelo, transiciones de rol, disputas y déficits"
+    },
+    {
+     "p": "Terapia creada para prevenir recaídas depresivas",
+     "r": "La cognitiva basada en mindfulness"
+    },
+    {
+     "p": "¿Qué se registra en las actividades?",
+     "r": "Dominio y agrado"
+    },
+    {
+     "p": "Ventaja de los fármacos en la depresión",
+     "r": "Mejoran antes"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-20",
+   "nombre": "Trastorno bipolar",
+   "resumen": "Los tratamientos psicológicos complementan al fármaco, nunca lo sustituyen.",
+   "hechos": [
+    {
+     "texto": "La psicoeducación es el coadyuvante con más consenso.",
+     "preguntas": [
+      "2013-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tratamientos psicológicos no buscan sustituir la medicación.",
+     "preguntas": [
+      "2014-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Comparten el entrenamiento para reconocer síntomas subsindrómicos y prevenir recaídas.",
+     "preguntas": [
+      "2017-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gráfico diario del ánimo ayuda a detectar pronto los síntomas.",
+     "preguntas": [
+      "2010-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia interpersonal y del ritmo social es eficaz en el trastorno bipolar.",
+     "preguntas": [
+      "2022-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un examen de 2012 daba la terapia marital y familiar como bien establecida.",
+     "preguntas": [
+      "2012-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cuidado sistemático incluye gestión de casos, tratamiento asertivo y equipos de crisis.",
+     "preguntas": [
+      "2025-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El contrato de adherencia no debe incluir recompensas externas.",
+     "preguntas": [
+      "2016-098"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Terapias con apoyo",
+     "puntos": [
+      "Psicoeducación de grupo: Colom y Vieta.",
+      "Terapia focalizada en la familia: Miklowitz.",
+      "Interpersonal y del ritmo social: Frank.",
+      "Cognitivo-conductual: Lam, y Basco y Rush."
+     ]
+    },
+    {
+     "titulo": "Contenidos comunes",
+     "puntos": [
+      "Adherencia, detección de pródromos, regularidad del sueño y manejo del estrés."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tratamiento psicológico coadyuvante con más consenso",
+     "r": "La psicoeducación"
+    },
+    {
+     "p": "¿Sustituye la terapia al fármaco en el trastorno bipolar?",
+     "r": "No"
+    },
+    {
+     "p": "Autora de la terapia del ritmo social",
+     "r": "Frank"
+    },
+    {
+     "p": "¿Para qué sirve el gráfico diario del ánimo?",
+     "r": "Para detectar pronto los síntomas"
+    },
+    {
+     "p": "¿Qué no debe llevar el contrato de adherencia?",
+     "r": "Recompensas externas"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-21",
+   "nombre": "Trastornos de la conducta alimentaria",
+   "resumen": "Primero el peso y la dieta; después, las ideas. Fairburn y sus fases.",
+   "hechos": [
+    {
+     "texto": "El objetivo prioritario en la anorexia es la recuperación nutricional.",
+     "preguntas": [
+      "2012-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las ideas sobre la comida y el peso se trabajan tras recuperar parte del peso.",
+     "preguntas": [
+      "2009-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tratamiento ambulatorio es la primera opción en la anorexia.",
+     "preguntas": [
+      "2024-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el hospital, el manejo de contingencias busca aumentar el peso y la ingesta.",
+     "preguntas": [
+      "2010-136",
+      "2011-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prevención de respuesta maneja las comprobaciones, como pesarse o mirarse al espejo.",
+     "preguntas": [
+      "2010-133",
+      "2012-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la anorexia adulta, el SSCM es una intervención de primera línea.",
+     "preguntas": [
+      "2024-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La guía NICE pide explicar los riesgos de la desnutrición en la terapia de la anorexia adulta.",
+     "preguntas": [
+      "2023-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ningún fármaco trata los síntomas centrales de la anorexia.",
+     "preguntas": [
+      "2026-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Falta conciencia de problema, sobre todo en la anorexia: conviene trabajar la motivación.",
+     "preguntas": [
+      "2024-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tratamiento debe ser multidisciplinar y contar con la familia.",
+     "preguntas": [
+      "2014-141",
+      "2014-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El programa de Fairburn, Marcus y Wilson es para la bulimia nerviosa.",
+     "preguntas": [
+      "2009-139",
+      "2012-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En su primera fase se presenta el modelo que mantiene el problema.",
+     "preguntas": [
+      "2014-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la segunda fase se añade la reestructuración cognitiva.",
+     "preguntas": [
+      "2012-121",
+      "2023-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tercera fase previene recaídas.",
+     "preguntas": [
+      "2017-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia interpersonal es la alternativa en la bulimia.",
+     "preguntas": [
+      "2015-173",
+      "2016-129",
+      "2022-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia interpersonal supone que los problemas de relación desencadenan los atracones.",
+     "preguntas": [
+      "2013-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mayoría de los pacientes con bulimia se tratan de forma ambulatoria.",
+     "preguntas": [
+      "2026-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el trastorno por atracón, la reducción de peso no se mantiene.",
+     "preguntas": [
+      "2022-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un trastorno no especificado se trata como el cuadro al que más se parece.",
+     "preguntas": [
+      "2017-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aislamiento social es un factor mantenedor según Fairburn.",
+     "preguntas": [
+      "2022-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de aceptación y compromiso no está entre las establecidas o probablemente eficaces.",
+     "preguntas": [
+      "2022-188"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Teoría transdiagnóstica de Fairburn",
+     "puntos": [
+      "Núcleo común: valorarse por el peso, la figura y su control.",
+      "Otros mantenedores: perfeccionismo clínico, baja autoestima, intolerancia emocional y problemas interpersonales."
+     ]
+    },
+    {
+     "titulo": "Primera línea en la anorexia adulta (NICE)",
+     "puntos": [
+      "Terapia cognitivo-conductual específica, MANTRA o SSCM."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Objetivo prioritario en la anorexia",
+     "r": "La recuperación nutricional"
+    },
+    {
+     "p": "¿Para qué trastorno es el programa de Fairburn, Marcus y Wilson?",
+     "r": "La bulimia nerviosa"
+    },
+    {
+     "p": "Alternativa a la terapia cognitivo-conductual en la bulimia",
+     "r": "La terapia interpersonal"
+    },
+    {
+     "p": "Fase de Fairburn con reestructuración cognitiva",
+     "r": "La segunda"
+    },
+    {
+     "p": "¿Hay fármacos eficaces para el núcleo de la anorexia?",
+     "r": "No"
+    },
+    {
+     "p": "Significado de SSCM en la anorexia adulta",
+     "r": "Manejo clínico de apoyo especializado"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-22",
+   "nombre": "Adicciones: tratamientos por sustancia",
+   "resumen": "Refuerzo comunitario más incentivos en la cocaína es la respuesta más repetida.",
+   "hechos": [
+    {
+     "texto": "Las terapias cognitivo-conductuales son las más estudiadas en las adicciones.",
+     "preguntas": [
+      "2012-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El refuerzo comunitario con incentivos es el tratamiento con mejores resultados en la cocaína.",
+     "preguntas": [
+      "2012-155",
+      "2014-104",
+      "2022-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los vales se ganan con análisis de orina negativos.",
+     "preguntas": [
+      "2017-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El manejo de contingencias exige vigilar a menudo la conducta objetivo.",
+     "preguntas": [
+      "2022-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el cannabis, funciona mejor reforzar la abstinencia.",
+     "preguntas": [
+      "2024-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los incentivos también han servido en la adicción a la heroína.",
+     "preguntas": [
+      "2011-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El refuerzo comunitario manipula las contingencias naturales que mantienen la adicción.",
+     "preguntas": [
+      "2016-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El refuerzo comunitario es el programa conductual con más apoyo en el alcoholismo.",
+     "preguntas": [
+      "2013-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El refuerzo comunitario puede sumar disulfiram, comunicación y manejo del deseo de beber.",
+     "preguntas": [
+      "2012-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exposición a señales no tiene grado A en el alcoholismo.",
+     "preguntas": [
+      "2024-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exposición a señales se basa en el condicionamiento clásico y busca reducir la reactividad.",
+     "preguntas": [
+      "2014-105",
+      "2017-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia conductual de pareja es eficaz en el alcoholismo.",
+     "preguntas": [
+      "2011-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La metadona es un mantenimiento con agonistas.",
+     "preguntas": [
+      "2013-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la dependencia de la heroína, es frecuente unir fármaco y terapia psicológica.",
+     "preguntas": [
+      "2011-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El control de la ira es útil en la dependencia de sustancias.",
+     "preguntas": [
+      "2011-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La patología dual se trata de forma integrada y simultánea.",
+     "preguntas": [
+      "2012-137",
+      "2013-220",
+      "2025-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reducción de daños busca que el consumo sea lo más seguro posible.",
+     "preguntas": [
+      "2023-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fumar señalizado es un procedimiento de autocontrol.",
+     "preguntas": [
+      "2015-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La técnica RGINA reduce los cigarrillos y cambia cada semana a marcas con menos nicotina.",
+     "preguntas": [
+      "2022-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reducir antes la nicotina disminuye la abstinencia.",
+     "preguntas": [
+      "2023-171"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tabaco",
+     "puntos": [
+      "Programa multicomponente: preparación, abandono y mantenimiento.",
+      "Autor de la RGINA: Foxx y Brown; Becoña la adaptó en España."
+     ]
+    },
+    {
+     "titulo": "Alcohol",
+     "puntos": [
+      "Grado A: intervenciones breves, refuerzo comunitario y terapia de pareja."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tratamiento de referencia en la cocaína",
+     "r": "Refuerzo comunitario más incentivos"
+    },
+    {
+     "p": "¿Cómo se ganan los vales?",
+     "r": "Con análisis de orina negativos"
+    },
+    {
+     "p": "Base de la exposición a señales",
+     "r": "El condicionamiento clásico"
+    },
+    {
+     "p": "¿Cómo se trata la patología dual?",
+     "r": "De forma integrada"
+    },
+    {
+     "p": "Técnica de reducir nicotina y alquitrán",
+     "r": "RGINA"
+    },
+    {
+     "p": "¿Qué se refuerza en el cannabis?",
+     "r": "La abstinencia"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-23",
+   "nombre": "Entrevista motivacional y prevención de recaídas",
+   "resumen": "Miller y Rollnick; Marlatt y Gordon.",
+   "hechos": [
+    {
+     "texto": "Miller y Rollnick crearon la entrevista motivacional.",
+     "preguntas": [
+      "2014-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Su estilo es de guía.",
+     "preguntas": [
+      "2021-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La entrevista motivacional promueve la empatía.",
+     "preguntas": [
+      "2015-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La entrevista motivacional evalúa e interviene a la vez.",
+     "preguntas": [
+      "2022-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La resistencia indica que hay que cambiar de estrategia.",
+     "preguntas": [
+      "2013-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante la ambivalencia, el terapeuta evita el reflejo de corrección.",
+     "preguntas": [
+      "2024-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reflejo se usa al oír discurso de cambio.",
+     "preguntas": [
+      "2025-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Evocar» es hacer explícitas las motivaciones del paciente.",
+     "preguntas": [
+      "2025-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La entrevista motivacional es clave en las adicciones.",
+     "preguntas": [
+      "2011-187",
+      "2016-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por sí sola no basta para dejar las drogas.",
+     "preguntas": [
+      "2012-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la contemplación, la persona ve pros y contras y sigue ambivalente.",
+     "preguntas": [
+      "2014-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Marlatt y Gordon crearon el modelo de prevención de recaídas más conocido.",
+     "preguntas": [
+      "2015-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Identificar situaciones de alto riesgo es el centro de la prevención de recaídas.",
+     "preguntas": [
+      "2012-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las decisiones aparentemente irrelevantes acercan a la persona al consumo.",
+     "preguntas": [
+      "2023-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La recaída es frecuente en la cocaína y pide un tratamiento específico.",
+     "preguntas": [
+      "2011-206",
+      "2012-135"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Procesos de la entrevista motivacional",
+     "puntos": [
+      "Vincular, enfocar, evocar y planificar."
+     ]
+    },
+    {
+     "titulo": "Estadios de cambio (Prochaska y DiClemente)",
+     "puntos": [
+      "Precontemplación, contemplación, preparación, acción y mantenimiento."
+     ]
+    },
+    {
+     "titulo": "Efecto de violación de la abstinencia",
+     "puntos": [
+      "Tras un primer consumo, la culpa y la atribución interna facilitan la recaída completa."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autores de la entrevista motivacional",
+     "r": "Miller y Rollnick"
+    },
+    {
+     "p": "Autores de la prevención de recaídas",
+     "r": "Marlatt y Gordon"
+    },
+    {
+     "p": "Estadio de la ambivalencia",
+     "r": "Contemplación"
+    },
+    {
+     "p": "¿Qué debe evitar el terapeuta ante la ambivalencia?",
+     "r": "El reflejo de corrección"
+    },
+    {
+     "p": "Cuatro procesos de la entrevista motivacional",
+     "r": "Vincular, enfocar, evocar y planificar"
+    },
+    {
+     "p": "Conductas que acercan al consumo sin parecerlo",
+     "r": "Decisiones aparentemente irrelevantes"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-24",
+   "nombre": "Juego patológico y adicciones conductuales",
+   "resumen": "Control de estímulos más exposición con prevención de respuesta.",
+   "hechos": [
+    {
+     "texto": "El programa de Echeburúa y Báez combina control de estímulos y exposición con prevención de respuesta.",
+     "preguntas": [
+      "2009-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El control de estímulos limita el dinero, los lugares y las compañías de riesgo.",
+     "preguntas": [
+      "2010-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La autoexclusión de locales de juego es control de estímulos.",
+     "preguntas": [
+      "2017-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras fallar en la abstinencia, se usa la reestructuración cognitiva.",
+     "preguntas": [
+      "2009-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pensar en voz alta identifica las ideas irracionales sobre el juego.",
+     "preguntas": [
+      "2022-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mecanismo de ejecución conductual ha inspirado tratamientos eficaces del juego patológico.",
+     "preguntas": [
+      "2016-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las adicciones con y sin sustancia suelen responder a los mismos tratamientos.",
+     "preguntas": [
+      "2024-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la adicción a los videojuegos, informar sobre el juego no es un objetivo de la fase inicial de Chóliz y Marcos.",
+     "preguntas": [
+      "2026-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Putnam propone usar la propia red para evaluar y tratar la adicción al cibersexo.",
+     "preguntas": [
+      "2010-168"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ideas irracionales del juego",
+     "puntos": [
+      "Ilusión de control, casi aciertos y creer que tras perder toca ganar."
+     ]
+    },
+    {
+     "titulo": "Desensibilización imaginada",
+     "puntos": [
+      "McConaghy: se imagina la situación de juego sin completar la conducta."
+     ]
+    },
+    {
+     "titulo": "DSM-5",
+     "puntos": [
+      "El juego patológico es la única adicción sin sustancia reconocida entre los trastornos adictivos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Componentes del programa de Echeburúa y Báez",
+     "r": "Control de estímulos y exposición con prevención de respuesta"
+    },
+    {
+     "p": "La autoexclusión de casinos, ¿qué técnica es?",
+     "r": "Control de estímulos"
+    },
+    {
+     "p": "¿Para qué sirve pensar en voz alta en el juego?",
+     "r": "Para detectar ideas irracionales"
+    },
+    {
+     "p": "Adicción sin sustancia reconocida por el DSM-5",
+     "r": "El juego"
+    },
+    {
+     "p": "¿Qué se usa tras una violación de la abstinencia?",
+     "r": "La reestructuración cognitiva"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-25",
+   "nombre": "Disfunciones sexuales y parafilias",
+   "resumen": "Qué técnica va con cada disfunción.",
+   "hechos": [
+    {
+     "texto": "Las técnicas del apretón y de parada-arranque tratan la eyaculación precoz.",
+     "preguntas": [
+      "2010-162",
+      "2013-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eyaculación precoz es la disfunción masculina que mejor responde a la terapia.",
+     "preguntas": [
+      "2011-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Eliminar la ansiedad de ejecución es un componente central.",
+     "preguntas": [
+      "2012-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lo propio de la terapia sexual actual son las técnicas específicas para cada disfunción.",
+     "preguntas": [
+      "2011-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de Masters y Johnson suma técnicas de estimulación a la reducción de la ansiedad.",
+     "preguntas": [
+      "2012-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masters y Johnson empiezan la disfunción orgásmica femenina con focalización sensorial.",
+     "preguntas": [
+      "2012-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disfunción orgásmica generalizada empieza por la masturbación a solas.",
+     "preguntas": [
+      "2023-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La maniobra del puente une estimulación manual y movimientos coitales.",
+     "preguntas": [
+      "2023-168"
+     ],
+     "nota": "En esta pregunta el objetivo es la eyaculación intravaginal. La maniobra también se usa para alcanzar el orgasmo femenino en el coito."
+    },
+    {
+     "texto": "El entrenamiento del músculo pubocoxígeo se usa en el trastorno orgásmico femenino.",
+     "preguntas": [
+      "2024-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coito no exigente no es de los mejores tratamientos del vaginismo.",
+     "preguntas": [
+      "2021-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fantasías sexuales reducen el rol de espectador en la erección.",
+     "preguntas": [
+      "2023-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la disfunción eréctil, la terapia mejora la sexualidad además de la erección.",
+     "preguntas": [
+      "2011-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para Barlow, funcionales y disfuncionales no reaccionan igual a los distractores sexuales.",
+     "preguntas": [
+      "2022-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las disfunciones sexuales se tratan con los dos miembros de la pareja.",
+     "preguntas": [
+      "2012-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La primera indicación educativa es disfrutar de la vida sexual.",
+     "preguntas": [
+      "2012-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la aversión al sexo tras un trauma, primero se expresan las emociones negativas.",
+     "preguntas": [
+      "2010-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las parafilias se busca evitar la conducta y la reincidencia.",
+     "preguntas": [
+      "2022-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El programa de Hallberg para la hipersexualidad no incluye exposición con prevención de respuesta.",
+     "preguntas": [
+      "2022-149"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Técnica por disfunción",
+     "puntos": [
+      "Eyaculación precoz: parada-arranque (Semans) y apretón (Masters y Johnson).",
+      "Vaginismo: dilatadores graduales y control del músculo pubocoxígeo.",
+      "Disfunción eréctil: focalización sensorial y prohibición temporal del coito."
+     ]
+    },
+    {
+     "titulo": "Rol de espectador",
+     "puntos": [
+      "La persona vigila su propia respuesta y eso la bloquea."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Técnica de Semans",
+     "r": "Parada-arranque"
+    },
+    {
+     "p": "Técnica del apretón, ¿para qué disfunción?",
+     "r": "La eyaculación precoz"
+    },
+    {
+     "p": "Primer paso en la anorgasmia generalizada",
+     "r": "La masturbación a solas"
+    },
+    {
+     "p": "¿Qué evita el uso de fantasías?",
+     "r": "El rol de espectador"
+    },
+    {
+     "p": "Objetivo en las parafilias",
+     "r": "Evitar la conducta y la reincidencia"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-26",
+   "nombre": "Trastornos de la personalidad",
+   "resumen": "La terapia dialéctico-conductual y el trastorno límite dominan el tema.",
+   "hechos": [
+    {
+     "texto": "La terapia dialéctico-conductual trata el trastorno límite, y era probablemente eficaz en 2010.",
+     "preguntas": [
+      "2010-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reduce conductas autolesivas, días de ingreso y urgencias.",
+     "preguntas": [
+      "2013-181",
+      "2016-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de conducta es la que más evidencia ha reunido en el trastorno límite.",
+     "preguntas": [
+      "2016-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sus habilidades son atención plena, eficacia interpersonal, regulación emocional y tolerancia al malestar.",
+     "preguntas": [
+      "2022-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Mente sabia» no es una habilidad «cómo»: estas son no juzgar, hacer una cosa y ser eficaz.",
+     "preguntas": [
+      "2025-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La primera meta de la terapia dialéctico-conductual es la conducta suicida, no la que interfiere con la terapia.",
+     "preguntas": [
+      "2024-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia focalizada en la transferencia y la basada en la mentalización son útiles en el trastorno límite.",
+     "preguntas": [
+      "2013-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El programa STEPPS es grupal y se dirige al trastorno límite.",
+     "preguntas": [
+      "2017-133",
+      "2023-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el trastorno de evitación hay apoyo para las habilidades sociales y la exposición gradual.",
+     "preguntas": [
+      "2011-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el esquizotípico se recomiendan las habilidades sociales y estrategias de la esquizofrenia.",
+     "preguntas": [
+      "2014-106",
+      "2015-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el obsesivo-compulsivo se trabaja el pensamiento dicotómico, el tiempo y la solución de problemas.",
+     "preguntas": [
+      "2022-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia radicalmente abierta no se creó para el trastorno dependiente.",
+     "preguntas": [
+      "2025-099"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Terapia dialéctico-conductual",
+     "puntos": [
+      "Linehan. Modalidades: terapia individual, grupo de habilidades, consulta telefónica y equipo.",
+      "Habilidades «qué»: observar, describir y participar."
+     ]
+    },
+    {
+     "titulo": "Orden de metas",
+     "puntos": [
+      "Conducta suicida; conducta que interfiere con la terapia; calidad de vida; habilidades."
+     ]
+    },
+    {
+     "titulo": "Otras terapias del trastorno límite",
+     "puntos": [
+      "Mentalización: Bateman y Fonagy. Transferencia: Kernberg y Clarkin. Esquemas: Young."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autora de la terapia dialéctico-conductual",
+     "r": "Linehan"
+    },
+    {
+     "p": "Primera meta de la terapia dialéctico-conductual",
+     "r": "La conducta suicida"
+    },
+    {
+     "p": "Habilidades «cómo»",
+     "r": "No juzgar, una cosa cada vez y ser eficaz"
+    },
+    {
+     "p": "Formato del programa STEPPS",
+     "r": "Grupal"
+    },
+    {
+     "p": "Autores de la terapia basada en la mentalización",
+     "r": "Bateman y Fonagy"
+    },
+    {
+     "p": "Cuatro módulos de habilidades",
+     "r": "Atención plena, eficacia interpersonal, regulación emocional y tolerancia al malestar"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-27",
+   "nombre": "Psicosis: terapia cognitivo-conductual de delirios y voces",
+   "resumen": "Primero cuestionar, después comprobar. Focalización y AVATAR para las voces.",
+   "hechos": [
+    {
+     "texto": "La terapia cognitivo-conductual es la indicada en los síntomas positivos persistentes.",
+     "preguntas": [
+      "2016-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es más útil en la fase estable y poco eficaz en la aguda.",
+     "preguntas": [
+      "2012-208",
+      "2017-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El antipsicótico aumenta la probabilidad de que la terapia cognitiva funcione.",
+     "preguntas": [
+      "2013-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los delirios se usan el desafío verbal y la prueba de realidad.",
+     "preguntas": [
+      "2011-201",
+      "2013-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La comprobación empírica va después del análisis verbal.",
+     "preguntas": [
+      "2021-158",
+      "2024-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se ponen a prueba la creencia delirante y la alternativa.",
+     "preguntas": [
+      "2025-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Desdramatizar y sopesar ventajas no pertenece a la fase de identificar pensamientos y emociones.",
+     "preguntas": [
+      "2024-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de las voces reduce las creencias sobre su poder, identidad e intención.",
+     "preguntas": [
+      "2015-162",
+      "2024-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trabajo con esquemas aborda la vulnerabilidad previa al trastorno.",
+     "preguntas": [
+      "2024-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La focalización se usa en las alucinaciones auditivas.",
+     "preguntas": [
+      "2012-150",
+      "2013-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la focalización, la persona atiende a las voces y las reatribuye a sí misma.",
+     "preguntas": [
+      "2014-147",
+      "2017-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La focalización no pide neutralizar las voces con sensaciones corporales.",
+     "preguntas": [
+      "2015-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La potenciación de estrategias de Tarrier no modifica creencias disfuncionales.",
+     "preguntas": [
+      "2013-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia AVATAR reduce la frecuencia y el malestar de las voces resistentes.",
+     "preguntas": [
+      "2021-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En AVATAR, el psicólogo representa el carácter de la voz.",
+     "preguntas": [
+      "2024-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Kingdon y Turkington normalizan la experiencia psicótica para reducir el estigma.",
+     "preguntas": [
+      "2025-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de Kingdon y Turkington no formula conexiones A-B-C con el desarrollo evolutivo.",
+     "preguntas": [
+      "2023-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Conviene preguntar al paciente si quiere hablar de otra lectura de sus experiencias.",
+     "preguntas": [
+      "2026-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia cognitivo-conductual para la psicosis incluye prevenir recaídas.",
+     "preguntas": [
+      "2026-131"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases de la focalización",
+     "puntos": [
+      "Atender a las características físicas de la voz; después, al contenido; por último, a las creencias sobre ella."
+     ]
+    },
+    {
+     "titulo": "Modelo cognitivo de las voces",
+     "puntos": [
+      "Chadwick y Birchwood: el malestar depende de las creencias sobre la voz, no de la voz.",
+      "Voces malevolentes: se resisten. Voces benevolentes: se obedecen."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Orden en el tratamiento de los delirios",
+     "r": "Primero análisis verbal y luego comprobación"
+    },
+    {
+     "p": "Terapia de Slade y Bentall para las voces",
+     "r": "La focalización"
+    },
+    {
+     "p": "¿De qué depende el malestar con las voces?",
+     "r": "De las creencias sobre ellas"
+    },
+    {
+     "p": "Terapia de voces con figuras digitales",
+     "r": "AVATAR"
+    },
+    {
+     "p": "Fase en la que la terapia cognitiva es menos eficaz",
+     "r": "La aguda"
+    },
+    {
+     "p": "Autores que normalizan la psicosis",
+     "r": "Kingdon y Turkington"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-28",
+   "nombre": "Psicosis: terapias contextuales e intervención en contextos de riesgo",
+   "resumen": "Aceptación, compasión y terapia basada en la persona, y qué hacer antes del primer episodio.",
+   "hechos": [
+    {
+     "texto": "La terapia de aceptación y compromiso ayuda a crear un sentido trascendente del yo.",
+     "preguntas": [
+      "2022-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia basada en la persona no cuestiona los esquemas negativos: ayuda a ser consciente de ellos.",
+     "preguntas": [
+      "2022-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia basada en la persona cambia la relación con los síntomas; no busca enfrentarse a ellos.",
+     "preguntas": [
+      "2025-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia centrada en la compasión trabaja el sistema de amenaza y autoprotección.",
+     "preguntas": [
+      "2022-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las terapias contextuales tienen menos evidencia en la psicosis.",
+     "preguntas": [
+      "2024-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los estados mentales de alto riesgo no hay una recomendación sólida sobre una intervención concreta.",
+     "preguntas": [
+      "2025-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las principales guías ya recogen tratamientos preventivos.",
+     "preguntas": [
+      "2022-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La metacomunicación facilita que el paciente hable de las dificultades en la relación terapéutica.",
+     "preguntas": [
+      "2022-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ensayo REFOCUS apoya el modelo CHIME de recuperación.",
+     "preguntas": [
+      "2021-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia psicoanalítica breve no ha mostrado eficacia en la esquizofrenia.",
+     "preguntas": [
+      "2014-143"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Modelo CHIME",
+     "puntos": [
+      "Conexión, esperanza, identidad, significado y empoderamiento."
+     ]
+    },
+    {
+     "titulo": "Sistemas de la terapia centrada en la compasión (Gilbert)",
+     "puntos": [
+      "Amenaza, logro y calma."
+     ]
+    },
+    {
+     "titulo": "Terapia basada en la persona (Chadwick)",
+     "puntos": [
+      "Dimensiones: significado de los síntomas, relación con la experiencia interna, esquemas y yo simbólico."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autor de la terapia basada en la persona para la psicosis",
+     "r": "Chadwick"
+    },
+    {
+     "p": "Modelo de recuperación del ensayo REFOCUS",
+     "r": "CHIME"
+    },
+    {
+     "p": "¿Hay una intervención recomendada en estados de alto riesgo?",
+     "r": "No de forma sólida"
+    },
+    {
+     "p": "Sistema que trabaja la terapia centrada en la compasión",
+     "r": "Amenaza y autoprotección"
+    },
+    {
+     "p": "¿Cuestiona la terapia basada en la persona los esquemas negativos?",
+     "r": "No, ayuda a ser consciente de ellos"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-29",
+   "nombre": "Psicosis: rehabilitación cognitiva y habilidades sociales",
+   "resumen": "Módulos de la terapia psicológica integrada y programas de cognición social.",
+   "hechos": [
+    {
+     "texto": "La terapia psicológica integrada es un tratamiento multimodal de la psicosis, de Roder y Brenner.",
+     "preguntas": [
+      "2024-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El módulo de diferenciación cognitiva trabaja la atención y la formación de conceptos.",
+     "preguntas": [
+      "2013-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No son módulos de la terapia integrada el manejo del estrés ni la rehabilitación metacognitiva.",
+     "preguntas": [
+      "2015-167",
+      "2021-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia integrada mejora la cognición, con efectos conductuales inconsistentes.",
+     "preguntas": [
+      "2016-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia neurocognitiva integrada entrena neurocognición y cognición social.",
+     "preguntas": [
+      "2021-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de mejora cognitiva (CET) trabaja atención, memoria y resolución de problemas.",
+     "preguntas": [
+      "2023-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de mejora cognitiva incluye cognición social.",
+     "preguntas": [
+      "2025-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La CET es menos lineal y escalonada que la terapia integrada.",
+     "preguntas": [
+      "2023-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El entrenamiento en reconocimiento emocional tiene tres bloques: emociones básicas, procesamiento y expresiones ambiguas.",
+     "preguntas": [
+      "2023-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El entrenamiento en cognición social e interacción pasa por emociones, estilo social y generalización.",
+     "preguntas": [
+      "2023-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los programas de metacognición trabajan autorreflexión, mente del otro, descentramiento e integración.",
+     "preguntas": [
+      "2023-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rehabilitación cognitiva debe incluir entrenamiento metacognitivo.",
+     "preguntas": [
+      "2017-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las habilidades sociales en la esquizofrenia usan modelado, ensayo, retroalimentación, instigación y tareas.",
+     "preguntas": [
+      "2015-102",
+      "2017-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El entrenamiento en habilidades sociales incluye la percepción emocional.",
+     "preguntas": [
+      "2024-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para generalizar hay que valorar las consecuencias en el medio real.",
+     "preguntas": [
+      "2017-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según Turner, el entrenamiento en habilidades sociales mejora los síntomas negativos y la psicopatología general.",
+     "preguntas": [
+      "2026-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El manejo de crisis no es un módulo de Liberman.",
+     "preguntas": [
+      "2014-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El empleo protegido tiene apoyo experimental.",
+     "preguntas": [
+      "2012-166"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Módulos de la terapia psicológica integrada",
+     "puntos": [
+      "Diferenciación cognitiva, percepción social, comunicación verbal, habilidades sociales y solución de problemas interpersonales.",
+      "Van de lo cognitivo a lo social."
+     ]
+    },
+    {
+     "titulo": "Siglas",
+     "puntos": [
+      "CET: Hogarty. IPT: Roder y Brenner. SCIT: Penn. TAR: Wölwer."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Cinco módulos de la terapia psicológica integrada",
+     "r": "Diferenciación cognitiva, percepción social, comunicación verbal, habilidades sociales y solución de problemas"
+    },
+    {
+     "p": "Funciones que trabaja la CET",
+     "r": "Atención, memoria y resolución de problemas"
+    },
+    {
+     "p": "Autor de la CET",
+     "r": "Hogarty"
+    },
+    {
+     "p": "¿Es el manejo del estrés un módulo de la terapia integrada?",
+     "r": "No"
+    },
+    {
+     "p": "¿Qué mejoran las habilidades sociales en la psicosis?",
+     "r": "Síntomas negativos y psicopatología general"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-30",
+   "nombre": "Psicosis: familia, comunidad y fases",
+   "resumen": "Intervención familiar, tratamiento asertivo comunitario y ajuste a la fase.",
+   "hechos": [
+    {
+     "texto": "La intervención familiar es la que más reduce recaídas y hospitalizaciones.",
+     "preguntas": [
+      "2013-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La emoción expresada se evalúa para la intervención familiar.",
+     "preguntas": [
+      "2014-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de Leff reduce la emoción expresada y el contacto, y amplía las redes de la familia.",
+     "preguntas": [
+      "2016-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tratamiento focalizado en la familia parte de que el estrés familiar influye en el paciente.",
+     "preguntas": [
+      "2023-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La intervención familiar no se limita a casos crónicos con alta emoción expresada.",
+     "preguntas": [
+      "2022-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los modelos familiares recomendados no culpan a la familia del origen del trastorno.",
+     "preguntas": [
+      "2025-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La psicoeducación busca que la persona descubra cómo vivir teniendo en cuenta sus capacidades.",
+     "preguntas": [
+      "2015-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tratamiento asertivo comunitario es individualizado y se da en el entorno natural.",
+     "preguntas": [
+      "2017-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se indica en personas con recaídas, ingresos y mala vinculación a los servicios.",
+     "preguntas": [
+      "2022-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fase aguda se reduce la sobreestimulación ambiental.",
+     "preguntas": [
+      "2025-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La intervención digital con familias, con psicoeducación y foros, da resultados prometedores.",
+     "preguntas": [
+      "2022-180"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Emoción expresada",
+     "puntos": [
+      "Críticas, hostilidad y sobreimplicación emocional predicen recaídas.",
+      "Más de 35 horas semanales de contacto aumentan el riesgo."
+     ]
+    },
+    {
+     "titulo": "Autores",
+     "puntos": [
+      "Leff: sociofamiliar. Anderson: psicoeducación. Falloon: conductual familiar. Tarrier: cognitivo-conductual."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Intervención que más reduce recaídas junto al fármaco",
+     "r": "La intervención familiar"
+    },
+    {
+     "p": "Tres componentes nocivos de la emoción expresada",
+     "r": "Críticas, hostilidad y sobreimplicación"
+    },
+    {
+     "p": "Persona con muchos ingresos y mala vinculación",
+     "r": "Tratamiento asertivo comunitario"
+    },
+    {
+     "p": "¿Qué se prioriza en la fase aguda?",
+     "r": "Reducir la sobreestimulación"
+    },
+    {
+     "p": "Modelo que reduce la emoción expresada y el contacto",
+     "r": "El sociofamiliar de Leff"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-31",
+   "nombre": "Sueño y demencias",
+   "resumen": "Insomnio, pesadillas y ritmo circadiano, más una pregunta sobre demencia.",
+   "hechos": [
+    {
+     "texto": "La higiene del sueño se usa en el insomnio.",
+     "preguntas": [
+      "2012-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La intención paradójica está validada en el insomnio.",
+     "preguntas": [
+      "2010-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El insomnio suele tener un inicio agudo.",
+     "preguntas": [
+      "2021-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el avance de fase, la fototerapia es eficaz al atardecer.",
+     "preguntas": [
+      "2021-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las pesadillas se tratan ensayando un final distinto.",
+     "preguntas": [
+      "2009-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de ensayo en imaginación actúa por exposición, abreacción y maestría.",
+     "preguntas": [
+      "2009-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los terrores nocturnos se interviene primero sobre los factores precipitantes.",
+     "preguntas": [
+      "2026-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los antipsicóticos no están indicados en la demencia por cuerpos de Lewy.",
+     "preguntas": [
+      "2021-055"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Insomnio",
+     "puntos": [
+      "La terapia cognitivo-conductual es la primera línea.",
+      "Componentes: control de estímulos (Bootzin), restricción del tiempo en cama (Spielman), higiene, relajación y reestructuración."
+     ]
+    },
+    {
+     "titulo": "Ritmo circadiano",
+     "puntos": [
+      "Avance de fase: sueño y despertar demasiado tempranos; luz por la tarde.",
+      "Retraso de fase: sueño y despertar tardíos; luz por la mañana."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Fototerapia en el avance de fase",
+     "r": "Al atardecer"
+    },
+    {
+     "p": "Tratamiento de las pesadillas que cambia el final",
+     "r": "Ensayo en imaginación"
+    },
+    {
+     "p": "Autor del control de estímulos para el insomnio",
+     "r": "Bootzin"
+    },
+    {
+     "p": "Técnica paradójica validada en el insomnio",
+     "r": "La intención paradójica"
+    },
+    {
+     "p": "Primera medida en los terrores nocturnos",
+     "r": "Actuar sobre los factores precipitantes"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-32",
+   "nombre": "Trastornos disociativos y trauma complejo",
+   "resumen": "Tratamiento en tres fases. La primera es estabilizar.",
+   "hechos": [
+    {
+     "texto": "El tratamiento se organiza en tres fases y empieza por estabilizar y entrenar habilidades.",
+     "preguntas": [
+      "2021-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estabilización crea seguridad y una relación terapéutica que permita el trabajo posterior.",
+     "preguntas": [
+      "2025-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La comunicación interna y el autocuidado se trabajan desde la primera fase.",
+     "preguntas": [
+      "2022-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tercera fase aborda la reintegración de la personalidad.",
+     "preguntas": [
+      "2022-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno de identidad disociativo se trata con estrategias eficaces en el estrés postraumático.",
+     "preguntas": [
+      "2012-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Su objetivo es identificar lo que activa los recuerdos y recuperar el control.",
+     "preguntas": [
+      "2013-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El enraizamiento se usa sobre todo en los trastornos disociativos.",
+     "preguntas": [
+      "2026-143"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases",
+     "puntos": [
+      "Primera: seguridad, estabilización y reducción de síntomas.",
+      "Segunda: confrontar, elaborar e integrar los recuerdos traumáticos.",
+      "Tercera: integración de la identidad y rehabilitación."
+     ]
+    },
+    {
+     "titulo": "Enraizamiento",
+     "puntos": [
+      "Dirige la atención al presente con los sentidos: describir objetos, notar los pies en el suelo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Primera fase del tratamiento de la disociación",
+     "r": "Estabilización"
+    },
+    {
+     "p": "Tercera fase",
+     "r": "Integración y rehabilitación"
+    },
+    {
+     "p": "Técnica para volver al presente",
+     "r": "El enraizamiento"
+    },
+    {
+     "p": "¿Cuándo se empieza a trabajar la comunicación interna?",
+     "r": "Desde la primera fase"
+    },
+    {
+     "p": "Trastorno de cuyo tratamiento se nutre el disociativo",
+     "r": "El estrés postraumático"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-33",
+   "nombre": "Aceptación, mindfulness y regulación emocional",
+   "resumen": "Conceptos de la terapia de aceptación y compromiso y programa de Kabat-Zinn.",
+   "hechos": [
+    {
+     "texto": "La evitación experiencial es un concepto central de la terapia de aceptación y compromiso.",
+     "preguntas": [
+      "2015-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El «yo como contexto» es una identidad que trasciende pensamientos y emociones.",
+     "preguntas": [
+      "2021-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de aceptación ayuda a contactar con la historia personal y las reglas que controlan los actos.",
+     "preguntas": [
+      "2024-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mindfulness cambia la relación con los contenidos de la mente.",
+     "preguntas": [
+      "2015-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El programa de Kabat-Zinn combina psicoeducación y mindfulness.",
+     "preguntas": [
+      "2015-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El programa de Kabat-Zinn incluye la exploración corporal.",
+     "preguntas": [
+      "2016-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La expresión emocional ajustada es una estrategia de aceptación.",
+     "preguntas": [
+      "2014-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de Berking y Whitley incluye autocompasión, autoestímulo y autoinstrucción activa.",
+     "preguntas": [
+      "2023-023"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hexaflex de la terapia de aceptación y compromiso",
+     "puntos": [
+      "Aceptación, defusión, contacto con el presente, yo como contexto, valores y acción comprometida.",
+      "Su opuesto es la inflexibilidad psicológica."
+     ]
+    },
+    {
+     "titulo": "Programa de Kabat-Zinn",
+     "puntos": [
+      "Son 8 semanas en grupo, creado en la Universidad de Massachusetts."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Seis procesos de la terapia de aceptación",
+     "r": "Aceptación, defusión, presente, yo como contexto, valores y acción comprometida"
+    },
+    {
+     "p": "¿Qué cambia el mindfulness?",
+     "r": "La relación con los contenidos de la mente"
+    },
+    {
+     "p": "Autor del programa de reducción de estrés con mindfulness",
+     "r": "Kabat-Zinn"
+    },
+    {
+     "p": "Evitar experiencias internas aunque cause daño",
+     "r": "Evitación experiencial"
+    },
+    {
+     "p": "Práctica corporal del programa de Kabat-Zinn",
+     "r": "La exploración corporal"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-34",
+   "nombre": "Enfoques transdiagnósticos",
+   "resumen": "El Protocolo Unificado de Barlow y sus módulos.",
+   "hechos": [
+    {
+     "texto": "El Protocolo Unificado no incluye solución de problemas.",
+     "preguntas": [
+      "2021-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Comprendiendo tus emociones» descompone la emoción en partes manejables.",
+     "preguntas": [
+      "2024-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Protocolo Unificado usa el acrónimo ARCO.",
+     "preguntas": [
+      "2024-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la exposición a sensaciones físicas se evalúan el malestar y la similitud.",
+     "preguntas": [
+      "2023-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Protocolo Unificado sí se ha adaptado a niños.",
+     "preguntas": [
+      "2022-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La activación conductual en grupo (GBAT) no entrena psicoeducación sobre trastornos del comportamiento.",
+     "preguntas": [
+      "2024-181"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Módulos del Protocolo Unificado",
+     "puntos": [
+      "Motivación, comprensión de las emociones, atención plena a la emoción y flexibilidad cognitiva.",
+      "Después, conductas emocionales, sensaciones físicas, exposición emocional y prevención de recaídas."
+     ]
+    },
+    {
+     "titulo": "Acrónimo ARCO",
+     "puntos": [
+      "Antecedentes, respuestas y consecuencias de la emoción."
+     ]
+    },
+    {
+     "titulo": "Idea central",
+     "puntos": [
+      "Trata el neuroticismo y las reacciones aversivas a la emoción, comunes a ansiedad y depresión."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autor del Protocolo Unificado",
+     "r": "Barlow"
+    },
+    {
+     "p": "¿Incluye solución de problemas el Protocolo Unificado?",
+     "r": "No"
+    },
+    {
+     "p": "Acrónimo para analizar una emoción",
+     "r": "ARCO"
+    },
+    {
+     "p": "¿Qué se mide al provocar sensaciones físicas?",
+     "r": "Malestar y similitud"
+    },
+    {
+     "p": "¿Qué trata en común el Protocolo Unificado?",
+     "r": "Las reacciones aversivas a la emoción"
+    }
+   ]
+  },
+  {
+   "id": "tratamientos-35",
+   "nombre": "Práctica basada en la evidencia y factores del terapeuta",
+   "resumen": "Definiciones de la APA y variables que predicen el resultado.",
+   "hechos": [
+    {
+     "texto": "La práctica basada en la evidencia integra la mejor investigación, la pericia clínica y las características del paciente.",
+     "preguntas": [
+      "2024-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La evidencia basada en la práctica complementa a la práctica basada en la evidencia.",
+     "preguntas": [
+      "2025-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las habilidades de facilitación interpersonal reúnen fluidez, calidez, empatía y persuasión.",
+     "preguntas": [
+      "2024-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La economía de fichas es un factor específico, no un factor común.",
+     "preguntas": [
+      "2015-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El nivel de angustia previo es el mejor predictor del resultado, entre los que daba el examen.",
+     "preguntas": [
+      "2025-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Preguntar al paciente por la sesión es pedir feedback sobre el proceso.",
+     "preguntas": [
+      "2026-079"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Factores del cambio según Lambert",
+     "puntos": [
+      "Extraterapéuticos, 40 %; relación terapéutica, 30 %; expectativas, 15 %; técnica, 15 %."
+     ]
+    },
+    {
+     "titulo": "Conceptos",
+     "puntos": [
+      "Eficacia: funciona en condiciones controladas. Efectividad: funciona en la práctica habitual. Eficiencia: compensa su coste."
+     ]
+    },
+    {
+     "titulo": "Criterios de Chambless",
+     "puntos": [
+      "Bien establecido: dos ensayos de grupos independientes que superan a placebo u otro tratamiento."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tres pilares de la práctica basada en la evidencia",
+     "r": "Investigación, pericia clínica y paciente"
+    },
+    {
+     "p": "Concepto que cubre la brecha entre investigación y clínica",
+     "r": "Evidencia basada en la práctica"
+    },
+    {
+     "p": "Funciona en la práctica habitual",
+     "r": "Efectividad"
+    },
+    {
+     "p": "Peso de la relación terapéutica según Lambert",
+     "r": "30 %"
+    },
+    {
+     "p": "¿Es la economía de fichas un factor común?",
+     "r": "No, es específico"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-018": "tratamientos-09",
+  "2009-083": "tratamientos-05",
+  "2009-086": "tratamientos-03",
+  "2009-087": "tratamientos-03",
+  "2009-088": "tratamientos-03",
+  "2009-089": "tratamientos-05",
+  "2009-090": "tratamientos-05",
+  "2009-091": "tratamientos-05",
+  "2009-092": "tratamientos-02",
+  "2009-093": "tratamientos-02",
+  "2009-094": "tratamientos-01",
+  "2009-095": "tratamientos-02",
+  "2009-096": "tratamientos-01",
+  "2009-101": "tratamientos-03",
+  "2009-102": "tratamientos-07",
+  "2009-103": "tratamientos-07",
+  "2009-104": "tratamientos-07",
+  "2009-105": "tratamientos-07",
+  "2009-106": "tratamientos-06",
+  "2009-107": "tratamientos-06",
+  "2009-108": "tratamientos-31",
+  "2009-109": "tratamientos-08",
+  "2009-111": "tratamientos-31",
+  "2009-119": "tratamientos-03",
+  "2009-121": "tratamientos-15",
+  "2009-130": "tratamientos-16",
+  "2009-131": "tratamientos-06",
+  "2009-132": "tratamientos-14",
+  "2009-133": "tratamientos-15",
+  "2009-134": "tratamientos-21",
+  "2009-136": "tratamientos-17",
+  "2009-137": "tratamientos-13",
+  "2009-138": "tratamientos-14",
+  "2009-139": "tratamientos-21",
+  "2009-140": "tratamientos-14",
+  "2009-142": "tratamientos-09",
+  "2009-143": "tratamientos-19",
+  "2009-145": "tratamientos-13",
+  "2009-146": "tratamientos-11",
+  "2009-147": "tratamientos-08",
+  "2009-150": "tratamientos-17",
+  "2009-151": "tratamientos-24",
+  "2009-152": "tratamientos-24",
+  "2009-153": "tratamientos-08",
+  "2010-069": "tratamientos-18",
+  "2010-071": "tratamientos-18",
+  "2010-101": "tratamientos-03",
+  "2010-102": "tratamientos-02",
+  "2010-103": "tratamientos-10",
+  "2010-104": "tratamientos-10",
+  "2010-105": "tratamientos-10",
+  "2010-106": "tratamientos-10",
+  "2010-107": "tratamientos-09",
+  "2010-108": "tratamientos-04",
+  "2010-109": "tratamientos-04",
+  "2010-110": "tratamientos-04",
+  "2010-111": "tratamientos-01",
+  "2010-112": "tratamientos-05",
+  "2010-113": "tratamientos-05",
+  "2010-114": "tratamientos-06",
+  "2010-115": "tratamientos-06",
+  "2010-116": "tratamientos-03",
+  "2010-118": "tratamientos-02",
+  "2010-123": "tratamientos-02",
+  "2010-125": "tratamientos-07",
+  "2010-127": "tratamientos-07",
+  "2010-129": "tratamientos-06",
+  "2010-130": "tratamientos-06",
+  "2010-131": "tratamientos-26",
+  "2010-132": "tratamientos-16",
+  "2010-133": "tratamientos-21",
+  "2010-134": "tratamientos-12",
+  "2010-135": "tratamientos-17",
+  "2010-136": "tratamientos-21",
+  "2010-137": "tratamientos-16",
+  "2010-138": "tratamientos-20",
+  "2010-140": "tratamientos-19",
+  "2010-141": "tratamientos-18",
+  "2010-142": "tratamientos-15",
+  "2010-143": "tratamientos-15",
+  "2010-144": "tratamientos-14",
+  "2010-146": "tratamientos-13",
+  "2010-147": "tratamientos-12",
+  "2010-148": "tratamientos-08",
+  "2010-149": "tratamientos-08",
+  "2010-150": "tratamientos-08",
+  "2010-151": "tratamientos-12",
+  "2010-152": "tratamientos-24",
+  "2010-156": "tratamientos-31",
+  "2010-162": "tratamientos-25",
+  "2010-164": "tratamientos-25",
+  "2010-168": "tratamientos-24",
+  "2011-066": "tratamientos-06",
+  "2011-105": "tratamientos-02",
+  "2011-106": "tratamientos-03",
+  "2011-131": "tratamientos-04",
+  "2011-132": "tratamientos-07",
+  "2011-133": "tratamientos-07",
+  "2011-134": "tratamientos-02",
+  "2011-135": "tratamientos-06",
+  "2011-136": "tratamientos-05",
+  "2011-137": "tratamientos-07",
+  "2011-138": "tratamientos-01",
+  "2011-139": "tratamientos-05",
+  "2011-140": "tratamientos-05",
+  "2011-143": "tratamientos-10",
+  "2011-144": "tratamientos-03",
+  "2011-145": "tratamientos-08",
+  "2011-146": "tratamientos-09",
+  "2011-149": "tratamientos-06",
+  "2011-150": "tratamientos-06",
+  "2011-166": "tratamientos-11",
+  "2011-168": "tratamientos-16",
+  "2011-170": "tratamientos-12",
+  "2011-173": "tratamientos-13",
+  "2011-175": "tratamientos-21",
+  "2011-176": "tratamientos-26",
+  "2011-177": "tratamientos-17",
+  "2011-180": "tratamientos-14",
+  "2011-181": "tratamientos-13",
+  "2011-182": "tratamientos-08",
+  "2011-183": "tratamientos-12",
+  "2011-184": "tratamientos-11",
+  "2011-187": "tratamientos-23",
+  "2011-188": "tratamientos-22",
+  "2011-189": "tratamientos-22",
+  "2011-190": "tratamientos-18",
+  "2011-191": "tratamientos-18",
+  "2011-199": "tratamientos-25",
+  "2011-201": "tratamientos-27",
+  "2011-202": "tratamientos-25",
+  "2011-205": "tratamientos-22",
+  "2011-206": "tratamientos-23",
+  "2011-208": "tratamientos-22",
+  "2011-209": "tratamientos-25",
+  "2011-210": "tratamientos-18",
+  "2012-101": "tratamientos-08",
+  "2012-103": "tratamientos-07",
+  "2012-105": "tratamientos-05",
+  "2012-107": "tratamientos-02",
+  "2012-109": "tratamientos-02",
+  "2012-110": "tratamientos-03",
+  "2012-111": "tratamientos-02",
+  "2012-112": "tratamientos-03",
+  "2012-114": "tratamientos-09",
+  "2012-115": "tratamientos-03",
+  "2012-116": "tratamientos-06",
+  "2012-117": "tratamientos-08",
+  "2012-120": "tratamientos-05",
+  "2012-121": "tratamientos-21",
+  "2012-122": "tratamientos-21",
+  "2012-123": "tratamientos-21",
+  "2012-124": "tratamientos-08",
+  "2012-125": "tratamientos-08",
+  "2012-126": "tratamientos-08",
+  "2012-127": "tratamientos-08",
+  "2012-129": "tratamientos-11",
+  "2012-130": "tratamientos-11",
+  "2012-131": "tratamientos-21",
+  "2012-132": "tratamientos-08",
+  "2012-134": "tratamientos-13",
+  "2012-135": "tratamientos-23",
+  "2012-136": "tratamientos-25",
+  "2012-137": "tratamientos-22",
+  "2012-138": "tratamientos-23",
+  "2012-139": "tratamientos-25",
+  "2012-140": "tratamientos-22",
+  "2012-141": "tratamientos-22",
+  "2012-142": "tratamientos-23",
+  "2012-143": "tratamientos-05",
+  "2012-145": "tratamientos-18",
+  "2012-146": "tratamientos-19",
+  "2012-150": "tratamientos-27",
+  "2012-151": "tratamientos-25",
+  "2012-152": "tratamientos-25",
+  "2012-153": "tratamientos-25",
+  "2012-154": "tratamientos-31",
+  "2012-155": "tratamientos-22",
+  "2012-157": "tratamientos-20",
+  "2012-159": "tratamientos-14",
+  "2012-160": "tratamientos-14",
+  "2012-161": "tratamientos-14",
+  "2012-163": "tratamientos-16",
+  "2012-164": "tratamientos-32",
+  "2012-165": "tratamientos-16",
+  "2012-166": "tratamientos-29",
+  "2012-167": "tratamientos-02",
+  "2012-172": "tratamientos-05",
+  "2012-205": "tratamientos-14",
+  "2012-208": "tratamientos-27",
+  "2012-216": "tratamientos-08",
+  "2013-084": "tratamientos-22",
+  "2013-097": "tratamientos-12",
+  "2013-138": "tratamientos-14",
+  "2013-141": "tratamientos-19",
+  "2013-144": "tratamientos-20",
+  "2013-146": "tratamientos-27",
+  "2013-148": "tratamientos-27",
+  "2013-149": "tratamientos-30",
+  "2013-150": "tratamientos-29",
+  "2013-151": "tratamientos-27",
+  "2013-152": "tratamientos-27",
+  "2013-153": "tratamientos-16",
+  "2013-154": "tratamientos-16",
+  "2013-155": "tratamientos-16",
+  "2013-156": "tratamientos-17",
+  "2013-157": "tratamientos-32",
+  "2013-158": "tratamientos-08",
+  "2013-159": "tratamientos-08",
+  "2013-160": "tratamientos-12",
+  "2013-161": "tratamientos-11",
+  "2013-162": "tratamientos-12",
+  "2013-163": "tratamientos-12",
+  "2013-164": "tratamientos-15",
+  "2013-165": "tratamientos-15",
+  "2013-166": "tratamientos-11",
+  "2013-167": "tratamientos-11",
+  "2013-168": "tratamientos-13",
+  "2013-169": "tratamientos-13",
+  "2013-175": "tratamientos-26",
+  "2013-177": "tratamientos-21",
+  "2013-181": "tratamientos-26",
+  "2013-182": "tratamientos-01",
+  "2013-183": "tratamientos-10",
+  "2013-184": "tratamientos-04",
+  "2013-186": "tratamientos-03",
+  "2013-189": "tratamientos-09",
+  "2013-190": "tratamientos-04",
+  "2013-191": "tratamientos-08",
+  "2013-192": "tratamientos-01",
+  "2013-195": "tratamientos-04",
+  "2013-196": "tratamientos-02",
+  "2013-220": "tratamientos-22",
+  "2013-221": "tratamientos-22",
+  "2013-222": "tratamientos-23",
+  "2013-225": "tratamientos-04",
+  "2013-228": "tratamientos-25",
+  "2014-103": "tratamientos-23",
+  "2014-104": "tratamientos-22",
+  "2014-105": "tratamientos-22",
+  "2014-106": "tratamientos-26",
+  "2014-109": "tratamientos-33",
+  "2014-112": "tratamientos-10",
+  "2014-113": "tratamientos-10",
+  "2014-114": "tratamientos-01",
+  "2014-115": "tratamientos-08",
+  "2014-117": "tratamientos-19",
+  "2014-118": "tratamientos-18",
+  "2014-119": "tratamientos-18",
+  "2014-122": "tratamientos-12",
+  "2014-126": "tratamientos-05",
+  "2014-128": "tratamientos-09",
+  "2014-129": "tratamientos-18",
+  "2014-133": "tratamientos-05",
+  "2014-140": "tratamientos-21",
+  "2014-141": "tratamientos-21",
+  "2014-142": "tratamientos-21",
+  "2014-143": "tratamientos-28",
+  "2014-144": "tratamientos-30",
+  "2014-147": "tratamientos-27",
+  "2014-148": "tratamientos-29",
+  "2014-149": "tratamientos-20",
+  "2014-151": "tratamientos-11",
+  "2014-152": "tratamientos-08",
+  "2014-154": "tratamientos-11",
+  "2014-155": "tratamientos-12",
+  "2014-156": "tratamientos-13",
+  "2014-162": "tratamientos-12",
+  "2014-181": "tratamientos-23",
+  "2014-222": "tratamientos-18",
+  "2014-232": "tratamientos-11",
+  "2015-102": "tratamientos-29",
+  "2015-129": "tratamientos-08",
+  "2015-130": "tratamientos-33",
+  "2015-132": "tratamientos-03",
+  "2015-133": "tratamientos-09",
+  "2015-134": "tratamientos-33",
+  "2015-135": "tratamientos-01",
+  "2015-136": "tratamientos-09",
+  "2015-138": "tratamientos-07",
+  "2015-145": "tratamientos-10",
+  "2015-147": "tratamientos-35",
+  "2015-149": "tratamientos-05",
+  "2015-162": "tratamientos-27",
+  "2015-163": "tratamientos-30",
+  "2015-165": "tratamientos-27",
+  "2015-167": "tratamientos-29",
+  "2015-172": "tratamientos-26",
+  "2015-173": "tratamientos-21",
+  "2015-175": "tratamientos-16",
+  "2015-176": "tratamientos-16",
+  "2015-177": "tratamientos-17",
+  "2015-178": "tratamientos-23",
+  "2015-179": "tratamientos-22",
+  "2015-180": "tratamientos-23",
+  "2015-181": "tratamientos-19",
+  "2015-183": "tratamientos-18",
+  "2015-184": "tratamientos-19",
+  "2015-185": "tratamientos-18",
+  "2015-186": "tratamientos-19",
+  "2015-188": "tratamientos-09",
+  "2015-191": "tratamientos-08",
+  "2015-192": "tratamientos-05",
+  "2015-193": "tratamientos-12",
+  "2015-194": "tratamientos-15",
+  "2015-195": "tratamientos-15",
+  "2015-196": "tratamientos-08",
+  "2015-197": "tratamientos-11",
+  "2015-198": "tratamientos-11",
+  "2015-199": "tratamientos-11",
+  "2015-200": "tratamientos-33",
+  "2015-201": "tratamientos-08",
+  "2015-202": "tratamientos-13",
+  "2015-203": "tratamientos-14",
+  "2015-204": "tratamientos-13",
+  "2016-068": "tratamientos-14",
+  "2016-069": "tratamientos-14",
+  "2016-070": "tratamientos-14",
+  "2016-071": "tratamientos-14",
+  "2016-073": "tratamientos-33",
+  "2016-074": "tratamientos-12",
+  "2016-075": "tratamientos-12",
+  "2016-076": "tratamientos-15",
+  "2016-077": "tratamientos-15",
+  "2016-078": "tratamientos-15",
+  "2016-079": "tratamientos-08",
+  "2016-080": "tratamientos-13",
+  "2016-095": "tratamientos-19",
+  "2016-096": "tratamientos-09",
+  "2016-097": "tratamientos-19",
+  "2016-098": "tratamientos-20",
+  "2016-099": "tratamientos-23",
+  "2016-101": "tratamientos-22",
+  "2016-102": "tratamientos-24",
+  "2016-111": "tratamientos-10",
+  "2016-112": "tratamientos-08",
+  "2016-113": "tratamientos-14",
+  "2016-115": "tratamientos-08",
+  "2016-116": "tratamientos-17",
+  "2016-119": "tratamientos-26",
+  "2016-120": "tratamientos-26",
+  "2016-123": "tratamientos-27",
+  "2016-126": "tratamientos-30",
+  "2016-127": "tratamientos-29",
+  "2016-129": "tratamientos-21",
+  "2016-130": "tratamientos-05",
+  "2016-132": "tratamientos-05",
+  "2016-133": "tratamientos-11",
+  "2016-201": "tratamientos-19",
+  "2016-232": "tratamientos-12",
+  "2017-115": "tratamientos-18",
+  "2017-121": "tratamientos-19",
+  "2017-122": "tratamientos-19",
+  "2017-123": "tratamientos-20",
+  "2017-133": "tratamientos-26",
+  "2017-135": "tratamientos-14",
+  "2017-137": "tratamientos-13",
+  "2017-138": "tratamientos-08",
+  "2017-139": "tratamientos-13",
+  "2017-140": "tratamientos-14",
+  "2017-141": "tratamientos-11",
+  "2017-142": "tratamientos-11",
+  "2017-143": "tratamientos-14",
+  "2017-144": "tratamientos-15",
+  "2017-145": "tratamientos-14",
+  "2017-146": "tratamientos-12",
+  "2017-157": "tratamientos-09",
+  "2017-164": "tratamientos-29",
+  "2017-166": "tratamientos-30",
+  "2017-167": "tratamientos-29",
+  "2017-168": "tratamientos-27",
+  "2017-169": "tratamientos-29",
+  "2017-170": "tratamientos-27",
+  "2017-173": "tratamientos-21",
+  "2017-174": "tratamientos-21",
+  "2017-175": "tratamientos-22",
+  "2017-176": "tratamientos-24",
+  "2017-177": "tratamientos-22",
+  "2017-203": "tratamientos-01",
+  "2017-205": "tratamientos-08",
+  "2017-207": "tratamientos-02",
+  "2021-040": "tratamientos-17",
+  "2021-041": "tratamientos-02",
+  "2021-042": "tratamientos-01",
+  "2021-055": "tratamientos-31",
+  "2021-059": "tratamientos-31",
+  "2021-072": "tratamientos-11",
+  "2021-087": "tratamientos-13",
+  "2021-094": "tratamientos-31",
+  "2021-133": "tratamientos-28",
+  "2021-136": "tratamientos-29",
+  "2021-137": "tratamientos-33",
+  "2021-139": "tratamientos-14",
+  "2021-140": "tratamientos-13",
+  "2021-141": "tratamientos-12",
+  "2021-147": "tratamientos-06",
+  "2021-148": "tratamientos-23",
+  "2021-149": "tratamientos-10",
+  "2021-152": "tratamientos-07",
+  "2021-158": "tratamientos-27",
+  "2021-159": "tratamientos-29",
+  "2021-160": "tratamientos-27",
+  "2021-162": "tratamientos-25",
+  "2021-163": "tratamientos-32",
+  "2021-164": "tratamientos-16",
+  "2021-167": "tratamientos-12",
+  "2021-168": "tratamientos-11",
+  "2021-169": "tratamientos-34",
+  "2021-174": "tratamientos-19",
+  "2021-175": "tratamientos-18",
+  "2022-052": "tratamientos-23",
+  "2022-107": "tratamientos-21",
+  "2022-109": "tratamientos-25",
+  "2022-130": "tratamientos-21",
+  "2022-131": "tratamientos-17",
+  "2022-132": "tratamientos-14",
+  "2022-133": "tratamientos-14",
+  "2022-136": "tratamientos-28",
+  "2022-137": "tratamientos-19",
+  "2022-139": "tratamientos-28",
+  "2022-142": "tratamientos-15",
+  "2022-143": "tratamientos-15",
+  "2022-145": "tratamientos-15",
+  "2022-146": "tratamientos-22",
+  "2022-147": "tratamientos-22",
+  "2022-148": "tratamientos-21",
+  "2022-149": "tratamientos-25",
+  "2022-150": "tratamientos-24",
+  "2022-153": "tratamientos-25",
+  "2022-154": "tratamientos-32",
+  "2022-155": "tratamientos-16",
+  "2022-156": "tratamientos-19",
+  "2022-157": "tratamientos-20",
+  "2022-168": "tratamientos-32",
+  "2022-169": "tratamientos-28",
+  "2022-171": "tratamientos-19",
+  "2022-172": "tratamientos-18",
+  "2022-173": "tratamientos-30",
+  "2022-174": "tratamientos-28",
+  "2022-176": "tratamientos-26",
+  "2022-177": "tratamientos-16",
+  "2022-178": "tratamientos-26",
+  "2022-179": "tratamientos-19",
+  "2022-180": "tratamientos-30",
+  "2022-181": "tratamientos-28",
+  "2022-182": "tratamientos-30",
+  "2022-186": "tratamientos-34",
+  "2022-188": "tratamientos-21",
+  "2022-205": "tratamientos-22",
+  "2023-023": "tratamientos-33",
+  "2023-075": "tratamientos-16",
+  "2023-140": "tratamientos-26",
+  "2023-150": "tratamientos-27",
+  "2023-154": "tratamientos-04",
+  "2023-156": "tratamientos-18",
+  "2023-158": "tratamientos-18",
+  "2023-159": "tratamientos-29",
+  "2023-160": "tratamientos-29",
+  "2023-161": "tratamientos-29",
+  "2023-162": "tratamientos-29",
+  "2023-163": "tratamientos-29",
+  "2023-165": "tratamientos-30",
+  "2023-166": "tratamientos-25",
+  "2023-167": "tratamientos-25",
+  "2023-168": "tratamientos-25",
+  "2023-169": "tratamientos-22",
+  "2023-170": "tratamientos-23",
+  "2023-171": "tratamientos-22",
+  "2023-172": "tratamientos-21",
+  "2023-173": "tratamientos-21",
+  "2023-175": "tratamientos-14",
+  "2023-176": "tratamientos-14",
+  "2023-177": "tratamientos-15",
+  "2023-179": "tratamientos-15",
+  "2023-180": "tratamientos-15",
+  "2023-181": "tratamientos-07",
+  "2023-182": "tratamientos-07",
+  "2023-183": "tratamientos-08",
+  "2023-189": "tratamientos-16",
+  "2023-194": "tratamientos-34",
+  "2023-203": "tratamientos-13",
+  "2023-204": "tratamientos-19",
+  "2023-206": "tratamientos-08",
+  "2024-062": "tratamientos-35",
+  "2024-063": "tratamientos-35",
+  "2024-067": "tratamientos-22",
+  "2024-068": "tratamientos-22",
+  "2024-069": "tratamientos-24",
+  "2024-087": "tratamientos-29",
+  "2024-088": "tratamientos-29",
+  "2024-090": "tratamientos-15",
+  "2024-096": "tratamientos-33",
+  "2024-097": "tratamientos-26",
+  "2024-116": "tratamientos-21",
+  "2024-117": "tratamientos-21",
+  "2024-118": "tratamientos-21",
+  "2024-125": "tratamientos-11",
+  "2024-126": "tratamientos-11",
+  "2024-127": "tratamientos-13",
+  "2024-128": "tratamientos-13",
+  "2024-129": "tratamientos-34",
+  "2024-146": "tratamientos-25",
+  "2024-156": "tratamientos-09",
+  "2024-162": "tratamientos-27",
+  "2024-163": "tratamientos-28",
+  "2024-164": "tratamientos-27",
+  "2024-165": "tratamientos-27",
+  "2024-166": "tratamientos-27",
+  "2024-181": "tratamientos-34",
+  "2024-205": "tratamientos-23",
+  "2024-206": "tratamientos-34",
+  "2024-208": "tratamientos-27",
+  "2025-024": "tratamientos-09",
+  "2025-083": "tratamientos-18",
+  "2025-086": "tratamientos-35",
+  "2025-091": "tratamientos-23",
+  "2025-098": "tratamientos-26",
+  "2025-099": "tratamientos-26",
+  "2025-114": "tratamientos-14",
+  "2025-119": "tratamientos-14",
+  "2025-121": "tratamientos-22",
+  "2025-122": "tratamientos-32",
+  "2025-124": "tratamientos-15",
+  "2025-135": "tratamientos-20",
+  "2025-137": "tratamientos-23",
+  "2025-138": "tratamientos-35",
+  "2025-157": "tratamientos-28",
+  "2025-158": "tratamientos-29",
+  "2025-162": "tratamientos-30",
+  "2025-163": "tratamientos-30",
+  "2025-164": "tratamientos-27",
+  "2025-165": "tratamientos-27",
+  "2025-166": "tratamientos-28",
+  "2025-209": "tratamientos-08",
+  "2026-079": "tratamientos-35",
+  "2026-087": "tratamientos-14",
+  "2026-093": "tratamientos-27",
+  "2026-099": "tratamientos-21",
+  "2026-100": "tratamientos-31",
+  "2026-109": "tratamientos-24",
+  "2026-118": "tratamientos-18",
+  "2026-126": "tratamientos-15",
+  "2026-131": "tratamientos-27",
+  "2026-143": "tratamientos-32",
+  "2026-146": "tratamientos-29",
+  "2026-154": "tratamientos-11",
+  "2026-155": "tratamientos-11",
+  "2026-156": "tratamientos-16",
+  "2026-157": "tratamientos-16",
+  "2026-158": "tratamientos-16",
+  "2026-204": "tratamientos-21"
+ }
+}

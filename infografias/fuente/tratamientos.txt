@@ -1,0 +1,288 @@
+@tratamientos-01|Objetivo|Técnica|Clave
+a1=Crear una conducta; a2=Reducir una conducta; a3=Cambiar el valor de un reforzador
+b1=Moldeamiento; b2=Encadenamiento hacia atrás; b3=Refuerzo de otras conductas; b4=Refuerzo de incompatibles; b5=Extinción; b6=Saciación
+c1=Aproximaciones sucesivas; c2=Primero, el último paso; c3=Se premia la ausencia; c4=No pueden darse a la vez; c5=Combinar con refuerzo positivo; c6=Estallido inicial; c7=Repetir demasiado el premio
+a1>b1 con 1,2; a1>b2 con 3,15; a2>b3 con 6; a2>b4 con 4; a2>b5 con 8; a3>b6 por 7; b1>c1 refuerza 1; b2>c2 enseña 3; b3>c3 porque 5,10; b4>c4 porque 11; b5>c5 conviene 8; b5>c6 puede dar un 13; b6>c7 ocurre al 7
+T Fenómeno de la extinción|Cuándo
+r Estallido|Al principio|13
+r Recuperación espontánea|Después|14
+@tratamientos-02|Tipo|Técnica|Detalle
+a1=Castigo negativo; a2=Castigo con parte educativa; a3=Programas de refuerzo
+b1=Tiempo fuera; b2=Coste de respuesta; b3=Sobrecorrección; b4=Economía de fichas; b5=Contrato conductual
+c1=Un minuto por año de edad; c2=Recargo por impago; c3=Limpiar lo que ha tirado; c4=Reforzadores de apoyo; c5=Alargar el tiempo de canje; c6=Acuerdo escrito; c7=Muestreo inicial
+a1>b1 incluye 1; a1>b2 incluye 2; a2>b3 es la 8; a3>b4 incluyen 9; a3>b5 incluyen 14; b1>c1 suele durar 6; b2>c2 por ejemplo 3; b3>c3 por ejemplo 7; b4>c7 empieza por el 9,20; b4>c4 se canjea por 10; b4>c5 se retira al 11; b5>c6 es un 14
+T Tiempo fuera|Qué ve la persona
+r De observación|Ve la actividad|17
+r De exclusión|Está en la sala sin verla|5,18
+r De aislamiento|Sale a otro lugar|19
+@tratamientos-03|Grupo|Técnica|Detalle
+a1=Encubiertas; a2=Aversivas; a3=Control del pensamiento
+b1=Sensibilización encubierta; b2=Sensibilización asistida; b3=Ensayo encubierto; b4=Aserción encubierta; b5=Bloqueo facial; b6=Detención del pensamiento
+c1=Autor: Cautela; c2=Imagen con náusea; c3=Olor real repelente; c4=Practicar en la imaginación; c5=Decirse «puedo hacerlo»; c6=En cuanto surge la idea; c7=Último recurso
+a1>b1 incluyen 1,2; a1>b2 incluyen 4; a1>b3 incluyen 7; a1>b4 incluyen 8; a2>b5 incluyen el 10; a3>b6 usa la 9; b1>c1 su 1; b1>c2 asocia una 2; b2>c3 añade un 4; b3>c4 es 7; b4>c5 es 8; b6>c6 se aplica 9; a2>c7 hoy son el 18
+T Supuesto de Cautela|Idea
+r Homogeneidad|Mismas leyes que lo manifiesto|14
+r Interacción|Se influyen|5,15
+r Aprendizaje|Se aprenden igual|16
+@tratamientos-04|Base|Estrategia|Ejemplo o detalle
+a1=Autocontrol; a2=Modelo de Kanfer; a3=Mischel
+b1=Control de estímulos; b2=Programación conductual; b3=Autoobservación; b4=Autoevaluación; b5=Autorreforzamiento; b6=Demora de la gratificación
+c1=Quitar los ceniceros; c2=Dejar las tarjetas en casa; c3=Autocontrato; c4=Premio mayor posterior; c5=Eliminar estímulos discriminativos
+a1>b1 usa 2,3; a1>b2 usa 2; a2>b3 fase de 7; a2>b4 fase de 7; a2>b5 fase de 7; a3>b6 aportó la 6; b1>c1 por ejemplo 4; b1>c2 por ejemplo 4; b1>c5 consiste en 4,8; b2>c3 incluye el 10; b6>c4 espera un 11
+T Consejo|Motivo
+r Cortar los primeros eslabones|Aumenta el éxito|5
+r Crear señales|Favorecen la conducta deseada|9
+@tratamientos-05|Proceso|Tipo o técnica|Rasgo
+a1=Modelado; a2=Entrenamiento en habilidades; a3=Técnicas asertivas
+b1=Simbólico; b2=Múltiple; b3=De afrontamiento; b4=Participante; b5=Ensayo de conducta; b6=Disco rayado; b7=Sándwich; b8=Aserción positiva
+c1=Vídeo o audio; c2=Generalización; c3=Más eficaz en fobias; c4=Suma exposición y ayudas; c5=Componente básico; c6=Repite la postura; c7=Crítica entre dos elogios; c8=Expresa afecto
+a1>b1 puede ser 4; a1>b2 puede ser 6; a1>b3 puede ser 7; a1>b4 puede ser 9; a2>b5 incluye el 11,19; a3>b6 incluyen el 15; a3>b7 incluyen el 16; a3>b8 incluyen la 18; b1>c1 usa 4; b2>c2 mejora la 6; b3>c3 es el 7; b4>c4 porque 9; b5>c5 es un 11; b6>c6 porque 15; b7>c7 es la 16; b8>c8 porque 18
+T Modelo explicativo|Qué falla
+r Déficit de habilidades|No se aprendieron|21
+r Ansiedad condicionada|La ansiedad las bloquea|13,22
+r Percepción social|Se leen mal las señales|24
+@tratamientos-06|Método|Variante o señal|Detalle
+a1=Relajación progresiva; a2=Entrenamiento autógeno; a3=Respiración; a4=Biofeedback
+b1=Relajación diferencial; b2=Ciclo inferior; b3=Ciclo superior; b4=Diafragmática; b5=Temperatura; b6=Electromiográfico
+c1=Solo los músculos necesarios; c2=Calor y pesadez; c3=Funciones mentales; c4=Baja la activación; c5=Migraña; c6=Cefalea tensional; c7=Espirar de forma prolongada
+a1>b1 tiene la 2; a2>b2 tiene un 14; a2>b3 tiene un 5; a3>b4 la más indicada: 9; a4>b5 puede ser de 11; a4>b6 puede ser 16; b1>c1 tensa 1; b2>c2 induce 4,14; b3>c3 se centra en 5; b4>c4 porque 9; b5>c5 en la 11,17; b6>c6 en la 16; a3>c7 en el pánico 10
+T Problema al practicar|Solución
+r Calambres|Tensar menos y menos tiempo|7
+r Dormirse|Cambiar de hora|8
+@tratamientos-07|Técnica|Rasgo|Explicación o autor
+a1=Desensibilización sistemática; a2=Implosión; a3=Inundación; a4=Por contacto
+b1=Gradual; b2=Solo en imaginación; b3=Intensidad alta desde el inicio; b4=Modelado participante; b5=Impide el escape
+c1=Condicionamiento clásico, Wolpe; c2=Habituación, Lader y Mathews; c3=Origen psicodinámico; c4=Stampfl y Levis; c5=Mejor en vivo
+a1>b1 es 15; a1>c1 se explicó por 1; a1>c2 también por 3; a2>b2 se hace 10,17; a2>b3 usa 17; a2>b5 también 13; a2>c4 sus autores 10; b2>c3 explora el 11; a3>b3 usa 16; a3>c5 funciona 14; a4>b4 es un 5
+T Pregunta|Respuesta
+r ¿Es imprescindible relajarse?|No|2
+r Habituación dual|Watts|4
+@tratamientos-08|Situación|Procedimiento|Efecto o motivo
+a1=Fobia específica; a2=Fobia a la sangre; a3=Fobia a volar; a4=Temor a las sensaciones
+b1=Exposición en vivo; b2=Tensión aplicada; b3=Realidad virtual; b4=Exposición interoceptiva; b5=Varios contextos; b6=Sesiones largas
+c1=La más eficaz; c2=Evita el desmayo; c3=Difícil acceso al estímulo; c4=Menos efecto de renovación; c5=Mejores que las breves; c6=Trendelenburg
+a1>b1 de elección 1,2; b1>c1 es 2,3; a1>b5 conviene usar 10; b5>c4 produce 10; a1>b6 conviene usar 4; b6>c5 son 4; a2>b2 se añade 15; b2>c2 porque 16; a2>c6 posición de 17; a3>b3 es útil la 19; b3>c3 por el 19; a4>b4 se añade 13
+T Parámetro|Dato
+r Ritmo|Según la preferencia del paciente|6
+r Distracción|Debe evitarse|8
+r Exposición masiva|Mejor resultado inmediato|5
+@tratamientos-09|Nivel|Contenido|Técnica o ejemplo
+a1=Productos; a2=Procesos; a3=Estructuras
+b1=Pensamientos automáticos; b2=Pensamiento dicotómico; b3=Inferencia arbitraria; b4=Personalización; b5=Generalización excesiva; b6=Supuestos y esquemas
+c1=Registro diario; c2=Escalas de 0 a 10; c3=Concluir sin datos; c4=Culparse sin base; c5=«Nunca será feliz»; c6=Flecha descendente
+a1>b1 son los 1,13; a2>b2 incluyen el 2,14; a2>b3 incluyen la 4; a2>b4 incluyen la 5; a2>b5 incluyen la 6; a3>b6 son los 15; b1>c1 se captan con 8; b2>c2 se corrige con 3; b3>c3 es 4; b4>c4 es 5; b5>c5 por ejemplo 6; b6>c6 se buscan con 7
+T Técnica|Tipo
+r Prueba de realidad|Conductual|9
+r Reatribución|Cognitiva|10
+@tratamientos-10|Programa|Fase o elemento|Detalle
+a1=Solución de problemas; a2=Inoculación de estrés; a3=Autoinstrucciones; a4=Ciencia personal
+b1=Generación de alternativas; b2=Estilo evitativo; b3=Estilo impulsivo-descuidado; b4=Fase educativa; b5=Modelos de Lazarus y Murphy; b6=Fase encubierta
+c1=Cantidad y variedad; c2=Aplazar el juicio; c3=Tormenta de ideas; c4=D'Zurilla y Nezu; c5=Jaremko; c6=Final del entrenamiento; c7=Mahoney
+a1>b1 incluye la 8; a1>b2 describe un 3; a1>b3 describe un 3; b2>c4 según 3; b3>c4 según 3; b1>c1 exige 1; b1>c2 exige 1; b1>c3 usa la 2; a2>b4 empieza por la 9; a2>b5 se apoya en 5; b4>c5 la sistematizó 6; a3>b6 acaba en la 7; b6>c6 es el 7; a4>c7 la propuso 4
+T Programa|Autor
+r Solución de problemas|D'Zurilla y Nezu|3
+r Inoculación de estrés|Meichenbaum|10
+@tratamientos-11|Trastorno|Programa o técnica|Rasgo
+a1=Pánico; a2=Agorafobia
+b1=Programa de Barlow; b2=Programa de Clark; b3=Relajación aplicada; b4=Entrenamiento en respiración; b5=Exposición en vivo; b6=Práctica programada
+c1=Exposición interoceptiva; c2=Interpretación catastrófica; c3=Probablemente eficaz; c4=El componente más cuestionado; c5=Coterapeuta no profesional; c6=La más eficaz
+a1>b1 se trata con 2,3; a1>b2 se trata con 3; a1>b3 también con 5; a1>b4 se discute el 6; b1>c1 da centro a la 2; b2>c2 trabaja la 3,17; b3>c3 está como 5; b4>c4 es 6; a2>b5 se trata con 13; a2>b6 se ha usado la 14; b5>c6 es 13; b6>c5 usa un 14
+T Aspecto|Dato
+r Respiración lenta|No debe servir para evitar|7
+r Terapia intensiva|Empieza por lo más temido|10
+@tratamientos-12|Factor|Técnica o programa|Resultado
+a1=Autoimagen distorsionada; a2=Conductas de seguridad; a3=Autoconciencia excesiva; a4=Evitación
+b1=Vídeo-feedback; b2=Abandonarlas; b3=Entrenamiento atencional; b4=Exposición en vivo; b5=Programa de Heimberg
+c1=Corrige la ejecución imaginada; c2=Permite desconfirmar el temor; c3=Atención hacia fuera; c4=Componente esencial; c5=Formato de grupo; c6=Mejor si se hace entre sesiones
+a1>b1 se corrige con 3; a2>b2 conviene 4; a3>b3 se trata con 5; a4>b4 se trata con 1; a4>b5 se trata con 8; b1>c1 porque 3,15; b2>c2 así se 4; b3>c3 dirige la 5; b4>c4 es el 1; b4>c6 funciona 12; b5>c5 usa 8
+T Formato|Dato
+r Grupo|Igual de efectivo y más barato|10
+r Clark y Wells|No suele ser grupal|9
+@tratamientos-13|Autor|Concepto|Técnica
+a1=Borkovec; a2=Dugas; a3=Wells; a4=Newman
+b1=Preocupación como evitación; b2=Intolerancia a la incertidumbre; b3=Metacreencias; b4=Problemas interpersonales
+c1=Procesamiento elaborativo del presente; c2=Exposición a la incertidumbre; c3=Solución de problemas; c4=Exposición funcional cognitiva; c5=Terapia metacognitiva
+a1>b1 entiende la 16; a2>b2 propone la 17; a3>b3 propone las 18; a4>b4 destaca los 14; a1>c1 aportó el 13; b2>c2 se trata con 8; a2>c3 si el problema es real 6,7; a2>c4 si es improbable 6; b3>c5 se tratan con 9
+T Preocupación según Wells|Sobre qué
+r Tipo 1|Situaciones|11
+r Tipo 2|La propia preocupación|10
+@tratamientos-14|Elemento|Procedimiento|Resultado
+a1=Rituales; a2=Obsesiones sin compulsión; a3=Valoración de la intrusión; a4=Petición de tranquilidad; a5=Detener el pensamiento
+b1=Prevención de respuesta; b2=Exposición grabada; b3=Terapia cognitiva; b4=No reasegurar; b5=Oso blanco
+c1=Baja la ansiedad sin neutralizar; c2=En torno al 25 % no se adhiere; c3=Obsesión como «ruido»; c4=Suprimir aumenta la idea; c5=Contraindicado; c6=Anotar las dudas
+a1>b1 se tratan con 4; a2>b2 se tratan con 9; a3>b3 se cambia con 16; a4>b4 el terapeuta debe 22; a5>b5 se desmonta con 13; a5>c5 está 11; b1>c1 logra que 3; b1>c2 pero 6; b3>c3 enseña a ver la 17; b4>c6 se pide 23; b5>c4 muestra que 13
+T Fusión pensamiento-acción|Idea
+r Moral|Pensarlo es tan malo como hacerlo|27
+r De probabilidad|Pensarlo lo hace más probable|27
+@tratamientos-15|Situación|Terapia|Detalle
+a1=Estrés postraumático; a2=Culpa asociada; a3=Creencias sobre el mundo
+b1=Exposición prolongada; b2=Procesamiento cognitivo; b3=EMDR; b4=Reestructuración
+c1=Autora: Foa; c2=Peor respuesta con ira o culpa; c3=Narrativa escrita; c4=Seguridad, confianza, poder; c5=Movimientos oculares discutidos; c6=Instala una cognición positiva
+a1>b1 primera elección 1; a1>b2 también nivel alto 2; a1>b3 también nivel alto 2; a2>b2 se recomienda 5; a3>b4 se trabajan con 4; b1>c1 su 1,16; b1>c2 tiene 8; b2>c3 incluye una 6; b2>c4 trabaja áreas como 7; b3>c5 usa 12; b3>c6 en una fase 13
+T No es terapia de elección|Motivo
+r Inoculación de estrés|No se centra en el trauma|14
+r Debriefing inmediato|No previene el trastorno|17
+@tratamientos-16|Problema|Programa|Elemento propio
+a1=Hipocondría; a2=Somatización; a3=Dolor crónico
+b1=Warwick y Salkovskis; b2=Barsky; b3=Botella y Martínez; b4=Woolfolk y Allen; b5=Clare Philips
+c1=Hipótesis alternativa; c2=Prevención de respuesta; c3=Amplificación somatosensorial; c4=Hora de preocuparse; c5=Terapia de Greenberg; c6=Familia que no tranquiliza
+a1>b1 se trata con 1; a1>b2 se trata con 4; a1>b3 se trata con 7; a2>b4 se trata con 12; a3>b5 se trata con 15; b1>c1 acuerda una 1; b1>c2 usa la 3; b2>c3 trabaja la 4; b3>c4 propone la 7; b4>c5 integra la 12; a1>c6 necesita 8
+T Conducta de seguridad|Dato
+r Ducharse a oscuras|Evita ver signos|9
+r Cuándo eliminarla|No al final|10
+@tratamientos-17|Trastorno|Técnica|Detalle
+a1=Dismorfia corporal; a2=Tricotilomanía; a3=Excoriación; a4=Tics
+b1=Exposición a lo evitado; b2=Prevención de respuesta; b3=Reestructuración; b4=Inversión del hábito
+c1=Tolerar la propia imagen; c2=Rituales ante el espejo; c3=Lenguaje sobre el cuerpo; c4=Respuesta competitiva; c5=Azrin y Nunn
+a1>b1 se trata con 1; a1>b2 se trata con 1; a1>b3 se trata con 3; a2>b4 se trata con 5; a3>b4 se trata con 5; a4>b4 se trata con 6; b1>c1 busca 2; b2>c2 frena los 1,8; b3>c3 cambia el 3; b4>c4 enseña una 10; b4>c5 la crearon 9
+T Pregunta|Respuesta
+r ¿Solución de problemas en Rosen?|No se incluye|4
+r Grupo de la dismorfia|Obsesivo-compulsivo|7
+@tratamientos-18|Autor o terapia|Causa o foco|Técnica o dato
+a1=Lewinsohn; a2=Rehm; a3=Activación conductual; a4=Terapia de pareja
+b1=Poco refuerzo contingente; b2=Déficit de autocontrol; b3=Evitación; b4=Problemas de pareja
+c1=Actividades agradables; c2=Habilidades sociales; c3=Componentes igual de eficaces sueltos; c4=TRAP-TRAC; c5=La más eficiente en lo público; c6=De elección si hay ambos problemas
+a1>b1 lo explica por 2; a2>b2 lo explica por 10; a3>b3 combate la 19; a4>b4 trata los 18; a1>c1 enseña 5; a1>c2 enseña 5; b1>c1 se corrige con 4; b1>c2 se corrige con 9; a2>c3 tiene 12; a3>c4 usa la guía 15; a3>c5 resulta 17; a4>c6 es 18
+T Sigla|Qué sigue a la respuesta
+r TRAP|Evitación|19
+r TRAC|Afrontamiento alternativo|20
+@tratamientos-19|Terapia|Rasgo|Detalle
+a1=Terapia de Beck; a2=Terapia interpersonal; a3=Cognitiva basada en mindfulness; a4=Fármacos
+b1=Actividades graduadas; b2=De 15 a 25 sesiones; b3=Duelo; b4=Transiciones de rol; b5=Disputas y déficits; b6=Prevención de recaídas
+c1=Inicio en la depresión grave; c2=Registro de dominio y agrado; c3=Áreas interpersonales; c4=Atención consciente; c5=Mejoría más rápida
+a1>b1 empieza por 1; a1>b2 dura 4; b1>c1 al 1; b1>c2 con 2; a2>b3 trabaja el 11; a2>b4 trabaja las 11; a2>b5 trabaja las 11; b3>c3 es una de las 11; b4>c3 son una de las 11; a3>b6 se creó para la 7; a1>b6 también logra 6; a3>c4 empieza por la 8; a4>c5 dan una 15
+T Terapia|En esos exámenes
+r Psicodinámica breve|No bien establecida|13
+r Sistémica|No bien establecida|13
+@tratamientos-20|Objetivo|Intervención|Autor o detalle
+a1=Prevenir recaídas; a2=Regular el ritmo de vida; a3=Mejorar la adherencia; a4=Apoyo comunitario
+b1=Psicoeducación; b2=Interpersonal y ritmo social; b3=Terapia familiar; b4=Contrato de adherencia; b5=Cuidado sistemático; b6=Gráfico del ánimo
+c1=Más consenso; c2=Frank; c3=Miklowitz; c4=Sin recompensas externas; c5=Gestión de casos y equipos de crisis; c6=Detecta pronto los síntomas
+a1>b1 se busca con 1; a1>b3 se busca con 10; a1>b6 se busca con 3,4; a2>b2 se busca con 5; a3>b4 se busca con 8; a4>b5 se da con 7; b1>c1 es la de 1; b2>c2 de 11; b3>c3 de 10; b4>c4 debe ir 8; b5>c5 incluye 7; b6>c6 porque 4
+T Pregunta|Respuesta
+r ¿Sustituye al fármaco?|No|2
+r Contenidos comunes|Adherencia, pródromos, sueño y estrés|13
+@tratamientos-21|Trastorno|Intervención|Detalle
+a1=Anorexia; a2=Bulimia; a3=Atracón; a4=Cuadro no especificado
+b1=Recuperación nutricional; b2=Tratamiento ambulatorio; b3=SSCM en adultos; b4=Programa de Fairburn; b5=Terapia interpersonal; b6=Terapia cognitivo-conductual; b7=Trastorno más parecido
+c1=Antes que las ideas sobre el peso; c2=Tres fases; c3=Alternativa eficaz; c4=El peso perdido no se mantiene; c5=Primera opción
+a1>b1 objetivo prioritario 1; a1>b2 se trata con 3; a1>b3 primera línea 6; a2>b4 se trata con 11; a2>b5 se trata con 15; a2>b2 la mayoría con 17; a3>b6 se trata con 18; a4>b7 se trata como el 19; b1>c1 va 2; b2>c5 es la 3; b4>c2 consta de 12,13,14; b5>c3 es la 15; b6>c4 pero 18
+T Fase de Fairburn|Contenido
+r Primera|Modelo que mantiene el problema|12
+r Segunda|Reestructuración cognitiva|13
+r Tercera|Prevención de recaídas|14
+@tratamientos-22|Sustancia|Tratamiento|Mecanismo o dato
+a1=Cocaína; a2=Alcohol; a3=Heroína; a4=Tabaco; a5=Cannabis
+b1=Refuerzo comunitario; b2=Incentivos; b3=Terapia de pareja; b4=Metadona; b5=RGINA; b6=Exposición a señales
+c1=Contingencias naturales; c2=Orina negativa; c3=Mantenimiento con agonistas; c4=Menos nicotina cada semana; c5=Condicionamiento clásico; c6=Mejor reforzar la abstinencia
+a1>b1 se trata con 2; a1>b2 se trata con 2; a2>b1 se trata con 8; a2>b3 se trata con 12; a2>b6 sin grado A la 10; a3>b4 se trata con 13; a3>b2 también 6; a4>b5 se trata con 19; a5>c6 es 5; b1>c1 manipula las 7; b2>c2 se ganan con 3; b4>c3 es un 13; b5>c4 da 19; b6>c5 se basa en el 11
+T Situación|Enfoque
+r Patología dual|Integrado y simultáneo|16
+r Reducción de daños|Consumo más seguro|17
+@tratamientos-23|Modelo|Elemento|Detalle
+a1=Miller y Rollnick; a2=Marlatt y Gordon; a3=Prochaska y DiClemente
+b1=Estilo de guía; b2=Reflejo de corrección; b3=Evocar; b4=Situaciones de alto riesgo; b5=Decisiones irrelevantes; b6=Violación de la abstinencia; b7=Contemplación
+c1=Empatía; c2=Debe evitarse; c3=Motivos del paciente; c4=Centro de la prevención; c5=Acercan al consumo; c6=Culpa y recaída completa; c7=Ambivalencia
+a1>b1 usan un 1,2; a1>b2 advierten del 6; a1>b3 incluyen 8,16; a2>b4 trabajan las 13; a2>b5 describen las 14; a2>b6 describen la 18; a3>b7 incluyen la 17; b1>c1 promueve la 3; b2>c2 y 6; b3>c3 hace explícitos los 8; b4>c4 son el 13; b5>c5 porque 14; b6>c6 une 18; b7>c7 se define por la 11
+T Señal|Qué hacer
+r Resistencia|Cambiar de estrategia|5
+r Discurso de cambio|Reflejarlo|7
+@tratamientos-24|Problema|Técnica|Detalle
+a1=Juego patológico; a2=Recaída en el juego; a3=Videojuegos; a4=Cibersexo
+b1=Control de estímulos; b2=Exposición con prevención de respuesta; b3=Pensar en voz alta; b4=Reestructuración; b5=Programa de Chóliz y Marcos; b6=Uso de la propia red
+c1=Dinero, lugares y compañías; c2=Autoexclusión de locales; c3=Echeburúa y Báez; c4=Ideas irracionales; c5=Informar no es de la fase inicial; c6=Putnam
+a1>b1 se trata con 1; a1>b2 se trata con 1; a1>b3 se evalúa con 5; a2>b4 se trata con 4; a3>b5 se tratan con el 8; a4>b6 se trata con el 9; b1>c1 limita 2; b1>c2 incluye la 3; b1>c3 lo aplican 1; b2>c3 la aplican 1; b3>c4 identifica 5; b5>c5 en él, 8; b6>c6 lo propone 9
+T Idea irracional|Aplicada a
+r Ilusión de control|El juego|10
+r Casi aciertos|El juego|10
+@tratamientos-25|Problema|Técnica|Detalle
+a1=Eyaculación precoz; a2=Anorgasmia femenina; a3=Disfunción eréctil; a4=Vaginismo; a5=Parafilias
+b1=Parada-arranque; b2=Apretón; b3=Masturbación a solas; b4=Músculo pubocoxígeo; b5=Fantasías sexuales; b6=Dilatadores graduales; b7=Evitar la conducta
+c1=Semans; c2=Masters y Johnson; c3=Primer paso; c4=Menos rol de espectador; c5=Previene la reincidencia
+a1>b1 se trata con 1; a1>b2 se trata con 1; a2>b3 se trata con 7; a2>b4 se entrena el 9; a3>b5 se usan 11; a4>b6 se trata con 20; a4>b4 se controla el 20; a5>b7 el objetivo es 17; b1>c1 de 19; b2>c2 de 19; b3>c3 es el 7; b5>c4 logran 11; b7>c5 y 17
+T Principio|Contenido
+r Ansiedad de ejecución|Hay que eliminarla|3
+r Quién acude|Los dos miembros de la pareja|14
+@tratamientos-26|Trastorno|Terapia|Rasgo
+a1=Límite; a2=Evitación; a3=Esquizotípico; a4=Obsesivo-compulsivo
+b1=Dialéctico-conductual; b2=Mentalización; b3=Focalizada en la transferencia; b4=STEPPS; b5=Habilidades sociales; b6=Exposición gradual; b7=Manejo del tiempo
+c1=Primera meta: conducta suicida; c2=Menos autolesiones e ingresos; c3=Bateman y Fonagy; c4=Kernberg y Clarkin; c5=Formato grupal
+a1>b1 se trata con 1; a1>b2 se trata con 7; a1>b3 se trata con 7; a1>b4 se trata con 8; a2>b5 se trata con 9; a2>b6 se trata con 9; a3>b5 se trata con 10; a4>b7 se trabaja el 11; b1>c1 tiene como 6,15; b1>c2 logra 2; b2>c3 de 16; b3>c4 de 16; b4>c5 tiene un 8
+T Habilidades|Cuáles
+r Qué|Observar, describir, participar|14
+r Cómo|No juzgar, una cosa cada vez, ser eficaz|5
+@tratamientos-27|Síntoma|Terapia|Detalle
+a1=Delirios; a2=Voces; a3=Estigma
+b1=Desafío verbal; b2=Comprobación empírica; b3=Focalización; b4=Creencias sobre las voces; b5=AVATAR; b6=Normalización
+c1=Va después del análisis verbal; c2=También la alternativa; c3=Reatribuir la voz a uno mismo; c4=Poder, identidad e intención; c5=Voces resistentes; c6=Kingdon y Turkington
+a1>b1 se tratan con 4; a1>b2 se tratan con 4; a2>b3 se tratan con 10; a2>b4 se trabajan las 8; a2>b5 se tratan con 14; a3>b6 se reduce con 16; b1>b2 va antes de la 5; b2>c1 es la que 5; b2>c2 prueba 6; b3>c3 busca 11; b4>c4 sobre su 8; b5>c5 en 14; b6>c6 de 16
+T Fase de la psicosis|Utilidad
+r Estable|Mayor|2
+r Aguda|Poca|2
+@tratamientos-28|Terapia o ámbito|Foco|Matiz
+a1=Aceptación y compromiso; a2=Basada en la persona; a3=Centrada en la compasión; a4=Estados de alto riesgo; a5=Recuperación
+b1=Sentido trascendente del yo; b2=Relación con los síntomas; b3=Sistema de amenaza; b4=Prevención de la psicosis; b5=Modelo CHIME
+c1=Menos evidencia en la psicosis; c2=No cuestiona los esquemas negativos; c3=Sin recomendación sólida; c4=Ya está en las guías; c5=Ensayo REFOCUS
+a1>b1 ayuda a crear un 1; a2>b2 cambia la 3; a3>b3 trabaja el 4; a4>b4 interesa la 6; a5>b5 se apoya en el 9; a1>c1 tiene 5; a2>c2 porque 2; b4>c3 sigue 6; b4>c4 pero 7; b5>c5 lo respalda el 9
+T Modelo|Elementos
+r CHIME|Conexión, esperanza, identidad, significado, empoderamiento|11
+r Compasión|Amenaza, logro y calma|12
+@tratamientos-29|Programa|Qué trabaja|Dato
+a1=Terapia psicológica integrada; a2=CET; a3=Neurocognitiva integrada; a4=Habilidades sociales
+b1=Diferenciación cognitiva; b2=Percepción social; b3=Atención, memoria y problemas; b4=Neurocognición y cognición social; b5=Percepción emocional
+c1=Atención y conceptos; c2=Roder y Brenner; c3=Hogarty; c4=Menos lineal; c5=Mejora los síntomas negativos; c6=Efectos conductuales inconsistentes
+a1>b1 empieza por la 19,20; a1>b2 incluye la 19; a2>b3 trabaja 6; a3>b4 entrena 5; a4>b5 incluye la 14; b1>c1 trabaja 2; a1>c2 de 1,21; a1>c6 tiene 4; a2>c3 de 21; a2>c4 es 8; a4>c5 porque 16
+T Programa de cognición social|Bloques
+r Reconocimiento emocional|Básicas, procesamiento, ambiguas|9
+r Cognición social e interacción|Emociones, estilo, generalización|10
+@tratamientos-30|Ámbito|Intervención|Detalle
+a1=Familia; a2=Comunidad; a3=Fase aguda
+b1=Modelo de Leff; b2=Tratamiento focalizado en la familia; b3=Intervención digital; b4=Tratamiento asertivo comunitario; b5=Ambiente tranquilo
+c1=Baja la emoción expresada; c2=El estrés familiar influye; c3=Psicoeducación y foros; c4=Entorno natural; c5=Recaídas y mala vinculación; c6=Menos estimulación; c7=Menos recaídas e ingresos
+a1>b1 se trabaja con 3; a1>b2 se trabaja con 4; a1>b3 se trabaja con 11; a1>c7 su abordaje logra 1; a2>b4 se ofrece 8; a3>b5 conviene un 10; b1>c1 porque 3; b2>c2 supone que 4; b3>c3 usa 11; b4>c4 se da en el 8; b4>c5 indicado si hay 9; b5>c6 con 10
+T Emoción expresada|Componente
+r Críticas|Predicen recaídas|12
+r Hostilidad|Predice recaídas|12
+r Sobreimplicación|Predice recaídas|12
+@tratamientos-31|Problema|Tratamiento|Detalle
+a1=Insomnio; a2=Pesadillas; a3=Terrores nocturnos; a4=Avance de fase; a5=Cuerpos de Lewy
+b1=Higiene del sueño; b2=Intención paradójica; b3=Control de estímulos; b4=Ensayo en imaginación; b5=Factores precipitantes; b6=Fototerapia; b7=Sin antipsicóticos
+c1=Terapia cognitivo-conductual; c2=Bootzin; c3=Exposición, abreacción y maestría; c4=Al atardecer
+a1>b1 se trata con 1; a1>b2 se trata con 2; a1>b3 se trata con 10; a1>c1 primera línea: 9; a2>b4 se tratan con 5; a3>b5 primero, los 7; a4>b6 se trata con 4; a5>b7 se trata 8; b3>c2 de 10; b4>c3 actúa por 6; b6>c4 se aplica 4,11
+T Ritmo circadiano|Luz
+r Avance de fase|Por la tarde|11
+r Retraso de fase|Por la mañana|12
+@tratamientos-32|Fase o cuadro|Tarea|Detalle
+a1=Primera fase; a2=Segunda fase; a3=Tercera fase; a4=Identidad disociativa
+b1=Estabilizar; b2=Comunicación interna; b3=Elaborar recuerdos; b4=Reintegrar la personalidad; b5=Estrategias del estrés postraumático
+c1=Seguridad y relación terapéutica; c2=Enraizamiento; c3=Rehabilitación; c4=Recuperar el control
+a1>b1 consiste en 1,8; a1>b2 ya incluye la 3; a2>b3 consiste en 9; a3>b4 consiste en 4,10; a4>b5 se trata con 5; b1>c1 crea 2; b1>c2 se ayuda del 7,11; b4>c3 junto a la 10; b5>c4 para 6
+T Enraizamiento|Ejemplo
+r Con la vista|Describir objetos|11
+r Con el cuerpo|Notar los pies en el suelo|11
+@tratamientos-33|Enfoque|Concepto|Detalle
+a1=Aceptación y compromiso; a2=Kabat-Zinn; a3=Berking y Whitley
+b1=Evitación experiencial; b2=Yo como contexto; b3=Historia y reglas; b4=Mindfulness; b5=Autoapoyo
+c1=Inflexibilidad psicológica; c2=Trasciende las emociones; c3=Otra relación con la mente; c4=Exploración corporal; c5=Autocompasión y autoestímulo; c6=Grupo de 8 semanas
+a1>b1 combate la 1; a1>b2 trabaja el 2,9; a1>b3 contacta con 3; a2>b4 enseña 5; a3>b5 buscan el 8; b1>c1 forma parte de la 1,10; b2>c2 porque 2; b4>c3 crea 4; b4>c4 practica la 6; b5>c5 incluye 8; a2>c6 lo aplica en 11
+T Hexaflex|Procesos
+r Apertura|Aceptación y defusión|9
+r Presencia|Presente y yo como contexto|9
+r Compromiso|Valores y acción|9
+@tratamientos-34|Programa|Módulo o elemento|Detalle
+a1=Protocolo Unificado; a2=Activación en grupo (GBAT)
+b1=Comprender las emociones; b2=Flexibilidad cognitiva; b3=Sensaciones físicas; b4=Atención plena; b5=ARCO; b6=Psicoeducación sobre la conducta
+c1=Partes manejables; c2=Malestar y similitud; c3=Antecedentes, respuestas, consecuencias; c4=Neuroticismo; c5=También para niños; c6=No se entrena
+a1>b1 incluye 2,7; a1>b2 incluye la 7; a1>b3 incluye las 8; a1>b4 incluye la 7; a1>b5 usa el acrónimo 3; a1>c4 trata el 10; a1>c5 existe 5; a2>b6 excluye la 6; b1>c1 divide la emoción en 2; b3>c2 se puntúan 4; b5>c3 significa 9; b6>c6 en ese modelo 6
+T Pregunta|Respuesta
+r ¿Solución de problemas?|No es un módulo|1
+r Final del programa|Prevención de recaídas|8
+@tratamientos-35|Marco|Componente|Detalle
+a1=Práctica basada en la evidencia; a2=Evidencia basada en la práctica; a3=Factores del cambio
+b1=Mejor investigación; b2=Pericia clínica; b3=Características del paciente; b4=Brecha con la clínica; b5=Relación terapéutica; b6=Técnica; b7=Angustia previa
+c1=Facilitación interpersonal; c2=Feedback del paciente; c3=Un 30 %; c4=Economía de fichas; c5=Buen predictor del resultado
+a1>b1 integra la 1; a1>b2 integra la 1; a1>b3 integra las 1; a2>b4 cubre la 2; a3>b5 incluyen la 7; a3>b6 incluyen la 7; a3>b7 influye la 5; b2>c1 se apoya en la 3; b3>c2 se recogen con 6; b5>c3 explica 7; b6>c4 por ejemplo 4; b7>c5 es un 5
+T Concepto|Significado
+r Eficacia|Funciona en condiciones controladas|8
+r Efectividad|Funciona en la práctica habitual|8
+r Eficiencia|Compensa su coste|8
