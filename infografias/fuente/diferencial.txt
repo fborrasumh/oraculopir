@@ -1,0 +1,40 @@
+@diferencial-01|Autor o enfoque|Aportación|Rasgo
+a1=Huarte; a2=Galton; a3=Gall; a4=Internalista; a5=Situacionista; a6=Jöreskog y Sörbom
+b1=Rasgos y oficios; b2=Medidas antropométricas; b3=Frenología; b4=Disposición interna; b5=Error de medida; b6=Factorial confirmatorio
+c1=Precursor español; c2=Funciones sensoriomotoras; c3=Protuberancias; c4=Rasgo subyacente; c5=Niega disposiciones; c6=Contrasta un modelo
+a1>b1 relacionó 1; a2>b2 tomó 2; a3>b3 creó la de 3; a4>b4 defiende la 4; a5>b5 ve un 5; a6>b6 crearon el 8; b1>c1 lo hace un 1; b2>c2 incluye 2; b3>c3 lee las 3; b4>c4 se expresa en un 7; b5>c5 porque 5; b6>c6 porque 13
+T Análisis factorial|Función
+r Exploratorio|Buscar la estructura|13
+r Confirmatorio|Contrastar un modelo|13
+@diferencial-02|Autor|Factor|Rasgo
+a1=Spearman; a2=Thurstone; a3=Cattell; a4=Carroll; a5=Guilford
+b1=Factor g; b2=Aptitudes primarias; b3=Fluida; b4=Cristalizada; b5=Tres estratos; b6=Modelo cúbico
+c1=Cerca del 50 %; c2=Tareas nuevas; c3=Baja con la edad; c4=Vocabulario y cultura; c5=g en la cima; c6=120 aptitudes; c7=Sin jerarquía
+a1>b1 propuso el 1; a2>b2 propuso las 3; a3>b3 propuso la 5; a3>b4 propuso la 5; a4>b5 propuso los 22; a5>b6 propuso el 16; b1>c1 explica 2; b3>c2 resuelve 6; b3>c3 llega al máximo y 8; b4>c4 se mide con 9,12; b5>c5 ponen 22; b6>c6 daba 17; b6>c7 va 20
+T Inteligencia|Test típico
+r Fluida|Matrices de Raven|11
+r Cristalizada|Vocabulario|12
+@diferencial-03|Autor|Concepto|Detalle
+a1=Sternberg; a2=Gardner; a3=Mayer y Salovey; a4=Creatividad
+b1=Componencial; b2=Experiencial; b3=Contextual; b4=Intrapersonal; b5=Inteligencia emocional; b6=Pensamiento divergente
+c1=Resolución lógica; c2=Novedad; c3=Adaptarse y seleccionar; c4=Comprenderse; c5=Aumenta con la edad; c6=Fluidez y originalidad
+a1>b1 incluye la 4; a1>b2 incluye la 5; a1>b3 incluye la 2; a2>b4 incluye la 9; a3>b5 proponen la 15; a4>b6 se une al 11; b1>c1 trata la 4; b2>c2 trata la 5; b3>c3 consiste en 2; b4>c4 es 9; b5>c5 porque 10; b6>c6 se puntúa con 12
+T Componente|Función
+r Metacomponente|Planificar|13
+r De ejecución|Realizar|7,13
+@diferencial-04|Medida|Concepto|Resultado
+a1=Edad mental; a2=Velocidad; a3=Cerebro; a4=Población
+b1=Binet; b2=Stern; b3=Tiempo de reacción; b4=Tiempo de inspección; b5=Eficiencia neural; b6=Integración frontal-parietal; b7=Efecto Flynn
+c1=Diferencia de edades; c2=Cociente por 100; c3=Relación negativa; c4=Sin problema de precisión; c5=Menos errores; c6=Aumento entre generaciones
+a1>b1 la usó 1; a1>b2 la usó 3,4; a2>b3 se mide con el 9; a2>b4 se mide con el 10; a3>b5 se explica con la 12; a3>b6 se explica con la 15; a4>b7 muestra el 6; b1>c1 usaba la 1; b2>c2 creó el 4; b3>c3 tiene una 9; b4>c4 mide 11; b5>c5 supone 13; b7>c6 es un 6
+T Cociente|Población
+r Entre 85 y 115|68 %|17
+r Más de 130|Cerca del 2 %|17
+@diferencial-05|Fuente|Concepto|Detalle
+a1=Genes; a2=Ambiente; a3=Diseños; a4=Estilos; a5=Sexo
+b1=Heredabilidad; b2=Compartido; b3=Adopción; b4=Gemelos separados; b5=Dependencia de campo; b6=Nivelador o agudizador; b7=Capacidad cognitiva
+c1=Varianza de la población; c2=Más en lo cognitivo; c3=Crianza familiar; c4=Separa genes y ambiente; c5=El dato más preciso; c6=Estilo perceptivo; c7=Semejanzas o diferencias; c8=Más variación dentro que entre
+a1>b1 se resumen en la 1; a2>b2 puede ser 4; a3>b3 incluyen la 6; a3>b4 incluyen los 7; a4>b5 incluyen la 13; a4>b6 incluyen el 15; a5>b7 se compara la 11; b1>c1 se refiere a la 1; b1>c2 pesa 3; b2>c3 incluye la 4; b3>c4 porque 6; b4>c5 dan 7; b5>c6 es un 13; b6>c7 percibe 15; b7>c8 muestra 11
+T Estilo|Autor
+r Dependencia de campo|Witkin|19
+r Reflexivo o impulsivo|Kagan|19

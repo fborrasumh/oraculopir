@@ -1,0 +1,893 @@
+{
+ "asig": "diferencial",
+ "temas": [
+  {
+   "id": "diferencial-01",
+   "nombre": "Historia, enfoques y métodos",
+   "resumen": "Huarte, Galton, Gall y rasgos.",
+   "hechos": [
+    {
+     "texto": "Huarte de San Juan relacionó las características de las personas con las habilidades que les convienen.",
+     "preguntas": [
+      "2026-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Galton recogió datos antropométricos y sensoriomotores y creó pruebas para medir funciones mentales.",
+     "preguntas": [
+      "2010-231",
+      "2024-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Gall estudió el carácter por las protuberancias del cráneo.",
+     "preguntas": [
+      "2009-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El enfoque clásico es internalista.",
+     "preguntas": [
+      "2009-173",
+      "2011-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los situacionistas ven las diferencias como error de medida.",
+     "preguntas": [
+      "2010-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los modelos psicométricos describen y clasifican.",
+     "preguntas": [
+      "2009-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rasgo tiene carácter subyacente: se infiere de indicadores.",
+     "preguntas": [
+      "2026-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Jöreskog y Sörbom desarrollaron el análisis factorial confirmatorio.",
+     "preguntas": [
+      "2025-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los datos L de Cattell son observaciones externas.",
+     "preguntas": [
+      "2025-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inteligencia y la personalidad se acercan en el rendimiento típico.",
+     "preguntas": [
+      "2011-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Percibirse poco hábil reduce la motivación tras un fracaso.",
+     "preguntas": [
+      "2011-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las personas más inteligentes y extravertidas se aburren antes con tareas monótonas.",
+     "preguntas": [
+      "2012-014"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Análisis factorial",
+     "puntos": [
+      "Exploratorio: busca la estructura. Confirmatorio: contrasta un modelo previo."
+     ]
+    },
+    {
+     "titulo": "Inicio de la disciplina",
+     "puntos": [
+      "Stern sistematizó la psicología diferencial en 1900. Binet y Henri publicaron «La psicología individual» en 1896."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Médico español precursor",
+     "r": "Huarte de San Juan"
+    },
+    {
+     "p": "Obra de Huarte",
+     "r": "Examen de ingenios para las ciencias"
+    },
+    {
+     "p": "Autor del laboratorio antropométrico",
+     "r": "Galton"
+    },
+    {
+     "p": "Análisis que contrasta un modelo previo",
+     "r": "El confirmatorio"
+    },
+    {
+     "p": "Enfoque clásico de las diferencias",
+     "r": "El internalista"
+    }
+   ]
+  },
+  {
+   "id": "diferencial-02",
+   "nombre": "Modelos factoriales de inteligencia",
+   "resumen": "Spearman, Thurstone, Cattell, Carroll y Guilford.",
+   "hechos": [
+    {
+     "texto": "El factor g de Spearman es la varianza común a los tests de aptitud.",
+     "preguntas": [
+      "2013-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "g explica cerca del 50 % de las diferencias en inteligencia.",
+     "preguntas": [
+      "2021-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Thurstone propuso aptitudes mentales primarias con análisis factorial, como Spearman.",
+     "preguntas": [
+      "2009-193",
+      "2024-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las teorías multifactoriales, las aptitudes no se correlacionan.",
+     "preguntas": [
+      "2013-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cattell distinguió inteligencia fluida y cristalizada.",
+     "preguntas": [
+      "2009-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fluida resuelve tareas nuevas, sin depender del aprendizaje previo.",
+     "preguntas": [
+      "2015-039",
+      "2016-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fluida incluye relaciones y clasificaciones figurativas.",
+     "preguntas": [
+      "2016-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fluida llega al máximo en la adultez temprana y luego baja.",
+     "preguntas": [
+      "2016-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cristalizada invierte la fluida en aprendizajes concretos de una cultura.",
+     "preguntas": [
+      "2009-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cristalizada se ve en tareas cognitivas complejas, según el examen.",
+     "preguntas": [
+      "2017-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Raven mide g e inteligencia fluida.",
+     "preguntas": [
+      "2021-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El vocabulario mide inteligencia cristalizada.",
+     "preguntas": [
+      "2022-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En Cattell-Horn hay dos factores de tercer orden: fluida histórica y aprendizaje común.",
+     "preguntas": [
+      "2024-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En Carroll, la cristalizada está en el segundo estrato.",
+     "preguntas": [
+      "2017-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el modelo CHC, el estrato III se mide con escalas como el BAS-II.",
+     "preguntas": [
+      "2021-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Guilford: modelo cúbico de contenidos, operaciones y productos.",
+     "preguntas": [
+      "2016-014",
+      "2016-037",
+      "2021-118",
+      "2022-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo inicial de Guilford tenía 120 aptitudes (5 × 4 × 6).",
+     "preguntas": [
+      "2023-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los contenidos son el tipo de información.",
+     "preguntas": [
+      "2025-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sistemas, transformaciones y relaciones son productos.",
+     "preguntas": [
+      "2017-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de Guilford no es jerárquico.",
+     "preguntas": [
+      "2022-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Organizar horarios de viaje es producción convergente semántica.",
+     "preguntas": [
+      "2013-023"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tres estratos de Carroll",
+     "puntos": [
+      "III: g. II: aptitudes amplias. I: aptitudes específicas."
+     ]
+    },
+    {
+     "titulo": "Guilford",
+     "puntos": [
+      "Operaciones: cognición, memoria, producción divergente, producción convergente y evaluación."
+     ]
+    },
+    {
+     "titulo": "Aptitudes de Thurstone",
+     "puntos": [
+      "Verbal, fluidez, numérica, espacial, memoria, velocidad perceptiva y razonamiento."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autor del factor g",
+     "r": "Spearman"
+    },
+    {
+     "p": "Autor de fluida y cristalizada",
+     "r": "Cattell"
+    },
+    {
+     "p": "Tres dimensiones de Guilford",
+     "r": "Contenidos, operaciones y productos"
+    },
+    {
+     "p": "Estrato de g en Carroll",
+     "r": "El III"
+    },
+    {
+     "p": "Inteligencia que mide el vocabulario",
+     "r": "La cristalizada"
+    },
+    {
+     "p": "Inteligencia que baja antes con la edad",
+     "r": "La fluida"
+    }
+   ]
+  },
+  {
+   "id": "diferencial-03",
+   "nombre": "Sternberg, Gardner y creatividad",
+   "resumen": "Triárquica, múltiples, emocional y divergente.",
+   "hechos": [
+    {
+     "texto": "La teoría triárquica tiene tres perfiles: analítico, práctico y creativo.",
+     "preguntas": [
+      "2017-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La subteoría contextual es adaptarse, modificar y seleccionar el ambiente.",
+     "preguntas": [
+      "2013-024",
+      "2016-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inteligencia práctica es la que se aplica en la vida diaria.",
+     "preguntas": [
+      "2009-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La subteoría componencial trata de la resolución lógica y abstracta.",
+     "preguntas": [
+      "2016-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La subteoría experiencial trata lo novedoso y la creatividad.",
+     "preguntas": [
+      "2022-070",
+      "2023-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El perfil creativo aplica componentes de creación y descubrimiento.",
+     "preguntas": [
+      "2025-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Codificar, inferir y aplicar son componentes de ejecución.",
+     "preguntas": [
+      "2025-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Gardner: inteligencias múltiples, como la interpersonal, la espacial y la lógico-matemática.",
+     "preguntas": [
+      "2015-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inteligencia intrapersonal es comprenderse a uno mismo.",
+     "preguntas": [
+      "2012-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inteligencia emocional aumenta con la edad.",
+     "preguntas": [
+      "2010-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La creatividad se relaciona con el pensamiento divergente.",
+     "preguntas": [
+      "2009-167",
+      "2012-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tests de creatividad puntúan fluidez, flexibilidad y originalidad.",
+     "preguntas": [
+      "2023-105"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Componentes de Sternberg",
+     "puntos": [
+      "Metacomponentes: planifican. Ejecución: realizan. Adquisición: aprenden."
+     ]
+    },
+    {
+     "titulo": "Gardner",
+     "puntos": [
+      "Lingüística, lógico-matemática, espacial, musical, corporal, interpersonal, intrapersonal y naturalista."
+     ]
+    },
+    {
+     "titulo": "Inteligencia emocional",
+     "puntos": [
+      "Mayer y Salovey: percibir, facilitar, comprender y regular."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tres subteorías de Sternberg",
+     "r": "Componencial, experiencial y contextual"
+    },
+    {
+     "p": "Componentes que planifican",
+     "r": "Metacomponentes"
+    },
+    {
+     "p": "Tres puntuaciones de la creatividad",
+     "r": "Fluidez, flexibilidad y originalidad"
+    },
+    {
+     "p": "Cuatro ramas de Mayer y Salovey",
+     "r": "Percibir, facilitar, comprender y regular"
+    },
+    {
+     "p": "Autor de las inteligencias múltiples",
+     "r": "Gardner"
+    }
+   ]
+  },
+  {
+   "id": "diferencial-04",
+   "nombre": "Cociente, velocidad mental y bases biológicas",
+   "resumen": "Binet, Stern, tiempo de inspección y Flynn.",
+   "hechos": [
+    {
+     "texto": "Binet medía el retraso con la diferencia entre edad mental y cronológica.",
+     "preguntas": [
+      "2009-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Binet y Simon: dirección, adaptación y control.",
+     "preguntas": [
+      "2025-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Stern creó el cociente intelectual.",
+     "preguntas": [
+      "2023-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cociente es la edad mental entre la cronológica, por 100.",
+     "preguntas": [
+      "2017-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La edad cronológica es el índice temporal de la edad.",
+     "preguntas": [
+      "2012-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto Flynn es el aumento de la inteligencia medida entre generaciones.",
+     "preguntas": [
+      "2010-014",
+      "2022-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que solo la mitad de la población tenga una inteligencia normal.",
+     "preguntas": [
+      "2013-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La población reclusa tiene un cociente medio más bajo.",
+     "preguntas": [
+      "2010-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiempo de reacción se relaciona de forma negativa con el cociente.",
+     "preguntas": [
+      "2015-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiempo de inspección es el mínimo para reconocer un estímulo breve y mide eficiencia neural.",
+     "preguntas": [
+      "2016-047",
+      "2024-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Su ventaja es que evita el equilibrio entre velocidad y precisión.",
+     "preguntas": [
+      "2026-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eficiencia neuronal se estudió con la complejidad de las ondas cerebrales.",
+     "preguntas": [
+      "2009-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las personas más inteligentes transmitirían con menos errores.",
+     "preguntas": [
+      "2010-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Eysenck estudió las bases biológicas de la inteligencia.",
+     "preguntas": [
+      "2010-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de integración frontal-parietal busca esas bases.",
+     "preguntas": [
+      "2023-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Desde los 6 años se consolida la estructura de tres estratos.",
+     "preguntas": [
+      "2026-052"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Distribución",
+     "puntos": [
+      "Entre 85 y 115: 68 % de la población. Por debajo de 70 o por encima de 130: cerca del 2 % en cada lado."
+     ]
+    },
+    {
+     "titulo": "Tiempo de reacción",
+     "puntos": [
+      "Ley de Hick: aumenta con el logaritmo del número de opciones."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autor del cociente intelectual",
+     "r": "Stern"
+    },
+    {
+     "p": "Fórmula del cociente clásico",
+     "r": "Edad mental entre cronológica, por 100"
+    },
+    {
+     "p": "Aumento generacional del cociente",
+     "r": "Efecto Flynn"
+    },
+    {
+     "p": "Tiempo mínimo para reconocer un estímulo",
+     "r": "Tiempo de inspección"
+    },
+    {
+     "p": "Porcentaje entre 85 y 115",
+     "r": "68 %"
+    }
+   ]
+  },
+  {
+   "id": "diferencial-05",
+   "nombre": "Genética, estilos y diferencias entre grupos",
+   "resumen": "Heredabilidad, adopción, estilos cognitivos y sexo.",
+   "hechos": [
+    {
+     "texto": "Una heredabilidad de 0,75 significa que el 75 % de la variación observada se debe a diferencias genéticas.",
+     "preguntas": [
+      "2016-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La heredabilidad estricta solo cuenta la varianza genética aditiva.",
+     "preguntas": [
+      "2021-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La herencia pesa más en las capacidades cognitivas que en la personalidad.",
+     "preguntas": [
+      "2011-015",
+      "2012-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estilos de crianza de la familia son ambiente compartido.",
+     "preguntas": [
+      "2013-025",
+      "2015-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hijo adoptado se parece más a sus padres adoptivos en la infancia.",
+     "preguntas": [
+      "2013-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estudios de adopción son los que mejor separan genes y ambiente.",
+     "preguntas": [
+      "2016-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los datos más precisos vienen de gemelos adoptados por familias distintas.",
+     "preguntas": [
+      "2012-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los gemelos monocigóticos se parecen más en los cinco grandes que los dicigóticos.",
+     "preguntas": [
+      "2024-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La representatividad de la muestra limita la genética cuantitativa.",
+     "preguntas": [
+      "2012-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La variabilidad biológica se estudia por el porcentaje de varianza genética y por los mecanismos biológicos.",
+     "preguntas": [
+      "2026-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las diferencias cognitivas entre sexos son menores que las que hay dentro de cada sexo.",
+     "preguntas": [
+      "2011-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Feingold no halló diferencias de sexo significativas en organización.",
+     "preguntas": [
+      "2025-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dependencia de campo es un estilo cognitivo perceptivo con efecto en el aprendizaje.",
+     "preguntas": [
+      "2016-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estilo holístico cuesta separar los elementos de una situación.",
+     "preguntas": [
+      "2009-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Nivelador o agudizador: percibir semejanzas o diferencias.",
+     "preguntas": [
+      "2010-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estilos son más generales que los controles cognitivos.",
+     "preguntas": [
+      "2025-056"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fórmulas",
+     "puntos": [
+      "Heredabilidad con gemelos (Falconer): el doble de la diferencia entre las correlaciones de monocigóticos y dicigóticos.",
+      "Varianza fenotípica = genética + ambiente compartido + ambiente no compartido."
+     ]
+    },
+    {
+     "titulo": "Estilos",
+     "puntos": [
+      "Reflexivo o impulsivo: Kagan, con el test de figuras familiares. Dependiente o independiente de campo: Witkin."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autor de la dependencia de campo",
+     "r": "Witkin"
+    },
+    {
+     "p": "Autor de la reflexividad e impulsividad",
+     "r": "Kagan"
+    },
+    {
+     "p": "Estudio más preciso en genética de la conducta",
+     "r": "Gemelos criados por separado"
+    },
+    {
+     "p": "¿Es individual la heredabilidad?",
+     "r": "No, se refiere a la población"
+    },
+    {
+     "p": "Ambiente que pesa más en la infancia que después",
+     "r": "El compartido"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-155": "diferencial-02",
+  "2009-166": "diferencial-05",
+  "2009-167": "diferencial-03",
+  "2009-169": "diferencial-04",
+  "2009-170": "diferencial-01",
+  "2009-171": "diferencial-04",
+  "2009-172": "diferencial-01",
+  "2009-173": "diferencial-01",
+  "2009-174": "diferencial-03",
+  "2009-193": "diferencial-02",
+  "2009-194": "diferencial-02",
+  "2010-001": "diferencial-01",
+  "2010-002": "diferencial-05",
+  "2010-012": "diferencial-04",
+  "2010-013": "diferencial-03",
+  "2010-014": "diferencial-04",
+  "2010-017": "diferencial-04",
+  "2010-018": "diferencial-04",
+  "2010-231": "diferencial-01",
+  "2011-013": "diferencial-05",
+  "2011-014": "diferencial-01",
+  "2011-015": "diferencial-05",
+  "2011-016": "diferencial-01",
+  "2011-019": "diferencial-01",
+  "2012-005": "diferencial-05",
+  "2012-007": "diferencial-03",
+  "2012-008": "diferencial-03",
+  "2012-009": "diferencial-04",
+  "2012-011": "diferencial-05",
+  "2012-012": "diferencial-05",
+  "2012-014": "diferencial-01",
+  "2013-022": "diferencial-02",
+  "2013-023": "diferencial-02",
+  "2013-024": "diferencial-03",
+  "2013-025": "diferencial-05",
+  "2013-026": "diferencial-05",
+  "2013-054": "diferencial-02",
+  "2013-069": "diferencial-04",
+  "2015-037": "diferencial-04",
+  "2015-039": "diferencial-02",
+  "2015-040": "diferencial-03",
+  "2015-226": "diferencial-05",
+  "2016-012": "diferencial-05",
+  "2016-013": "diferencial-03",
+  "2016-014": "diferencial-02",
+  "2016-015": "diferencial-05",
+  "2016-016": "diferencial-02",
+  "2016-025": "diferencial-02",
+  "2016-037": "diferencial-02",
+  "2016-038": "diferencial-03",
+  "2016-047": "diferencial-04",
+  "2016-067": "diferencial-02",
+  "2016-222": "diferencial-05",
+  "2017-016": "diferencial-04",
+  "2017-212": "diferencial-02",
+  "2017-213": "diferencial-02",
+  "2017-214": "diferencial-03",
+  "2017-228": "diferencial-02",
+  "2021-103": "diferencial-02",
+  "2021-105": "diferencial-05",
+  "2021-106": "diferencial-02",
+  "2021-107": "diferencial-02",
+  "2021-118": "diferencial-02",
+  "2022-040": "diferencial-04",
+  "2022-041": "diferencial-02",
+  "2022-042": "diferencial-02",
+  "2022-070": "diferencial-03",
+  "2022-203": "diferencial-02",
+  "2023-099": "diferencial-02",
+  "2023-104": "diferencial-04",
+  "2023-105": "diferencial-03",
+  "2023-107": "diferencial-04",
+  "2023-128": "diferencial-03",
+  "2024-044": "diferencial-05",
+  "2024-047": "diferencial-02",
+  "2024-048": "diferencial-02",
+  "2024-050": "diferencial-01",
+  "2024-052": "diferencial-04",
+  "2025-045": "diferencial-01",
+  "2025-046": "diferencial-01",
+  "2025-047": "diferencial-03",
+  "2025-048": "diferencial-04",
+  "2025-054": "diferencial-05",
+  "2025-055": "diferencial-03",
+  "2025-056": "diferencial-05",
+  "2025-203": "diferencial-02",
+  "2026-049": "diferencial-05",
+  "2026-050": "diferencial-04",
+  "2026-051": "diferencial-01",
+  "2026-052": "diferencial-04",
+  "2026-056": "diferencial-01"
+ }
+}
