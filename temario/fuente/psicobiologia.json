@@ -1,0 +1,2016 @@
+{
+ "asig": "psicobiologia",
+ "temas": [
+  {
+   "id": "psicobiologia-01",
+   "nombre": "Neurona, sinapsis y neurotransmisores",
+   "resumen": "Potencial de acción, glía y receptores.",
+   "hechos": [
+    {
+     "texto": "La magnitud del potencial de acción no depende de la magnitud del estímulo.",
+     "preguntas": [
+      "2011-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fraccionamiento según el rango codifica la intensidad del estímulo.",
+     "preguntas": [
+      "2012-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los neurotransmisores alteran brevemente el potencial de reposo de la neurona postsináptica.",
+     "preguntas": [
+      "2011-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La entrada de calcio en el botón terminal moviliza las vesículas hacia la membrana.",
+     "preguntas": [
+      "2026-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mielina la producen los oligodendrocitos en el sistema central y las células de Schwann en el periférico.",
+     "preguntas": [
+      "2024-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los astrocitos rodean los capilares y aportan nutrientes a las neuronas.",
+     "preguntas": [
+      "2017-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acetilcolina actúa en la unión neuromuscular y tiene receptores muscarínicos.",
+     "preguntas": [
+      "2015-012",
+      "2022-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fibras preganglionares autónomas liberan acetilcolina.",
+     "preguntas": [
+      "2011-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mayoría de las sinapsis serotoninérgicas son inhibitorias.",
+     "preguntas": [
+      "2025-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sistema dopaminérgico mesolímbico nace en el área tegmental ventral.",
+     "preguntas": [
+      "2023-079",
+      "2023-081"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Neurona",
+     "puntos": [
+      "Despolarización: entra sodio. Repolarización: sale potasio. Reposo: unos -70 mV.",
+      "Ley del todo o nada: la intensidad se codifica por frecuencia y por número de neuronas."
+     ]
+    },
+    {
+     "titulo": "Origen de los neurotransmisores",
+     "puntos": [
+      "Dopamina: sustancia negra y área tegmental ventral. Noradrenalina: locus coeruleus. Serotonina: núcleos del rafe. Acetilcolina: prosencéfalo basal."
+     ]
+    },
+    {
+     "titulo": "Receptores",
+     "puntos": [
+      "Ionotrópicos: rápidos, abren un canal. Metabotrópicos: lentos, usan proteína G."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Mielina central y periférica",
+     "r": "Oligodendrocitos y células de Schwann"
+    },
+    {
+     "p": "Ion que dispara la liberación de vesículas",
+     "r": "Calcio"
+    },
+    {
+     "p": "Neurotransmisor de la placa motora",
+     "r": "Acetilcolina"
+    },
+    {
+     "p": "Origen de la noradrenalina",
+     "r": "Locus coeruleus"
+    },
+    {
+     "p": "Origen de la serotonina",
+     "r": "Núcleos del rafe"
+    },
+    {
+     "p": "¿Un estímulo más fuerte da un potencial mayor?",
+     "r": "No, da más frecuencia"
+    }
+   ]
+  },
+  {
+   "id": "psicobiologia-02",
+   "nombre": "Neuroanatomía y vías",
+   "resumen": "Tronco, diencéfalo, comisuras, tractos y riego.",
+   "hechos": [
+    {
+     "texto": "El tronco del encéfalo lo forman mesencéfalo, protuberancia y bulbo raquídeo.",
+     "preguntas": [
+      "2014-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diencéfalo incluye tálamo, hipotálamo, epitálamo y subtálamo.",
+     "preguntas": [
+      "2022-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los plexos coroideos producen el líquido cefalorraquídeo y están en los ventrículos.",
+     "preguntas": [
+      "2011-224",
+      "2026-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El polígono de Willis une las dos vertebrales y las dos carótidas internas.",
+     "preguntas": [
+      "2025-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La arteria basilar riega sobre todo el tronco encefálico.",
+     "preguntas": [
+      "2024-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fórnix es un haz de fibras que conecta regiones cerebrales.",
+     "preguntas": [
+      "2025-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La comisura anterior une los lóbulos temporales.",
+     "preguntas": [
+      "2012-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cápsula interna es zona de paso de vías corticales hacia la médula.",
+     "preguntas": [
+      "2012-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tracto corticobulbar controla los músculos voluntarios de la cabeza.",
+     "preguntas": [
+      "2012-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El neoestriado es la principal área que recibe proyecciones de la neocorteza.",
+     "preguntas": [
+      "2012-260"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La circunvolución postcentral es somatosensorial y pertenece al lóbulo parietal.",
+     "preguntas": [
+      "2011-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hipotálamo une los sistemas nervioso y endocrino y regula el autónomo mediante el tronco y la médula.",
+     "preguntas": [
+      "2012-188",
+      "2026-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sistema simpático no estimula la motilidad gastrointestinal: la frena.",
+     "preguntas": [
+      "2014-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La saliva aumenta con la relajación.",
+     "preguntas": [
+      "2012-108"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Lóbulos",
+     "puntos": [
+      "Frontal: movimiento y función ejecutiva. Parietal: tacto y espacio. Temporal: audición y memoria. Occipital: visión."
+     ]
+    },
+    {
+     "titulo": "Sistema autónomo",
+     "puntos": [
+      "Simpático: lucha o huida. Parasimpático: descanso, digestión y salivación."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tres partes del tronco del encéfalo",
+     "r": "Mesencéfalo, protuberancia y bulbo"
+    },
+    {
+     "p": "Lugar de producción del líquido cefalorraquídeo",
+     "r": "Los plexos coroideos"
+    },
+    {
+     "p": "Arterias del polígono de Willis",
+     "r": "Vertebrales y carótidas internas"
+    },
+    {
+     "p": "Lóbulo de la corteza somatosensorial",
+     "r": "El parietal"
+    },
+    {
+     "p": "Tracto de los músculos de la cabeza",
+     "r": "El corticobulbar"
+    },
+    {
+     "p": "¿Qué división autónoma aumenta la saliva?",
+     "r": "La parasimpática"
+    }
+   ]
+  },
+  {
+   "id": "psicobiologia-03",
+   "nombre": "Sentidos y movimiento",
+   "resumen": "Visión, audición, gusto, dolor y control motor.",
+   "hechos": [
+    {
+     "texto": "Los conos y bastones están en la capa más profunda de la retina.",
+     "preguntas": [
+      "2012-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El núcleo geniculado lateral del tálamo procesa la visión.",
+     "preguntas": [
+      "2015-016",
+      "2022-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sistema parvocelular analiza el detalle fino y el color.",
+     "preguntas": [
+      "2026-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vía dorsal va del lóbulo occipital al parietal y procesa movimiento y espacio.",
+     "preguntas": [
+      "2024-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lesión del área V5 produce ceguera al movimiento.",
+     "preguntas": [
+      "2021-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La información auditiva llega primero al tronco, según el examen a la protuberancia.",
+     "preguntas": [
+      "2011-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El área de Wernicke está en la circunvolución temporal superior del hemisferio dominante.",
+     "preguntas": [
+      "2025-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sabor dulce empieza con la activación de proteínas G.",
+     "preguntas": [
+      "2010-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dolor se integra en la corteza cingulada, según el examen.",
+     "preguntas": [
+      "2010-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Apretar un dedo golpeado alivia porque activa fibras grandes A-beta.",
+     "preguntas": [
+      "2021-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La corteza prefrontal dorsolateral elige la estrategia y decide iniciar el movimiento.",
+     "preguntas": [
+      "2016-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La corteza parietal posterior aporta las claves sensoriales y motivacionales del movimiento.",
+     "preguntas": [
+      "2017-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tracto tectoespinal orienta cabeza y ojos hacia un estímulo.",
+     "preguntas": [
+      "2023-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ganglios basales controlan las conductas automáticas.",
+     "preguntas": [
+      "2014-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una lesión extrapiramidal dificulta los reflejos espinales, según el examen.",
+     "preguntas": [
+      "2010-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El núcleo arqueado no participa en inhibir la conducta; sí el subtalámico, el globo pálido interno y el área premotora suplementaria.",
+     "preguntas": [
+      "2022-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El temblor intencional es propio de la lesión cerebelosa.",
+     "preguntas": [
+      "2025-061"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Vías visuales",
+     "puntos": [
+      "Ventral: hacia el temporal, el «qué». Dorsal: hacia el parietal, el «dónde».",
+      "Magnocelular: movimiento. Parvocelular: detalle y color."
+     ]
+    },
+    {
+     "titulo": "Teoría de la compuerta",
+     "puntos": [
+      "Melzack y Wall: las fibras gruesas cierran la compuerta y las finas (A-delta y C) la abren."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Relevo talámico de la visión",
+     "r": "Geniculado lateral"
+    },
+    {
+     "p": "Relevo talámico de la audición",
+     "r": "Geniculado medial"
+    },
+    {
+     "p": "Vía del «dónde»",
+     "r": "La dorsal"
+    },
+    {
+     "p": "Fibras que cierran la compuerta del dolor",
+     "r": "Las A-beta"
+    },
+    {
+     "p": "Temblor del cerebelo",
+     "r": "Intencional"
+    },
+    {
+     "p": "Lesión de V5",
+     "r": "Ceguera al movimiento"
+    }
+   ]
+  },
+  {
+   "id": "psicobiologia-04",
+   "nombre": "Hambre, sed, hormonas y sexo",
+   "resumen": "Grelina, vasopresina, efecto organizador y ejes.",
+   "hechos": [
+    {
+     "texto": "El neuropéptido Y estimula el hambre.",
+     "preguntas": [
+      "2011-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La grelina sube en ayunas y baja al comer.",
+     "preguntas": [
+      "2015-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Distintas zonas del hipotálamo inician la ingesta y reducen el metabolismo.",
+     "preguntas": [
+      "2016-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aspecto, el olor o el sabor de la comida liberan insulina.",
+     "preguntas": [
+      "2010-254"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los islotes de Langerhans liberan insulina y glucagón.",
+     "preguntas": [
+      "2014-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El núcleo preóptico mediano integra la sed osmótica y la volémica.",
+     "preguntas": [
+      "2017-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La angiotensina II no dilata los vasos: los contrae, da sed y retiene agua y sodio.",
+     "preguntas": [
+      "2013-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vasopresina favorece la reabsorción de agua en el riñón.",
+     "preguntas": [
+      "2015-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Oxitocina y vasopresina se fabrican en los núcleos supraóptico y paraventricular.",
+     "preguntas": [
+      "2016-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hormona que regula el sodio procede de la corteza suprarrenal.",
+     "preguntas": [
+      "2012-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La triyodotironina actúa sobre el ADN de la célula diana.",
+     "preguntas": [
+      "2012-256"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al principio del desarrollo, los órganos sexuales internos son bisexuales.",
+     "preguntas": [
+      "2011-257"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gen SRY forma los testículos; los ovarios se desarrollan sin necesidad de estrógenos.",
+     "preguntas": [
+      "2013-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hormona antimülleriana impide los órganos internos femeninos.",
+     "preguntas": [
+      "2017-004",
+      "2026-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto organizador de los andrógenos masculiniza en un período crítico.",
+     "preguntas": [
+      "2014-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El núcleo ventromedial del hipotálamo regula la conducta sexual de las hembras.",
+     "preguntas": [
+      "2015-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La erección exige inhibir la serotonina que baja del núcleo paragigantocelular.",
+     "preguntas": [
+      "2010-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células de Sertoli nutren a los espermatozoides.",
+     "preguntas": [
+      "2012-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La testosterona en sangre depende de la experiencia social reciente.",
+     "preguntas": [
+      "2011-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la primera fase del síndrome de adaptación hay una descarga de adrenalina y corticotrofina.",
+     "preguntas": [
+      "2017-094"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hambre y saciedad",
+     "puntos": [
+      "Dan hambre: grelina, neuropéptido Y y orexina. Dan saciedad: leptina, colecistocinina y PYY."
+     ]
+    },
+    {
+     "titulo": "Conductos",
+     "puntos": [
+      "Wolff: órganos internos masculinos, con testosterona. Müller: femeninos."
+     ]
+    },
+    {
+     "titulo": "Efectos hormonales",
+     "puntos": [
+      "Organizador: temprano y permanente. Activador: tardío y reversible."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Hormona del ayuno",
+     "r": "Grelina"
+    },
+    {
+     "p": "Hormona que retiene agua",
+     "r": "Vasopresina"
+    },
+    {
+     "p": "Hormona que frena los conductos de Müller",
+     "r": "Antimülleriana"
+    },
+    {
+     "p": "Origen de la oxitocina",
+     "r": "Núcleos supraóptico y paraventricular"
+    },
+    {
+     "p": "Efecto hormonal temprano y permanente",
+     "r": "El organizador"
+    },
+    {
+     "p": "Núcleo de la conducta sexual femenina",
+     "r": "El ventromedial"
+    }
+   ]
+  },
+  {
+   "id": "psicobiologia-05",
+   "nombre": "Sueño y técnicas de estudio",
+   "resumen": "Ondas, ritmo circadiano, neuroimagen y Wada.",
+   "hechos": [
+    {
+     "texto": "El sueño paradójico solo se da en vertebrados de sangre caliente.",
+     "preguntas": [
+      "2011-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las neuronas noradrenérgicas y serotoninérgicas del tronco apagan el sueño REM.",
+     "preguntas": [
+      "2023-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vía retinohipotalámica necesita melanopsina para ajustar el ritmo circadiano.",
+     "preguntas": [
+      "2010-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una frecuencia de 30 Hz en el electroencefalograma indica actividad mental intensa.",
+     "preguntas": [
+      "2023-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La N400 se asocia al procesamiento semántico.",
+     "preguntas": [
+      "2023-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La resonancia funcional tiene peor resolución temporal que las técnicas eléctricas.",
+     "preguntas": [
+      "2022-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tomografía por emisión de positrones y la resonancia funcional muestran la actividad del cerebro vivo.",
+     "preguntas": [
+      "2013-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tensor de difusión muestra las fibras y la integridad de la sustancia blanca.",
+     "preguntas": [
+      "2021-031",
+      "2022-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estimulación magnética transcraneal activa o inhibe la corteza y permite inferir causas; se usa en la depresión.",
+     "preguntas": [
+      "2015-010",
+      "2016-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cirugía estereotáxica coloca dispositivos con precisión mediante un atlas.",
+     "preguntas": [
+      "2013-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El test de Wada determina la lateralización del lenguaje con amital en la carótida.",
+     "preguntas": [
+      "2026-070"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ondas",
+     "puntos": [
+      "Beta: alerta. Alfa: relajación. Theta: adormecimiento. Delta: sueño profundo."
+     ]
+    },
+    {
+     "titulo": "Resolución",
+     "puntos": [
+      "Temporal alta: electroencefalograma y magnetoencefalografía. Espacial alta: resonancia."
+     ]
+    },
+    {
+     "titulo": "Sueño REM",
+     "puntos": [
+      "Acetilcolina activa; atonía muscular; movimientos oculares rápidos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Técnica para ver haces de fibras",
+     "r": "Tensor de difusión"
+    },
+    {
+     "p": "Potencial evocado semántico",
+     "r": "N400"
+    },
+    {
+     "p": "Prueba de lateralización del lenguaje",
+     "r": "Wada"
+    },
+    {
+     "p": "Técnica no invasiva que permite inferir causas",
+     "r": "Estimulación magnética transcraneal"
+    },
+    {
+     "p": "Neurotransmisor que activa el sueño REM",
+     "r": "Acetilcolina"
+    },
+    {
+     "p": "Fotopigmento del ritmo circadiano",
+     "r": "Melanopsina"
+    }
+   ]
+  },
+  {
+   "id": "psicobiologia-06",
+   "nombre": "Emoción, refuerzo y cognición social",
+   "resumen": "Amígdala, corteza ventromedial y marcador somático.",
+   "hechos": [
+    {
+     "texto": "La amígdala es la estructura principal del miedo condicionado.",
+     "preguntas": [
+      "2015-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estimular la amígdala puede provocar agresión.",
+     "preguntas": [
+      "2013-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La serotonina se relaciona con menos agresividad.",
+     "preguntas": [
+      "2013-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La corteza orbitofrontal o ventromedial conecta las emociones automáticas con el control de la conducta.",
+     "preguntas": [
+      "2014-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La corteza ventromedial participa en extinguir respuestas emocionales condicionadas.",
+     "preguntas": [
+      "2017-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lesión ventromedial lleva a juicios morales utilitarios.",
+     "preguntas": [
+      "2016-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La orbitofrontal recibe aferencias directas del área tegmental ventral.",
+     "preguntas": [
+      "2011-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Marcador somático de Damasio: señales corporales guían las decisiones, a través de la corteza ventromedial.",
+     "preguntas": [
+      "2021-030",
+      "2026-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La corteza prefrontal medial sopesa costes y beneficios.",
+     "preguntas": [
+      "2021-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vía del área tegmental ventral al núcleo accumbens libera dopamina y activa el refuerzo.",
+     "preguntas": [
+      "2014-002",
+      "2016-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estimular el haz prosencefálico medial produce en humanos sentimientos positivos.",
+     "preguntas": [
+      "2021-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la adicción hay hipofunción frontal y sensibilización dopaminérgica.",
+     "preguntas": [
+      "2021-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Leer la mente de otros implica la corteza prefrontal medial y la unión temporoparietal.",
+     "preguntas": [
+      "2023-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La red por defecto se activa al divagar o fantasear con el futuro.",
+     "preguntas": [
+      "2026-068"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tarea de Iowa",
+     "puntos": [
+      "Los pacientes con lesión ventromedial eligen barajas de riesgo pese a perder."
+     ]
+    },
+    {
+     "titulo": "Red por defecto",
+     "puntos": [
+      "Corteza prefrontal medial, cingulada posterior y parietal inferior. Se desactiva con tareas externas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Estructura del miedo condicionado",
+     "r": "Amígdala"
+    },
+    {
+     "p": "Autor del marcador somático",
+     "r": "Damasio"
+    },
+    {
+     "p": "Corteza de la extinción del miedo",
+     "r": "Ventromedial"
+    },
+    {
+     "p": "Vía del refuerzo",
+     "r": "Área tegmental ventral a núcleo accumbens"
+    },
+    {
+     "p": "Tarea de decisiones con riesgo",
+     "r": "Iowa"
+    },
+    {
+     "p": "Red activa cuando la mente divaga",
+     "r": "La red por defecto"
+    }
+   ]
+  },
+  {
+   "id": "psicobiologia-07",
+   "nombre": "Memoria y amnesia",
+   "resumen": "Hipocampo, Korsakoff y tipos de amnesia.",
+   "hechos": [
+    {
+     "texto": "El hipocampo codifica y consolida recuerdos declarativos, pero no es el almacén final.",
+     "preguntas": [
+      "2009-207",
+      "2026-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lesión del hipocampo o de sus conexiones, o quitar los dos lóbulos temporales, causa amnesia anterógrada.",
+     "preguntas": [
+      "2013-040",
+      "2015-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome amnésico afecta sobre todo a la memoria anterógrada.",
+     "preguntas": [
+      "2017-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El paciente amnésico no conecta bien unidades amplias de información.",
+     "preguntas": [
+      "2026-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el síndrome de Korsakoff falla la memoria anterógrada y retrógrada, con otras funciones conservadas.",
+     "preguntas": [
+      "2012-074",
+      "2026-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el Korsakoff se mantiene el cociente intelectual; en la demencia alcohólica baja.",
+     "preguntas": [
+      "2015-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La demencia se distingue del síndrome amnésico por el deterioro global y progresivo.",
+     "preguntas": [
+      "2009-054",
+      "2010-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amnesia global transitoria se relaciona con enfermedades sistémicas o cardiovasculares.",
+     "preguntas": [
+      "2024-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La corteza perirrinal se asocia a la familiaridad.",
+     "preguntas": [
+      "2023-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La memoria prospectiva depende de la corteza prefrontal.",
+     "preguntas": [
+      "2025-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que la memoria semántica dependa del sistema temporal medial y prefrontal ventral.",
+     "preguntas": [
+      "2022-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El complejo septal se ha relacionado con la pérdida de memoria por la edad.",
+     "preguntas": [
+      "2010-259"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Modelo HERA",
+     "puntos": [
+      "Prefrontal izquierda: codificar lo episódico. Prefrontal derecha: recuperarlo."
+     ]
+    },
+    {
+     "titulo": "Caso H. M.",
+     "puntos": [
+      "Tras la resección temporal medial perdió la memoria nueva declarativa; conservó la procedimental."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Estructura que consolida recuerdos declarativos",
+     "r": "Hipocampo"
+    },
+    {
+     "p": "¿Qué conservó H. M.?",
+     "r": "La memoria procedimental"
+    },
+    {
+     "p": "Corteza de la familiaridad",
+     "r": "Perirrinal"
+    },
+    {
+     "p": "Diferencia entre Korsakoff y demencia alcohólica",
+     "r": "El cociente intelectual se conserva en el Korsakoff"
+    },
+    {
+     "p": "Corteza de la memoria prospectiva",
+     "r": "Prefrontal"
+    }
+   ]
+  },
+  {
+   "id": "psicobiologia-08",
+   "nombre": "Alzhéimer",
+   "resumen": "Lesiones, memoria y reserva cognitiva.",
+   "hechos": [
+    {
+     "texto": "En el alzhéimer degeneran el hipocampo y la corteza frontal y temporal.",
+     "preguntas": [
+      "2014-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ovillos neurofibrilares contienen proteína tau.",
+     "preguntas": [
+      "2014-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al principio falla la denominación.",
+     "preguntas": [
+      "2010-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La memoria más afectada es la episódica, y también se altera la semántica.",
+     "preguntas": [
+      "2013-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La codificación semántica se deteriora en el alzhéimer y se conserva en las demencias subcorticales.",
+     "preguntas": [
+      "2014-171",
+      "2017-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Primero aparece amnesia anterógrada; después, retrógrada.",
+     "preguntas": [
+      "2021-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Olvidar sucesos pasados se llama amnesia retrógrada.",
+     "preguntas": [
+      "2013-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alexia es más frecuente en el alzhéimer.",
+     "preguntas": [
+      "2009-059",
+      "2010-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cromosoma 21 se asocia también al alzhéimer.",
+     "preguntas": [
+      "2022-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con alta reserva cognitiva, el diagnóstico llega más tarde y la progresión es más rápida.",
+     "preguntas": [
+      "2025-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo pasivo de reserva depende del potencial anatómico del cerebro.",
+     "preguntas": [
+      "2025-063"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Lesiones",
+     "puntos": [
+      "Placas de beta-amiloide fuera de la neurona; ovillos de tau dentro."
+     ]
+    },
+    {
+     "titulo": "Genes",
+     "puntos": [
+      "Forma familiar temprana: APP (21), PSEN1 (14) y PSEN2 (1). Riesgo en la tardía: APOE ε4."
+     ]
+    },
+    {
+     "titulo": "Reserva",
+     "puntos": [
+      "Pasiva o cerebral: tamaño y neuronas. Activa o cognitiva: uso eficaz de redes, según Stern."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Proteína de los ovillos",
+     "r": "Tau"
+    },
+    {
+     "p": "Proteína de las placas",
+     "r": "Beta-amiloide"
+    },
+    {
+     "p": "Memoria que falla primero",
+     "r": "La episódica"
+    },
+    {
+     "p": "Gen de riesgo del alzhéimer tardío",
+     "r": "APOE ε4"
+    },
+    {
+     "p": "Cromosoma compartido con el síndrome de Down",
+     "r": "El 21"
+    },
+    {
+     "p": "Autor de la reserva cognitiva",
+     "r": "Stern"
+    }
+   ]
+  },
+  {
+   "id": "psicobiologia-09",
+   "nombre": "Otras demencias y enfermedades motoras",
+   "resumen": "Lewy, frontotemporal, Parkinson y Huntington.",
+   "hechos": [
+    {
+     "texto": "La demencia con cuerpos de Lewy cursa con alucinaciones visuales complejas y parkinsonismo.",
+     "preguntas": [
+      "2026-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Su perfil afecta a lo visoespacial y a lo ejecutivo, sobre todo al cambio atencional.",
+     "preguntas": [
+      "2024-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La demencia por cuerpos de Lewy no es una tauopatía.",
+     "preguntas": [
+      "2022-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lewy y Parkinson comparten la pérdida de neuronas dopaminérgicas y colinérgicas.",
+     "preguntas": [
+      "2023-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Pick causa atrofia frontal y temporal.",
+     "preguntas": [
+      "2009-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La demencia frontotemporal tiene una variante conductual y tres afasias progresivas primarias.",
+     "preguntas": [
+      "2021-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El CADASIL no es una demencia frontotemporal: es vascular.",
+     "preguntas": [
+      "2024-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La demencia semántica pierde conceptos y se asocia al lóbulo temporal anterior.",
+     "preguntas": [
+      "2025-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La variante logopénica exige un deterioro de la repetición.",
+     "preguntas": [
+      "2023-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la demencia por Huntington destacan los déficits ejecutivos y la lentitud.",
+     "preguntas": [
+      "2023-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Huntington se hereda de forma autosómica dominante.",
+     "preguntas": [
+      "2017-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Parkinson se debe a la pérdida de neuronas dopaminérgicas nigroestriadas.",
+     "preguntas": [
+      "2014-219",
+      "2017-002",
+      "2021-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El temblor del Parkinson es de reposo.",
+     "preguntas": [
+      "2016-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inhibición de la musculatura facial es común al Parkinson y a la esquizofrenia.",
+     "preguntas": [
+      "2009-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad tiroidea causa demencias potencialmente reversibles.",
+     "preguntas": [
+      "2023-057"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Proteínas",
+     "puntos": [
+      "Tau: alzhéimer, parálisis supranuclear, degeneración corticobasal y Pick. Alfa-sinucleína: Lewy y Parkinson."
+     ]
+    },
+    {
+     "titulo": "Cortical y subcortical",
+     "puntos": [
+      "Cortical: afasia, apraxia, agnosia y amnesia. Subcortical: lentitud, apatía, alteración motora y ejecutiva."
+     ]
+    },
+    {
+     "titulo": "Causas tratables",
+     "puntos": [
+      "Hipotiroidismo, déficit de vitamina B12, hidrocefalia normotensiva, depresión y fármacos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Demencia con alucinaciones visuales y parkinsonismo",
+     "r": "Cuerpos de Lewy"
+    },
+    {
+     "p": "Proteína de los cuerpos de Lewy",
+     "r": "Alfa-sinucleína"
+    },
+    {
+     "p": "Herencia del Huntington",
+     "r": "Autosómica dominante"
+    },
+    {
+     "p": "Vía dañada en el Parkinson",
+     "r": "La nigroestriada"
+    },
+    {
+     "p": "Tres variantes de afasia progresiva primaria",
+     "r": "No fluente, semántica y logopénica"
+    },
+    {
+     "p": "Demencia tratable por causa hormonal",
+     "r": "La del hipotiroidismo"
+    }
+   ]
+  },
+  {
+   "id": "psicobiologia-10",
+   "nombre": "Afasias, lectura y lateralización",
+   "resumen": "Fluidez, comprensión y repetición deciden el diagnóstico.",
+   "hechos": [
+    {
+     "texto": "La afasia de Broca se debe a una lesión frontal inferior dominante y cursa con agramatismo.",
+     "preguntas": [
+      "2009-060",
+      "2010-055",
+      "2013-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La afasia de conducción es fluida, con comprensión casi normal, parafasias y mala repetición.",
+     "preguntas": [
+      "2014-220",
+      "2025-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las afasias transcorticales se conserva la repetición; en las perisilvianas, no.",
+     "preguntas": [
+      "2026-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La transcortical motora no es fluente y repite bien.",
+     "preguntas": [
+      "2022-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La transcortical mixta repite bien, pero no comprende ni es fluente.",
+     "preguntas": [
+      "2026-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disprosodia puede sonar como un acento extranjero.",
+     "preguntas": [
+      "2017-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la dislexia superficial falla el reconocimiento global de la palabra.",
+     "preguntas": [
+      "2014-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dislexia del desarrollo se relaciona con fallos de migración neuronal y menor asimetría del plano temporal.",
+     "preguntas": [
+      "2026-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El lenguaje puede pasar al hemisferio derecho si la lesión es temprana.",
+     "preguntas": [
+      "2025-059"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tabla de afasias",
+     "puntos": [
+      "Broca: no fluida, comprende, no repite. Wernicke: fluida, no comprende, no repite.",
+      "Transcortical sensorial: fluida, no comprende, repite. Global: falla todo. Anómica: solo falla nombrar."
+     ]
+    },
+    {
+     "titulo": "Dislexias adquiridas",
+     "puntos": [
+      "Fonológica: falla con las pseudopalabras. Superficial: falla con las irregulares. Profunda: errores semánticos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Afasia con repetición muy deteriorada y habla fluida",
+     "r": "La de conducción"
+    },
+    {
+     "p": "Lo que se conserva en las transcorticales",
+     "r": "La repetición"
+    },
+    {
+     "p": "Afasia con agramatismo",
+     "r": "Broca"
+    },
+    {
+     "p": "Dislexia que falla con las pseudopalabras",
+     "r": "La fonológica"
+    },
+    {
+     "p": "Fluida, no comprende y repite bien",
+     "r": "Transcortical sensorial"
+    },
+    {
+     "p": "Lesión de la afasia de conducción",
+     "r": "El fascículo arqueado"
+    }
+   ]
+  },
+  {
+   "id": "psicobiologia-11",
+   "nombre": "Agnosias, apraxias y síndromes frontales",
+   "resumen": "Prosopagnosia, heminegligencia y síndrome disejecutivo.",
+   "hechos": [
+    {
+     "texto": "La prosopagnosia es no reconocer caras pese a ver bien; la causa una lesión del giro fusiforme.",
+     "preguntas": [
+      "2014-221",
+      "2021-067",
+      "2023-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La apraxia dificulta secuenciar movimientos con un propósito.",
+     "preguntas": [
+      "2013-126",
+      "2017-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La apraxia ideomotora falla en programar el movimiento; la ideatoria, en la idea y el uso de objetos.",
+     "preguntas": [
+      "2026-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el síndrome de la mano ajena, la mano se mueve de forma que sorprende a su dueño.",
+     "preguntas": [
+      "2017-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La heminegligencia suele deberse a una lesión parietal derecha.",
+     "preguntas": [
+      "2026-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El test del reloj valora praxias constructivas y detecta heminegligencia.",
+     "preguntas": [
+      "2025-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen llama somatoagnosia a no reconocer sensaciones corporales internas.",
+     "preguntas": [
+      "2024-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lesión orbital causa desinhibición, impulsividad e irritabilidad.",
+     "preguntas": [
+      "2024-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen de Luria-Christensen incluye funciones motoras, lenguaje receptivo y funciones visuales superiores.",
+     "preguntas": [
+      "2009-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las sincinesias son movimientos involuntarios que acompañan a otro.",
+     "preguntas": [
+      "2013-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las mioclonías son contracciones breves y repentinas, como sacudidas.",
+     "preguntas": [
+      "2014-216"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Síndromes prefrontales",
+     "puntos": [
+      "Dorsolateral: disejecutivo. Orbital: desinhibido. Medial o cingulado: apático."
+     ]
+    },
+    {
+     "titulo": "Agnosia visual",
+     "puntos": [
+      "Aperceptiva: no puede copiar. Asociativa: copia, pero no reconoce."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Lesión de la prosopagnosia",
+     "r": "Giro fusiforme"
+    },
+    {
+     "p": "No sabe para qué sirve un cepillo",
+     "r": "Apraxia ideatoria"
+    },
+    {
+     "p": "Ignora la mitad izquierda",
+     "r": "Heminegligencia"
+    },
+    {
+     "p": "Síndrome prefrontal con apatía",
+     "r": "Medial o cingulado"
+    },
+    {
+     "p": "Síndrome prefrontal con desinhibición",
+     "r": "Orbital"
+    },
+    {
+     "p": "Copia el dibujo, pero no lo reconoce",
+     "r": "Agnosia asociativa"
+    }
+   ]
+  },
+  {
+   "id": "psicobiologia-12",
+   "nombre": "Bases biológicas de los trastornos mentales",
+   "resumen": "Esquizofrenia, depresión, TDAH, TOC y epilepsia temporal.",
+   "hechos": [
+    {
+     "texto": "El exceso de dopamina es la hipótesis bioquímica principal de la esquizofrenia.",
+     "preguntas": [
+      "2009-257",
+      "2010-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dilatación ventricular es el hallazgo estructural más constante, ligado a síntomas negativos.",
+     "preguntas": [
+      "2009-064",
+      "2010-050",
+      "2017-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los síntomas negativos se relacionan con daño cerebral y baja actividad prefrontal.",
+     "preguntas": [
+      "2009-212",
+      "2014-194",
+      "2017-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los síntomas cognitivos se relacionan con menos actividad prefrontal dorsolateral.",
+     "preguntas": [
+      "2016-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células piramidales del hipocampo están desorganizadas en la esquizofrenia.",
+     "preguntas": [
+      "2009-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los movimientos oculares de seguimiento son un marcador de la esquizofrenia.",
+     "preguntas": [
+      "2016-233",
+      "2021-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La respiración no se usa como marcador preferente en la esquizofrenia.",
+     "preguntas": [
+      "2024-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La latencia de respuesta aumenta con intervalos preparatorios facilitadores en la esquizofrenia.",
+     "preguntas": [
+      "2009-026",
+      "2010-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la depresión puede haber atrofia neuronal.",
+     "preguntas": [
+      "2009-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen de 2009 daba por aumentado el flujo frontal en la depresión.",
+     "preguntas": [
+      "2009-211"
+     ],
+     "nota": "Los estudios varían según la región: suele describirse menos actividad dorsolateral y más actividad ventromedial o subgenual."
+    },
+    {
+     "texto": "La hipótesis permisiva de la depresión une déficits de serotonina y catecolaminas.",
+     "preguntas": [
+      "2016-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ejes adrenal y tiroideo son los más implicados en la depresión.",
+     "preguntas": [
+      "2016-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen clasifica las depresiones en noradrenérgicas, serotoninérgicas, dopaminérgicas y no biológicas.",
+     "preguntas": [
+      "2021-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la depresión mayor se altera el control cognitivo.",
+     "preguntas": [
+      "2026-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El TDAH se asocia a una disfunción de los lóbulos frontales, con menos flujo y glucosa.",
+     "preguntas": [
+      "2009-072",
+      "2012-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La serotonina se ha asociado al trastorno obsesivo-compulsivo.",
+     "preguntas": [
+      "2016-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el autismo se ha descrito serotonina elevada y exceso de volumen dorsolateral frontal.",
+     "preguntas": [
+      "2013-199",
+      "2023-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ansiedad generalizada es la menos influida por la genética, según el examen.",
+     "preguntas": [
+      "2015-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La falta de oxígeno y nutrientes temprana se relaciona con el síndrome de Tourette.",
+     "preguntas": [
+      "2017-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La epilepsia temporal puede dar miedo intenso, delirios religiosos y olores alucinados.",
+     "preguntas": [
+      "2009-215",
+      "2017-100",
+      "2025-145"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Vías dopaminérgicas en la esquizofrenia",
+     "puntos": [
+      "Mesolímbica hiperactiva: síntomas positivos. Mesocortical hipoactiva: negativos y cognitivos."
+     ]
+    },
+    {
+     "titulo": "Endofenotipos",
+     "puntos": [
+      "Seguimiento ocular, P50, inhibición prepulso y P300 reducida."
+     ]
+    },
+    {
+     "titulo": "Eje adrenal en la depresión",
+     "puntos": [
+      "Cortisol alto y falta de supresión con dexametasona."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Hallazgo estructural de la esquizofrenia",
+     "r": "Dilatación ventricular"
+    },
+    {
+     "p": "Vía de los síntomas positivos",
+     "r": "La mesolímbica"
+    },
+    {
+     "p": "Hipótesis de serotonina baja que permite la depresión",
+     "r": "La permisiva"
+    },
+    {
+     "p": "Neurotransmisor asociado al TOC",
+     "r": "Serotonina"
+    },
+    {
+     "p": "Aura con miedo u olor a goma quemada",
+     "r": "Epilepsia temporal"
+    },
+    {
+     "p": "Marcador ocular de la esquizofrenia",
+     "r": "El seguimiento lento alterado"
+    },
+    {
+     "p": "Lóbulo implicado en el TDAH",
+     "r": "El frontal"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-026": "psicobiologia-12",
+  "2009-054": "psicobiologia-07",
+  "2009-055": "psicobiologia-09",
+  "2009-059": "psicobiologia-08",
+  "2009-060": "psicobiologia-10",
+  "2009-064": "psicobiologia-12",
+  "2009-072": "psicobiologia-12",
+  "2009-186": "psicobiologia-11",
+  "2009-207": "psicobiologia-07",
+  "2009-210": "psicobiologia-12",
+  "2009-211": "psicobiologia-12",
+  "2009-212": "psicobiologia-12",
+  "2009-213": "psicobiologia-12",
+  "2009-215": "psicobiologia-12",
+  "2009-216": "psicobiologia-09",
+  "2009-257": "psicobiologia-12",
+  "2010-044": "psicobiologia-07",
+  "2010-049": "psicobiologia-12",
+  "2010-050": "psicobiologia-12",
+  "2010-052": "psicobiologia-08",
+  "2010-054": "psicobiologia-08",
+  "2010-055": "psicobiologia-10",
+  "2010-065": "psicobiologia-12",
+  "2010-192": "psicobiologia-03",
+  "2010-193": "psicobiologia-03",
+  "2010-194": "psicobiologia-04",
+  "2010-195": "psicobiologia-05",
+  "2010-196": "psicobiologia-03",
+  "2010-254": "psicobiologia-04",
+  "2010-259": "psicobiologia-07",
+  "2011-100": "psicobiologia-04",
+  "2011-219": "psicobiologia-04",
+  "2011-220": "psicobiologia-06",
+  "2011-221": "psicobiologia-05",
+  "2011-222": "psicobiologia-01",
+  "2011-223": "psicobiologia-01",
+  "2011-224": "psicobiologia-02",
+  "2011-225": "psicobiologia-03",
+  "2011-226": "psicobiologia-02",
+  "2011-227": "psicobiologia-01",
+  "2011-257": "psicobiologia-04",
+  "2012-074": "psicobiologia-07",
+  "2012-094": "psicobiologia-12",
+  "2012-108": "psicobiologia-02",
+  "2012-183": "psicobiologia-04",
+  "2012-184": "psicobiologia-01",
+  "2012-185": "psicobiologia-02",
+  "2012-186": "psicobiologia-04",
+  "2012-187": "psicobiologia-02",
+  "2012-188": "psicobiologia-02",
+  "2012-189": "psicobiologia-02",
+  "2012-231": "psicobiologia-03",
+  "2012-256": "psicobiologia-04",
+  "2012-260": "psicobiologia-02",
+  "2013-035": "psicobiologia-04",
+  "2013-038": "psicobiologia-06",
+  "2013-039": "psicobiologia-06",
+  "2013-040": "psicobiologia-07",
+  "2013-041": "psicobiologia-04",
+  "2013-043": "psicobiologia-10",
+  "2013-044": "psicobiologia-05",
+  "2013-045": "psicobiologia-05",
+  "2013-126": "psicobiologia-11",
+  "2013-127": "psicobiologia-08",
+  "2013-137": "psicobiologia-08",
+  "2013-199": "psicobiologia-12",
+  "2013-203": "psicobiologia-11",
+  "2014-001": "psicobiologia-06",
+  "2014-002": "psicobiologia-06",
+  "2014-003": "psicobiologia-04",
+  "2014-004": "psicobiologia-02",
+  "2014-005": "psicobiologia-04",
+  "2014-006": "psicobiologia-03",
+  "2014-007": "psicobiologia-08",
+  "2014-171": "psicobiologia-08",
+  "2014-194": "psicobiologia-12",
+  "2014-216": "psicobiologia-11",
+  "2014-218": "psicobiologia-08",
+  "2014-219": "psicobiologia-09",
+  "2014-220": "psicobiologia-10",
+  "2014-221": "psicobiologia-11",
+  "2014-226": "psicobiologia-02",
+  "2014-233": "psicobiologia-10",
+  "2015-004": "psicobiologia-06",
+  "2015-008": "psicobiologia-07",
+  "2015-010": "psicobiologia-05",
+  "2015-012": "psicobiologia-01",
+  "2015-013": "psicobiologia-04",
+  "2015-016": "psicobiologia-03",
+  "2015-072": "psicobiologia-07",
+  "2015-112": "psicobiologia-12",
+  "2015-230": "psicobiologia-04",
+  "2015-235": "psicobiologia-04",
+  "2016-019": "psicobiologia-06",
+  "2016-155": "psicobiologia-09",
+  "2016-173": "psicobiologia-12",
+  "2016-180": "psicobiologia-12",
+  "2016-196": "psicobiologia-12",
+  "2016-218": "psicobiologia-06",
+  "2016-221": "psicobiologia-12",
+  "2016-223": "psicobiologia-04",
+  "2016-224": "psicobiologia-03",
+  "2016-225": "psicobiologia-05",
+  "2016-228": "psicobiologia-04",
+  "2016-233": "psicobiologia-12",
+  "2017-001": "psicobiologia-09",
+  "2017-002": "psicobiologia-09",
+  "2017-003": "psicobiologia-01",
+  "2017-004": "psicobiologia-04",
+  "2017-005": "psicobiologia-03",
+  "2017-006": "psicobiologia-04",
+  "2017-007": "psicobiologia-06",
+  "2017-008": "psicobiologia-10",
+  "2017-009": "psicobiologia-11",
+  "2017-063": "psicobiologia-08",
+  "2017-065": "psicobiologia-11",
+  "2017-069": "psicobiologia-07",
+  "2017-094": "psicobiologia-04",
+  "2017-100": "psicobiologia-12",
+  "2017-107": "psicobiologia-12",
+  "2017-192": "psicobiologia-12",
+  "2017-235": "psicobiologia-12",
+  "2021-012": "psicobiologia-06",
+  "2021-024": "psicobiologia-09",
+  "2021-025": "psicobiologia-06",
+  "2021-026": "psicobiologia-03",
+  "2021-030": "psicobiologia-06",
+  "2021-031": "psicobiologia-05",
+  "2021-032": "psicobiologia-03",
+  "2021-052": "psicobiologia-08",
+  "2021-053": "psicobiologia-09",
+  "2021-067": "psicobiologia-11",
+  "2021-070": "psicobiologia-12",
+  "2021-184": "psicobiologia-12",
+  "2021-185": "psicobiologia-06",
+  "2022-008": "psicobiologia-02",
+  "2022-009": "psicobiologia-05",
+  "2022-010": "psicobiologia-08",
+  "2022-011": "psicobiologia-03",
+  "2022-012": "psicobiologia-01",
+  "2022-013": "psicobiologia-03",
+  "2022-014": "psicobiologia-05",
+  "2022-015": "psicobiologia-07",
+  "2022-016": "psicobiologia-09",
+  "2022-106": "psicobiologia-10",
+  "2023-054": "psicobiologia-09",
+  "2023-055": "psicobiologia-09",
+  "2023-056": "psicobiologia-09",
+  "2023-057": "psicobiologia-09",
+  "2023-079": "psicobiologia-01",
+  "2023-080": "psicobiologia-11",
+  "2023-081": "psicobiologia-01",
+  "2023-082": "psicobiologia-05",
+  "2023-083": "psicobiologia-07",
+  "2023-084": "psicobiologia-05",
+  "2023-085": "psicobiologia-05",
+  "2023-086": "psicobiologia-03",
+  "2023-088": "psicobiologia-06",
+  "2023-205": "psicobiologia-12",
+  "2024-024": "psicobiologia-12",
+  "2024-055": "psicobiologia-09",
+  "2024-056": "psicobiologia-11",
+  "2024-057": "psicobiologia-09",
+  "2024-058": "psicobiologia-01",
+  "2024-059": "psicobiologia-02",
+  "2024-060": "psicobiologia-03",
+  "2024-077": "psicobiologia-11",
+  "2024-078": "psicobiologia-07",
+  "2025-019": "psicobiologia-11",
+  "2025-058": "psicobiologia-07",
+  "2025-059": "psicobiologia-10",
+  "2025-060": "psicobiologia-08",
+  "2025-061": "psicobiologia-03",
+  "2025-062": "psicobiologia-03",
+  "2025-063": "psicobiologia-08",
+  "2025-064": "psicobiologia-09",
+  "2025-065": "psicobiologia-01",
+  "2025-144": "psicobiologia-10",
+  "2025-145": "psicobiologia-12",
+  "2025-201": "psicobiologia-02",
+  "2025-204": "psicobiologia-02",
+  "2026-061": "psicobiologia-10",
+  "2026-062": "psicobiologia-06",
+  "2026-063": "psicobiologia-04",
+  "2026-064": "psicobiologia-07",
+  "2026-065": "psicobiologia-02",
+  "2026-066": "psicobiologia-02",
+  "2026-067": "psicobiologia-10",
+  "2026-068": "psicobiologia-06",
+  "2026-069": "psicobiologia-11",
+  "2026-070": "psicobiologia-05",
+  "2026-071": "psicobiologia-01",
+  "2026-072": "psicobiologia-07",
+  "2026-073": "psicobiologia-09",
+  "2026-074": "psicobiologia-11",
+  "2026-075": "psicobiologia-10",
+  "2026-082": "psicobiologia-07",
+  "2026-110": "psicobiologia-12",
+  "2026-202": "psicobiologia-03"
+ }
+}

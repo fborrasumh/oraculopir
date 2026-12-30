@@ -1,0 +1,96 @@
+@psicobiologia-01|Elemento|Función|Detalle
+a1=Oligodendrocitos; a2=Células de Schwann; a3=Astrocitos; a4=Calcio; a5=Acetilcolina; a6=Dopamina
+b1=Mielina central; b2=Mielina periférica; b3=Nutrientes; b4=Moviliza vesículas; b5=Placa motora; b6=Área tegmental ventral
+c1=Liberación sináptica; c2=Receptor muscarínico; c3=Vía mesolímbica; c4=Rodean los capilares; c5=Fibras preganglionares
+a1>b1 producen la 5; a2>b2 producen la 5; a3>b3 aportan 6; a4>b4 entra y 4; a5>b5 actúa en la 7; a6>b6 nace en el 10; b4>c1 permite la 4; a5>c2 se une al 7; b6>c3 da origen a la 10; b3>c4 porque 6; a5>c5 es liberada por las 8
+T Neurotransmisor|Origen
+r Noradrenalina|Locus coeruleus|13
+r Serotonina|Núcleos del rafe|13
+@psicobiologia-02|Región|Parte o vía|Función
+a1=Tronco del encéfalo; a2=Diencéfalo; a3=Sustancia blanca; a4=Riego y líquido; a5=Sistema autónomo
+b1=Mesencéfalo y bulbo; b2=Hipotálamo; b3=Comisura anterior; b4=Cápsula interna; b5=Polígono de Willis; b6=Plexos coroideos; b7=Simpático; b8=Parasimpático
+c1=Riego de la basilar; c2=Regula lo endocrino; c3=Une los temporales; c4=Paso a la médula; c5=Vertebrales y carótidas; c6=Líquido cefalorraquídeo; c7=Frena la digestión; c8=Aumenta la saliva
+a1>b1 incluye 1; a2>b2 incluye el 2; a3>b3 incluye la 7; a3>b4 incluye la 8; a4>b5 dependen del 4; a4>b6 dependen de los 3; a5>b7 incluye el 16; a5>b8 incluye el 16; b1>c1 recibe el 5; b2>c2 porque 12; b3>c3 porque 7; b4>c4 da 8; b5>c5 une 4; b6>c6 producen el 3; b7>c7 porque 13; b8>c8 en la relajación 14
+T Lóbulo|Función
+r Parietal|Tacto y espacio|11,15
+r Occipital|Visión|15
+@psicobiologia-03|Sistema|Estructura|Función o fallo
+a1=Visión; a2=Audición; a3=Dolor; a4=Movimiento
+b1=Geniculado lateral; b2=Vía dorsal; b3=Área V5; b4=Protuberancia; b5=Fibras A-beta; b6=Prefrontal dorsolateral; b7=Ganglios basales; b8=Cerebelo
+c1=Detalle fino y color; c2=Movimiento y espacio; c3=Ceguera al movimiento; c4=Primer relevo central; c5=Cierran la compuerta; c6=Elige la estrategia; c7=Conducta automática; c8=Temblor intencional
+a1>b1 pasa por el 2; a1>b2 sigue la 4; a1>b3 usa la 5; a2>b4 llega a la 6; a3>b5 se alivia con 10; a4>b6 empieza en la 11; a4>b7 usa los 14; a4>b8 usa el 17; b1>c1 las parvocelulares dan 3; b2>c2 procesa 4; b3>c3 si se lesiona, 5; b4>c4 es el 6; b5>c5 porque 20; b6>c6 porque 11; b7>c7 controlan 14; b8>c8 si se lesiona, 17
+T Vía visual|Pregunta
+r Ventral|Qué es|18
+r Dorsal|Dónde está|18
+@psicobiologia-04|Función|Señal|Efecto
+a1=Hambre; a2=Sed y agua; a3=Diferenciación sexual; a4=Conducta sexual
+b1=Grelina; b2=Neuropéptido Y; b3=Angiotensina II; b4=Vasopresina; b5=Gen SRY; b6=Antimülleriana; b7=Andrógenos tempranos; b8=Núcleo ventromedial
+c1=Sube en ayunas; c2=Estimula el hambre; c3=Contrae los vasos y da sed; c4=Reabsorbe agua; c5=Forma testículos; c6=Impide órganos femeninos; c7=Efecto organizador; c8=Conducta de las hembras
+a1>b1 depende de la 2; a1>b2 depende del 1; a2>b3 depende de la 7; a2>b4 depende de la 8; a3>b5 depende del 13; a3>b6 depende de la 14; a3>b7 depende de 15; a4>b8 depende del 16; b1>c1 porque 2; b2>c2 porque 1; b3>c3 porque 7; b4>c4 porque 8; b5>c5 porque 13; b6>c6 porque 14; b7>c7 tienen 15; b8>c8 regula 16
+T Señal|Sentido
+r Leptina|Saciedad|21
+r Orexina|Hambre|21
+@psicobiologia-05|Objetivo|Técnica o señal|Dato
+a1=Actividad cerebral; a2=Conexiones; a3=Causalidad; a4=Sueño; a5=Cirugía
+b1=Resonancia funcional; b2=N400; b3=Tensor de difusión; b4=Estimulación magnética; b5=Noradrenalina y serotonina; b6=Melanopsina; b7=Test de Wada
+c1=Mala resolución temporal; c2=Procesamiento semántico; c3=Sustancia blanca; c4=Activa o inhibe la corteza; c5=Apagan el REM; c6=Ritmo circadiano; c7=Lateralización del lenguaje
+a1>b1 se ve con 7; a1>b2 se registra con la 5; a2>b3 se ven con el 8; a3>b4 se estudia con 9; a4>b5 depende de 2; a4>b6 depende de la 3; a5>b7 se prepara con el 11; b1>c1 tiene 6; b2>c2 refleja el 5; b3>c3 muestra la 8; b4>c4 porque 9; b5>c5 porque 2; b6>c6 ajusta el 3; b7>c7 mide la 11
+T Onda|Estado
+r Beta|Alerta|4,12
+r Delta|Sueño profundo|12
+@psicobiologia-06|Función|Estructura|Resultado
+a1=Miedo y agresión; a2=Decisión; a3=Refuerzo; a4=Cognición social; a5=Mente en reposo
+b1=Amígdala; b2=Corteza ventromedial; b3=Vía mesolímbica; b4=Unión temporoparietal; b5=Red por defecto
+c1=Miedo condicionado; c2=Agresión; c3=Marcador somático; c4=Extinción del miedo; c5=Dopamina en el accumbens; c6=Leer la mente; c7=Divagar
+a1>b1 dependen de la 1,2; a2>b2 depende de la 8; a3>b3 depende de la 10; a4>b4 depende de la 13; a5>b5 activa la 14; b1>c1 aprende el 1; b1>c2 al estimularla, 2; b2>c3 usa el 8; b2>c4 facilita la 5; b3>c5 libera 10; b4>c6 permite 13; b5>c7 trabaja al 14
+T Lesión o cambio|Efecto
+r Ventromedial|Juicio moral utilitario|6
+r Frontal en adicción|Hipofunción|12
+@psicobiologia-07|Estructura|Función|Si falla
+a1=Hipocampo; a2=Corteza perirrinal; a3=Corteza prefrontal; a4=Diencéfalo y tiamina
+b1=Consolidar lo declarativo; b2=Familiaridad; b3=Memoria prospectiva; b4=Síndrome de Korsakoff
+c1=Amnesia anterógrada; c2=Olvidar lo pendiente; c3=Cociente intelectual conservado; c4=Lo procedimental se conserva
+a1>b1 sirve para 1; a2>b2 da la 9; a3>b3 sostiene la 10; b1>c1 si falla, 2; b3>c2 si falla la 10; a4>b4 su daño causa el 5; b4>c1 muestra 5; b4>c3 mantiene el 6; b1>c4 aunque 14
+T Cuadro|Clave
+r Demencia|Deterioro global y progresivo|7
+r Amnesia global transitoria|Causa sistémica o cardiovascular|8
+@psicobiologia-08|Nivel|Hallazgo|Efecto
+a1=Lesión cerebral; a2=Genética; a3=Reserva
+b1=Hipocampo dañado; b2=Ovillos de tau; b3=Placas de amiloide; b4=Cromosoma 21; b5=Reserva alta; b6=Modelo pasivo
+c1=Amnesia anterógrada inicial; c2=Fallo de denominación; c3=Fallo de codificación semántica; c4=Relación con el síndrome de Down; c5=Diagnóstico más tardío; c6=Progresión más rápida; c7=Potencial anatómico
+a1>b1 incluye el 1; a1>b2 incluye los 2; a1>b3 incluye las 12; a2>b4 señala el 9; a3>b5 puede ser 10; a3>b6 incluye el 11; b1>c1 causa 6; b1>c2 al principio, 3; b1>c3 aparece un 5; b4>c4 tiene 9; b5>c5 da un 10; b5>c6 y una 10; b6>c7 depende del 11
+T Demencia|Codificación semántica
+r Alzhéimer|Deteriorada|5
+r Subcortical|Conservada|5
+@psicobiologia-09|Proteína o tipo|Enfermedad|Rasgo
+a1=Sinucleína; a2=Tau; a3=Genética; a4=Reversible
+b1=Cuerpos de Lewy; b2=Parkinson; b3=Pick; b4=Variante semántica; b5=Huntington; b6=Enfermedad tiroidea
+c1=Alucinaciones visuales; c2=Fallo visoespacial; c3=Temblor de reposo; c4=Pérdida nigroestriada; c5=Atrofia frontal y temporal; c6=Pierde conceptos; c7=Autosómica dominante; c8=Mejora con tratamiento
+a1>b1 se acumula en 16; a1>b2 se acumula en 16; a2>b3 se acumula en 16; a3>b5 explica el 11; a4>b6 es la 15; b1>c1 cursa con 1; b1>c2 con 2; b2>c3 muestra 13; b2>c4 se debe a la 12; b3>c5 causa 5; b4>c6 porque 8; b5>c7 es 11; b6>c8 porque 15; a2>b4 no siempre explica la 6
+T Tipo|Rasgos
+r Cortical|Afasia, apraxia y agnosia|17
+r Subcortical|Lentitud y apatía|10,17
+@psicobiologia-10|Repetición|Afasia|Perfil
+a1=Repetición alterada; a2=Repetición conservada; a3=Lectura
+b1=Broca; b2=Wernicke; b3=Conducción; b4=Transcortical motora; b5=Transcortical mixta; b6=Dislexia superficial
+c1=No fluida, comprende; c2=Fluida, no comprende; c3=Fluida, comprende; c4=Agramatismo; c5=No fluida, no comprende; c6=Falla la palabra global
+a1>b1 aparece en 3,10; a1>b2 aparece en 3,10; a1>b3 aparece en la 2; a2>b4 aparece en la 4; a2>b5 aparece en la 5; a3>b6 se altera en la 7; b1>c1 es 10; b1>c4 cursa con 1; b2>c2 es 10; b3>c3 es 2; b4>c1 es 4; b5>c5 es 5; b6>c6 porque 7
+T Dislexia|Error
+r Fonológica|Pseudopalabras|12
+r Profunda|Errores semánticos|12
+@psicobiologia-11|Lesión|Síndrome|Rasgo
+a1=Giro fusiforme; a2=Parietal derecho; a3=Orbital; a4=Dorsolateral; a5=Medial; a6=Red motora
+b1=Prosopagnosia; b2=Heminegligencia; b3=Desinhibido; b4=Disejecutivo; b5=Apático; b6=Apraxia ideomotora; b7=Apraxia ideatoria
+c1=No reconoce caras; c2=Test del reloj; c3=Impulsividad; c4=Falla la planificación; c5=Falla la programación; c6=Falla la idea y el uso
+a1>b1 causa la 1; a2>b2 causa la 5; a3>b3 causa el 12; a4>b4 causa el 12; a5>b5 causa el 12; a6>b6 da la 3; a6>b7 da la 3; b1>c1 porque 1; b2>c2 se detecta con el 6; b3>c3 muestra 8; b4>c4 en el 12; b6>c5 porque 3; b7>c6 porque 3
+T Agnosia visual|Copia
+r Aperceptiva|No|13
+r Asociativa|Sí|13
+@psicobiologia-12|Trastorno|Hallazgo|Relación
+a1=Esquizofrenia; a2=Depresión; a3=TDAH; a4=TOC; a5=Epilepsia temporal
+b1=Exceso de dopamina; b2=Dilatación ventricular; b3=Seguimiento ocular; b4=Hipótesis permisiva; b5=Eje adrenal y tiroideo; b6=Disfunción frontal; b7=Serotonina; b8=Miedo y olores
+c1=Síntomas positivos; c2=Síntomas negativos; c3=Marcador fisiológico; c4=Déficit de serotonina y catecolaminas; c5=Cortisol alto; c6=Menos flujo y glucosa; c7=Alucinación olfativa
+a1>b1 se asocia al 1; a1>b2 se asocia a la 2; a1>b3 altera el 6; a2>b4 se explica con la 11; a2>b5 altera el 12; a3>b6 se asocia a 15; a4>b7 se asocia a la 16; a5>b8 da 20; b1>c1 explica 21; b2>c2 se une a 2; b3>c3 es un 6; b4>c4 propone un 11; b5>c5 aparece 23; b6>c6 con 15; b8>c7 es típica la 20
+T Vía dopaminérgica|Síntomas
+r Mesolímbica|Positivos|21
+r Mesocortical|Negativos y cognitivos|21
