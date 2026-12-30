@@ -1,0 +1,1190 @@
+{
+ "asig": "salud",
+ "temas": [
+  {
+   "id": "salud-01",
+   "nombre": "Modelos de conducta de salud y prevención",
+   "resumen": "Creencias de salud, acción razonada, Prochaska y niveles de prevención.",
+   "hechos": [
+    {
+     "texto": "El modelo de creencias de salud destaca la susceptibilidad y la gravedad percibidas.",
+     "preguntas": [
+      "2014-187",
+      "2015-225",
+      "2017-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En ese modelo, la amenaza depende de susceptibilidad, gravedad y claves para la acción.",
+     "preguntas": [
+      "2026-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Quien se hace una mamografía porque compensa el dolor sigue el modelo de creencias de salud.",
+     "preguntas": [
+      "2025-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La teoría de la motivación de protección de Rogers añade el miedo, según el examen.",
+     "preguntas": [
+      "2024-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la acción razonada, la intención determina la conducta.",
+     "preguntas": [
+      "2016-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estos modelos suponen una persona racional e intencional.",
+     "preguntas": [
+      "2009-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Prochaska y DiClemente crearon el modelo transteórico del cambio.",
+     "preguntas": [
+      "2009-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Quien no reconoce el problema está en precontemplación.",
+     "preguntas": [
+      "2024-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cuatro procesos de la entrevista motivacional son vincular, focalizar, evocar y planificar.",
+     "preguntas": [
+      "2024-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El optimismo irreal es creerse con menos riesgo que los demás.",
+     "preguntas": [
+      "2024-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los inmunógenos conductuales de Matarazzo reducen el riesgo de enfermar.",
+     "preguntas": [
+      "2023-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los factores de riesgo explican la aparición de un problema.",
+     "preguntas": [
+      "2013-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prevención primaria evita que la enfermedad aparezca en personas sanas.",
+     "preguntas": [
+      "2013-171",
+      "2017-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Prevención universal, selectiva e indicada se distinguen por la población.",
+     "preguntas": [
+      "2024-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Prevenir el alcohol dentro de las asignaturas es una intervención integrada.",
+     "preguntas": [
+      "2009-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los mensajes de salud deben ser claros, concisos y sencillos.",
+     "preguntas": [
+      "2013-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La psicología de la salud es más unidisciplinar que la medicina conductual.",
+     "preguntas": [
+      "2009-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La primera medicina psicosomática se apoyó en el psicoanálisis.",
+     "preguntas": [
+      "2015-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tratar la depresión es una prevención del suicidio con evidencia sólida.",
+     "preguntas": [
+      "2026-163"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Etapas del cambio",
+     "puntos": [
+      "Precontemplación, contemplación, preparación, acción, mantenimiento y terminación."
+     ]
+    },
+    {
+     "titulo": "Niveles de prevención",
+     "puntos": [
+      "Primaria: antes de enfermar. Secundaria: detección precoz. Terciaria: evitar secuelas.",
+      "Universal: toda la población. Selectiva: grupo de riesgo. Indicada: primeros signos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Dos percepciones del modelo de creencias de salud",
+     "r": "Susceptibilidad y gravedad"
+    },
+    {
+     "p": "Etapa de quien no ve el problema",
+     "r": "Precontemplación"
+    },
+    {
+     "p": "Detección precoz: ¿qué prevención es?",
+     "r": "Secundaria"
+    },
+    {
+     "p": "Prevención en grupos de riesgo",
+     "r": "Selectiva"
+    },
+    {
+     "p": "Cuatro procesos de la entrevista motivacional",
+     "r": "Vincular, focalizar, evocar y planificar"
+    },
+    {
+     "p": "Determinante inmediato en la acción razonada",
+     "r": "La intención"
+    }
+   ]
+  },
+  {
+   "id": "salud-02",
+   "nombre": "Estrés, afrontamiento y apoyo social",
+   "resumen": "Selye, Holmes, Lazarus y burnout.",
+   "hechos": [
+    {
+     "texto": "Holmes fue pionero en cuantificar los sucesos vitales y ligarlos a la salud física.",
+     "preguntas": [
+      "2010-026",
+      "2010-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Holmes y Rahe: los sucesos vitales predisponen a enfermar.",
+     "preguntas": [
+      "2012-072",
+      "2015-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome general de adaptación tiene tres fases: alarma, resistencia y agotamiento.",
+     "preguntas": [
+      "2014-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las teorías de la interacción definen el estrés como una situación que excede los recursos.",
+     "preguntas": [
+      "2012-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La evaluación cognitiva es un mediador entre estrés y salud.",
+     "preguntas": [
+      "2010-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Esperar un milagro, evitar conflictos o beber es escape-evitación.",
+     "preguntas": [
+      "2010-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las personas orientadas a la tarea son más optimistas y competitivas.",
+     "preguntas": [
+      "2010-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La planificación estratégica del afrontamiento proactivo fija prioridades y divide las tareas.",
+     "preguntas": [
+      "2025-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El anabolismo proteico no es una respuesta de estrés.",
+     "preguntas": [
+      "2010-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No hay evidencia de que los sucesos vitales aumenten la inmunidad celular.",
+     "preguntas": [
+      "2010-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El afrontamiento social influye en el inicio de la enfermedad infecciosa, según Cohen y Williamson.",
+     "preguntas": [
+      "2010-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La necesidad de poder con alto autocontrol aumenta el riesgo de enfermar.",
+     "preguntas": [
+      "2010-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hipótesis de la amortiguación: el apoyo social reduce el daño del estrés.",
+     "preguntas": [
+      "2024-109",
+      "2026-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El apoyo social influye en la salud de forma directa e indirecta.",
+     "preguntas": [
+      "2017-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El inventario de Maslach evalúa el burnout.",
+     "preguntas": [
+      "2015-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La baja realización personal es valorar mal el propio trabajo.",
+     "preguntas": [
+      "2016-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Evitar expresar lo negativo no ayuda frente al agotamiento.",
+     "preguntas": [
+      "2010-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pennebaker: hablar o escribir sobre lo que preocupa reduce el daño de inhibir la emoción.",
+     "preguntas": [
+      "2014-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amplificación somatosensorial de Barsky se renovó como amplificación de la amenaza somática.",
+     "preguntas": [
+      "2025-149"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Lazarus y Folkman",
+     "puntos": [
+      "Evaluación primaria: ¿es una amenaza? Secundaria: ¿qué puedo hacer? Afrontamiento centrado en el problema o en la emoción."
+     ]
+    },
+    {
+     "titulo": "Burnout",
+     "puntos": [
+      "Agotamiento emocional, despersonalización y baja realización personal."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tres fases de Selye",
+     "r": "Alarma, resistencia y agotamiento"
+    },
+    {
+     "p": "Tres dimensiones del burnout",
+     "r": "Agotamiento, despersonalización y baja realización"
+    },
+    {
+     "p": "Pregunta de la evaluación secundaria",
+     "r": "¿Qué puedo hacer?"
+    },
+    {
+     "p": "Autor de la escritura expresiva",
+     "r": "Pennebaker"
+    },
+    {
+     "p": "Hipótesis del apoyo social como protector",
+     "r": "La de la amortiguación"
+    },
+    {
+     "p": "Autores de la escala de sucesos vitales",
+     "r": "Holmes y Rahe"
+    }
+   ]
+  },
+  {
+   "id": "salud-03",
+   "nombre": "Corazón, peso y hábitos",
+   "resumen": "Hostilidad, tipo A, dietas, ejercicio y tabaco.",
+   "hechos": [
+    {
+     "texto": "La ira y la hostilidad son factores de riesgo de enfermedad coronaria.",
+     "preguntas": [
+      "2011-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hostilidad predice la hiperreactividad cardiovascular.",
+     "preguntas": [
+      "2011-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hostilidad es un factor de riesgo de hipertensión.",
+     "preguntas": [
+      "2012-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que la hostilidad sea el factor menos predictor del riesgo coronario.",
+     "preguntas": [
+      "2013-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La depresión indica mal pronóstico de la enfermedad coronaria.",
+     "preguntas": [
+      "2009-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ansiedad favorece el inicio de la enfermedad coronaria, según el examen de 2010.",
+     "preguntas": [
+      "2010-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estrés psicosocial se relaciona más con la angina que con el infarto.",
+     "preguntas": [
+      "2009-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estrés favorece las placas ateroscleróticas.",
+     "preguntas": [
+      "2014-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipertensión de bata blanca aparece al medir la presión el personal sanitario.",
+     "preguntas": [
+      "2013-092",
+      "2016-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prevención cardiovascular modifica los estilos de vida.",
+     "preguntas": [
+      "2017-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hay obesidad desde un índice de masa corporal de 30.",
+     "preguntas": [
+      "2012-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un índice de 26 es sobrepeso de grado I y, según el examen, no supone un riesgo significativo.",
+     "preguntas": [
+      "2015-219",
+      "2017-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es más sano un sobrepeso estable que subir y bajar de peso.",
+     "preguntas": [
+      "2012-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto suelo obliga a comer cada vez menos para seguir perdiendo peso.",
+     "preguntas": [
+      "2012-045",
+      "2015-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El punto fijo de Keesey no es inamovible.",
+     "preguntas": [
+      "2022-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hiperuricemia es la enfermedad menos asociada a la obesidad en la lista del examen.",
+     "preguntas": [
+      "2022-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ejercicio aeróbico debe mantener la frecuencia alta al menos 12 minutos.",
+     "preguntas": [
+      "2012-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La edad de inicio no es clave para que el ejercicio sea sano; sí la intensidad, la duración y la frecuencia.",
+     "preguntas": [
+      "2017-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fumar tabaco light lleva a fumar más para compensar.",
+     "preguntas": [
+      "2012-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen asocia el cannabis antes de los 16 años con tumores testiculares.",
+     "preguntas": [
+      "2023-059"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Patrones de personalidad",
+     "puntos": [
+      "Tipo A: competitivo, impaciente y hostil; riesgo coronario. Tipo C: reprime emociones; se propuso para el cáncer. Tipo D: negativo e inhibido."
+     ]
+    },
+    {
+     "titulo": "Índice de masa corporal",
+     "puntos": [
+      "Normal: 18,5-24,9. Sobrepeso: 25-29,9. Obesidad: 30 o más."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Componente más dañino del tipo A",
+     "r": "La hostilidad"
+    },
+    {
+     "p": "Índice de masa corporal de obesidad",
+     "r": "30 o más"
+    },
+    {
+     "p": "Presión alta solo en la consulta",
+     "r": "Hipertensión de bata blanca"
+    },
+    {
+     "p": "Hay que restringir cada vez más",
+     "r": "Efecto suelo"
+    },
+    {
+     "p": "Emoción de mal pronóstico coronario",
+     "r": "La depresión"
+    }
+   ]
+  },
+  {
+   "id": "salud-04",
+   "nombre": "Cáncer y final de la vida",
+   "resumen": "Tratamientos psicológicos, información, duelo y cuidados.",
+   "hechos": [
+    {
+     "texto": "La indefensión y la desesperanza indican mal pronóstico, según el examen.",
+     "preguntas": [
+      "2009-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El perfil «propenso al cáncer» evita conflictos y suprime emociones.",
+     "preguntas": [
+      "2013-094"
+     ],
+     "nota": "La relación causal entre personalidad y cáncer no se ha confirmado en estudios posteriores."
+    },
+    {
+     "texto": "Las náuseas anticipatorias mejoran con desensibilización y relajación con visualización.",
+     "preguntas": [
+      "2011-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La visualización de Simonton busca mejorar el estado físico y cambiar la percepción de la enfermedad y de las defensas.",
+     "preguntas": [
+      "2009-128",
+      "2011-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de innovación creativa de Grossarth-Maticek buscaba modificar la respuesta inmunitaria.",
+     "preguntas": [
+      "2010-158",
+      "2012-148",
+      "2016-216"
+     ],
+     "nota": "Los estudios de Grossarth-Maticek han recibido críticas graves de fiabilidad."
+    },
+    {
+     "texto": "La terapia psicológica adyuvante de Moorey y Greer es para pacientes con cáncer.",
+     "preguntas": [
+      "2015-223",
+      "2017-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El programa de Fawzy une manejo del estrés, apoyo, afrontamiento y educación.",
+     "preguntas": [
+      "2017-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La información se adapta a lo que el paciente pide.",
+     "preguntas": [
+      "2014-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Muchos pacientes libres de enfermedad presentan depresión.",
+     "preguntas": [
+      "2011-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Buscar apoyo, centrarse en lo positivo y distanciarse se asocian a menos malestar.",
+     "preguntas": [
+      "2024-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El QLQ-C30 no evalúa el bienestar espiritual; el WHOQOL sí.",
+     "preguntas": [
+      "2017-037",
+      "2017-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A los hermanos de un niño grave se les informa con la verdad.",
+     "preguntas": [
+      "2013-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las fases de Kübler-Ross puede faltar alguna.",
+     "preguntas": [
+      "2009-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con un enfermo terminal no se resta importancia a la muerte.",
+     "preguntas": [
+      "2010-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El counselling en paliativos es el soporte emocional de todo el equipo.",
+     "preguntas": [
+      "2012-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Worden propone cuatro tareas del duelo: aceptar, elaborar el dolor, adaptarse y recordar mientras se sigue viviendo.",
+     "preguntas": [
+      "2024-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ver el cáncer como un castigo por ser mala persona es una atribución interna, estable y global.",
+     "preguntas": [
+      "2012-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un papel pasivo en las decisiones no protege del síndrome familiar tras la UCI.",
+     "preguntas": [
+      "2026-090"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases de Kübler-Ross",
+     "puntos": [
+      "Negación, ira, negociación, depresión y aceptación."
+     ]
+    },
+    {
+     "titulo": "Terapia adyuvante",
+     "puntos": [
+      "Es una terapia cognitivo-conductual breve centrada en el espíritu de lucha."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Cinco fases de Kübler-Ross",
+     "r": "Negación, ira, negociación, depresión y aceptación"
+    },
+    {
+     "p": "Cuatro tareas de Worden",
+     "r": "Aceptar, elaborar, adaptarse y recordar"
+    },
+    {
+     "p": "Autores de la terapia adyuvante",
+     "r": "Moorey y Greer"
+    },
+    {
+     "p": "Técnica para las náuseas anticipatorias",
+     "r": "Desensibilización y relajación"
+    },
+    {
+     "p": "¿Cuánta información dar?",
+     "r": "La que pide el paciente"
+    },
+    {
+     "p": "Autor de la visualización en cáncer",
+     "r": "Simonton"
+    }
+   ]
+  },
+  {
+   "id": "salud-05",
+   "nombre": "Dolor",
+   "resumen": "Teoría de la puerta, cefaleas, miembro fantasma y biofeedback.",
+   "hechos": [
+    {
+     "texto": "La teoría de la puerta, de Melzack y Wall, explica el dolor.",
+     "preguntas": [
+      "2012-162",
+      "2013-172",
+      "2015-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El asta dorsal de la médula funciona como una puerta que deja pasar o no los impulsos.",
+     "preguntas": [
+      "2014-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las creencias y experiencias previas sí modifican el dolor.",
+     "preguntas": [
+      "2022-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La teoría neuromatriz se propuso para explicar el miembro fantasma.",
+     "preguntas": [
+      "2021-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cefalea tensional es bilateral, opresiva, leve o moderada y no empeora con el ejercicio.",
+     "preguntas": [
+      "2014-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es la más frecuente y no suele dar náuseas.",
+     "preguntas": [
+      "2017-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Su tratamiento psicológico de elección es la relajación muscular.",
+     "preguntas": [
+      "2010-165",
+      "2012-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El biofeedback tiene su mejor campo en la rehabilitación neuromuscular.",
+     "preguntas": [
+      "2009-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el miembro fantasma se usan biofeedback electromiográfico y térmico.",
+     "preguntas": [
+      "2011-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipnosis potencia un tratamiento que ya es eficaz.",
+     "preguntas": [
+      "2011-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fibromialgia, controlar la ansiedad y el estrés es central.",
+     "preguntas": [
+      "2011-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La desesperanza creativa de ACT muestra que luchar contra el dolor no ha funcionado.",
+     "preguntas": [
+      "2024-107"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Dimensiones del dolor",
+     "puntos": [
+      "Sensorial-discriminativa, motivacional-afectiva y cognitivo-evaluativa. Las mide el cuestionario McGill."
+     ]
+    },
+    {
+     "titulo": "Cefaleas",
+     "puntos": [
+      "Migraña: unilateral, pulsátil, con náuseas; empeora con el ejercicio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autores de la teoría de la puerta",
+     "r": "Melzack y Wall"
+    },
+    {
+     "p": "Lugar de la puerta",
+     "r": "El asta dorsal de la médula"
+    },
+    {
+     "p": "Teoría del miembro fantasma",
+     "r": "La neuromatriz"
+    },
+    {
+     "p": "Cefalea bilateral y opresiva",
+     "r": "Tensional"
+    },
+    {
+     "p": "Cefalea unilateral y pulsátil",
+     "r": "Migraña"
+    },
+    {
+     "p": "Tres dimensiones del dolor",
+     "r": "Sensorial, afectiva y evaluativa"
+    }
+   ]
+  },
+  {
+   "id": "salud-06",
+   "nombre": "Enfermedades crónicas, adherencia y atención primaria",
+   "resumen": "Asma, diabetes, VIH, sexualidad y equidad.",
+   "hechos": [
+    {
+     "texto": "El foco en la diabetes de tipo I es el autocontrol de la glucosa.",
+     "preguntas": [
+      "2010-154",
+      "2013-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diabetes de tipo I necesita insulina diaria y suele empezar en la infancia o la adolescencia.",
+     "preguntas": [
+      "2017-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estrés no causa la diabetes de tipo I, aunque empeora su control.",
+     "preguntas": [
+      "2010-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El primer paso con un niño diabético es informarle.",
+     "preguntas": [
+      "2009-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el asma se usan programas de automanejo para implicar al paciente.",
+     "preguntas": [
+      "2010-160",
+      "2012-147",
+      "2013-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con el VIH, el objetivo principal es la adherencia al tratamiento.",
+     "preguntas": [
+      "2010-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el período ventana, la prueba de anticuerpos puede ser negativa.",
+     "preguntas": [
+      "2013-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adherencia es hacer lo acordado con el profesional, según la OMS.",
+     "preguntas": [
+      "2024-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las variables sociodemográficas no se asocian a la adherencia.",
+     "preguntas": [
+      "2017-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para mejorarla, conviene negociar pocas conductas y metas por pasos.",
+     "preguntas": [
+      "2014-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La paradoja de Asher: creer en el propio tratamiento mejora los resultados.",
+     "preguntas": [
+      "2014-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si nunca hay erección nocturna, se sospecha una causa orgánica.",
+     "preguntas": [
+      "2010-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las inyecciones intracavernosas son de segunda línea en la disfunción eréctil.",
+     "preguntas": [
+      "2021-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la anorgasmia primaria ayuda entrenar el músculo pubocoxígeo.",
+     "preguntas": [
+      "2014-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la somatización, la terapia individual en primaria superó a la grupal y al tratamiento habitual.",
+     "preguntas": [
+      "2026-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la depresión leve o moderada, la guía NICE recomienda ofrecer un tratamiento psicológico breve.",
+     "preguntas": [
+      "2026-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que la falta de psicólogos lleve a las madres a preferir fármacos en el período perinatal.",
+     "preguntas": [
+      "2026-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ley de cuidados inversos: accede más quien menos lo necesita.",
+     "preguntas": [
+      "2025-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dar distinta atención a casos iguales pone en riesgo el principio de justicia.",
+     "preguntas": [
+      "2025-011"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Etapas del VIH en la consulta",
+     "puntos": [
+      "Impacto del diagnóstico, adherencia, prevención de la transmisión y apoyo."
+     ]
+    },
+    {
+     "titulo": "Factores de la adherencia",
+     "puntos": [
+      "Ayudan: pauta sencilla, buena relación y comprensión. Dificultan: pauta compleja, sin síntomas y duración larga."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Foco psicológico de la diabetes de tipo I",
+     "r": "El autocontrol de la glucosa"
+    },
+    {
+     "p": "Intervención en el asma con más evidencia",
+     "r": "El automanejo"
+    },
+    {
+     "p": "Quien menos lo necesita recibe más",
+     "r": "Ley de cuidados inversos"
+    },
+    {
+     "p": "¿Influye el nivel sociodemográfico en la adherencia?",
+     "r": "No, según el examen"
+    },
+    {
+     "p": "Signo de causa orgánica en la disfunción eréctil",
+     "r": "No tener erecciones nocturnas"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-048": "salud-03",
+  "2009-049": "salud-04",
+  "2009-050": "salud-03",
+  "2009-051": "salud-06",
+  "2009-052": "salud-01",
+  "2009-085": "salud-05",
+  "2009-124": "salud-04",
+  "2009-125": "salud-01",
+  "2009-126": "salud-01",
+  "2009-128": "salud-04",
+  "2009-159": "salud-01",
+  "2010-009": "salud-02",
+  "2010-010": "salud-02",
+  "2010-021": "salud-02",
+  "2010-022": "salud-02",
+  "2010-023": "salud-06",
+  "2010-024": "salud-03",
+  "2010-025": "salud-02",
+  "2010-026": "salud-02",
+  "2010-027": "salud-02",
+  "2010-028": "salud-02",
+  "2010-154": "salud-06",
+  "2010-155": "salud-02",
+  "2010-157": "salud-04",
+  "2010-158": "salud-04",
+  "2010-159": "salud-06",
+  "2010-160": "salud-06",
+  "2010-161": "salud-02",
+  "2010-163": "salud-06",
+  "2010-165": "salud-05",
+  "2011-017": "salud-03",
+  "2011-065": "salud-04",
+  "2011-178": "salud-05",
+  "2011-194": "salud-05",
+  "2011-195": "salud-04",
+  "2011-196": "salud-04",
+  "2011-197": "salud-03",
+  "2011-203": "salud-05",
+  "2012-041": "salud-03",
+  "2012-042": "salud-03",
+  "2012-043": "salud-03",
+  "2012-044": "salud-03",
+  "2012-045": "salud-03",
+  "2012-070": "salud-02",
+  "2012-072": "salud-02",
+  "2012-073": "salud-03",
+  "2012-106": "salud-04",
+  "2012-147": "salud-06",
+  "2012-148": "salud-04",
+  "2012-149": "salud-04",
+  "2012-162": "salud-05",
+  "2012-209": "salud-05",
+  "2013-092": "salud-03",
+  "2013-093": "salud-03",
+  "2013-094": "salud-04",
+  "2013-095": "salud-01",
+  "2013-096": "salud-06",
+  "2013-170": "salud-01",
+  "2013-171": "salud-01",
+  "2013-172": "salud-05",
+  "2013-173": "salud-06",
+  "2013-174": "salud-06",
+  "2013-214": "salud-04",
+  "2014-038": "salud-02",
+  "2014-139": "salud-06",
+  "2014-164": "salud-04",
+  "2014-184": "salud-05",
+  "2014-185": "salud-05",
+  "2014-186": "salud-03",
+  "2014-187": "salud-01",
+  "2014-189": "salud-06",
+  "2014-190": "salud-02",
+  "2014-195": "salud-06",
+  "2015-218": "salud-01",
+  "2015-219": "salud-03",
+  "2015-220": "salud-02",
+  "2015-221": "salud-02",
+  "2015-222": "salud-05",
+  "2015-223": "salud-04",
+  "2015-224": "salud-03",
+  "2015-225": "salud-01",
+  "2016-213": "salud-02",
+  "2016-215": "salud-01",
+  "2016-216": "salud-04",
+  "2016-217": "salud-03",
+  "2017-017": "salud-03",
+  "2017-037": "salud-04",
+  "2017-072": "salud-04",
+  "2017-091": "salud-01",
+  "2017-092": "salud-01",
+  "2017-095": "salud-03",
+  "2017-096": "salud-02",
+  "2017-098": "salud-05",
+  "2017-159": "salud-06",
+  "2017-171": "salud-06",
+  "2017-178": "salud-04",
+  "2017-179": "salud-03",
+  "2017-180": "salud-04",
+  "2021-033": "salud-05",
+  "2021-161": "salud-06",
+  "2022-198": "salud-03",
+  "2022-199": "salud-05",
+  "2022-200": "salud-03",
+  "2023-059": "salud-03",
+  "2023-096": "salud-01",
+  "2024-102": "salud-01",
+  "2024-103": "salud-01",
+  "2024-105": "salud-01",
+  "2024-106": "salud-04",
+  "2024-107": "salud-05",
+  "2024-108": "salud-04",
+  "2024-109": "salud-02",
+  "2024-110": "salud-01",
+  "2024-111": "salud-06",
+  "2024-141": "salud-01",
+  "2025-011": "salud-06",
+  "2025-012": "salud-06",
+  "2025-052": "salud-02",
+  "2025-102": "salud-01",
+  "2025-149": "salud-02",
+  "2026-089": "salud-01",
+  "2026-090": "salud-04",
+  "2026-111": "salud-02",
+  "2026-137": "salud-06",
+  "2026-138": "salud-06",
+  "2026-139": "salud-06",
+  "2026-163": "salud-01"
+ }
+}

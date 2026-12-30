@@ -1,0 +1,48 @@
+@salud-01|Modelo|Elemento|Detalle
+a1=Creencias de salud; a2=Motivación de protección; a3=Acción razonada; a4=Transteórico; a5=Prevención
+b1=Susceptibilidad y gravedad; b2=Miedo; b3=Intención; b4=Precontemplación; b5=Primaria; b6=Selectiva
+c1=Amenaza percibida; c2=Conducta; c3=No reconoce el problema; c4=Personas sanas; c5=Grupo de riesgo
+a1>b1 destaca 1; a2>b2 añade el 4; a3>b3 depende de la 5; a4>b4 empieza en 20; a5>b5 puede ser 21; a5>b6 puede ser 14,22; b1>c1 forman la 2; b3>c2 determina la 5; b4>c3 porque 8; b5>c4 actúa en 13; b6>c5 actúa en un 22; b2>c1 aumenta la 4
+T Prevención|Objetivo
+r Secundaria|Detección precoz|21
+r Terciaria|Evitar secuelas|21
+@salud-02|Autor|Concepto|Detalle
+a1=Selye; a2=Holmes y Rahe; a3=Lazarus; a4=Maslach; a5=Pennebaker; a6=Apoyo social
+b1=Síndrome de adaptación; b2=Sucesos vitales; b3=Evaluación cognitiva; b4=Burnout; b5=Escritura expresiva; b6=Amortiguación
+c1=Tres fases; c2=Predisponen a enfermar; c3=Mediador; c4=Baja realización personal; c5=Menos inhibición emocional; c6=Reduce el daño del estrés
+a1>b1 describió el 3; a2>b2 midieron los 1,2; a3>b3 propuso la 20; a4>b4 midió el 15; a5>b5 estudió la 18; a6>b6 actúa por 13; b1>c1 tiene 3; b2>c2 porque 2; b3>c3 es un 5; b4>c4 incluye la 16,21; b5>c5 da 18; b6>c6 porque 13
+T Evaluación de Lazarus|Pregunta
+r Primaria|¿Es una amenaza?|20
+r Secundaria|¿Qué puedo hacer?|20
+@salud-03|Factor|Concepto|Efecto
+a1=Emoción; a2=Peso; a3=Hábitos
+b1=Hostilidad; b2=Depresión; b3=Estrés; b4=Efecto suelo; b5=Peso oscilante; b6=Ejercicio aeróbico; b7=Tabaco light
+c1=Riesgo coronario; c2=Hipertensión; c3=Mal pronóstico; c4=Placas ateroscleróticas; c5=Restricción creciente; c6=Peor que sobrepeso estable; c7=Mínimo 12 minutos; c8=Se fuma más
+a1>b1 incluye la 1; a1>b2 incluye la 5; a1>b3 incluye el 8; a2>b4 sufre el 14; a2>b5 si es 13; a3>b6 incluye el 17; a3>b7 incluye el 19; b1>c1 aumenta el 1; b1>c2 favorece la 3; b2>c3 indica 5; b3>c4 favorece las 8; b4>c5 exige 14; b5>c6 es 13; b6>c7 dura 17; b7>c8 porque 19
+T Índice de masa corporal|Categoría
+r 25-29,9|Sobrepeso|22
+r 30 o más|Obesidad|11,22
+@salud-04|Momento|Intervención|Detalle
+a1=Tratamiento del cáncer; a2=Información; a3=Final de la vida; a4=Duelo
+b1=Moorey y Greer; b2=Simonton; b3=Fawzy; b4=Desensibilización; b5=Adaptar a la demanda; b6=Counselling; b7=Tareas de Worden
+c1=Terapia adyuvante; c2=Visualización; c3=Cuatro componentes; c4=Náuseas anticipatorias; c5=Verdad también a los hermanos; c6=Soporte de todo el equipo; c7=Aceptar la pérdida
+a1>b1 usa la terapia de 6; a1>b2 usa la de 4; a1>b3 usa el de 7; a1>b4 usa la 3; a2>b5 hay que 8; a3>b6 incluye el 15; a4>b7 sigue las 16; b1>c1 crearon la 6; b2>c2 creó la 4; b3>c3 reúne 7; b4>c4 alivia las 3; b5>c5 incluye 12; b6>c6 es el 15; b7>c7 empiezan por 16
+T Fase|Orden
+r Negación|Primera|19
+r Aceptación|Última|19
+@salud-05|Teoría o cuadro|Clave|Tratamiento o dato
+a1=Teoría de la puerta; a2=Neuromatriz; a3=Cefalea tensional; a4=Fibromialgia
+b1=Asta dorsal; b2=Miembro fantasma; b3=Bilateral y opresiva; b4=Ansiedad y estrés
+c1=Creencias y emoción; c2=Biofeedback electromiográfico; c3=Relajación muscular; c4=Sin náuseas; c5=Controlarlos es central
+a1>b1 sitúa la puerta en el 2; a2>b2 explica el 4; a3>b3 es 5; a4>b4 empeora con 11; a1>c1 incluye 3; b2>c2 se trata con 9; b3>c3 se trata con 7; b3>c4 suele ir 6; b4>c5 porque 11
+T Cefalea|Ejercicio
+r Tensional|No empeora|5
+r Migraña|Empeora|14
+@salud-06|Enfermedad|Objetivo|Detalle
+a1=Diabetes de tipo I; a2=Asma; a3=VIH; a4=Disfunción eréctil; a5=Sistema sanitario
+b1=Autocontrol de la glucosa; b2=Automanejo; b3=Adherencia; b4=Causa orgánica; b5=Justicia
+c1=Insulina diaria; c2=El estrés no la causa; c3=Implicar al paciente; c4=Pocas conductas por pasos; c5=Sin erección nocturna; c6=Ley de cuidados inversos
+a1>b1 trabaja el 1; a2>b2 usa el 5; a3>b3 busca la 6; a4>b4 descarta la 12; a5>b5 debe cuidar la 19; b1>c1 además de 2; a1>c2 porque 3; b2>c3 busca 5; b3>c4 mejora con 10; b4>c5 se sospecha 12; b5>c6 la rompe la 18
+T Adherencia|Factor
+r A favor|Pauta sencilla|21
+r En contra|Pauta compleja|21
