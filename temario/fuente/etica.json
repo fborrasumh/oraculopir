@@ -1,0 +1,146 @@
+{
+ "asig": "etica",
+ "temas": [
+  {
+   "id": "etica-01",
+   "nombre": "Ética, deontología y aspectos legales",
+   "resumen": "Secreto, consentimiento, bioética y protección de menores.",
+   "hechos": [
+    {
+     "texto": "Un juzgado puede ordenar que se rompa el secreto profesional.",
+     "preguntas": [
+      "2012-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El código deontológico regula la psicología aplicada.",
+     "preguntas": [
+      "2015-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Beauchamp y Childress: los cuatro principios obligan por igual; si chocan, se valora cada caso.",
+     "preguntas": [
+      "2024-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ajustar la frecuencia de citas a la necesidad es aplicar la justicia como equidad.",
+     "preguntas": [
+      "2026-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una relación dual añade otro vínculo al terapéutico.",
+     "preguntas": [
+      "2024-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La relación dual puede darse durante la terapia o después.",
+     "preguntas": [
+      "2025-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Derivar pacientes de lo público a lo privado es una actuación de riesgo de mala praxis.",
+     "preguntas": [
+      "2025-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La revelación de violencia sexual infantil siempre se notifica.",
+     "preguntas": [
+      "2024-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante un abuso relatado por una niña, hay que protegerla y denunciar lo antes posible.",
+     "preguntas": [
+      "2025-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si un progenitor está condenado por maltrato al otro, basta el consentimiento de este e informar al condenado.",
+     "preguntas": [
+      "2026-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El testigo-perito acude y aclara que sus conclusiones vienen de la actividad clínica.",
+     "preguntas": [
+      "2026-017"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Principios de bioética",
+     "puntos": [
+      "Autonomía, beneficencia, no maleficencia y justicia."
+     ]
+    },
+    {
+     "titulo": "Consentimiento informado",
+     "puntos": [
+      "Ley 41/2002: con carácter general, desde los 16 años consiente la propia persona; por debajo, sus representantes, después de escucharla."
+     ]
+    },
+    {
+     "titulo": "Protección de menores",
+     "puntos": [
+      "La Ley Orgánica 8/2021 obliga a comunicar los indicios de violencia, con un deber reforzado para los profesionales."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Cuatro principios de la bioética",
+     "r": "Autonomía, beneficencia, no maleficencia y justicia"
+    },
+    {
+     "p": "Ley de autonomía del paciente",
+     "r": "La 41/2002"
+    },
+    {
+     "p": "Ley de protección a la infancia frente a la violencia",
+     "r": "La Orgánica 8/2021"
+    },
+    {
+     "p": "Terapeuta y socio del paciente a la vez",
+     "r": "Relación dual"
+    },
+    {
+     "p": "¿Se puede callar un abuso sexual a un menor?",
+     "r": "No, hay que notificarlo"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2012-202": "etica-01",
+  "2015-065": "etica-01",
+  "2024-017": "etica-01",
+  "2024-018": "etica-01",
+  "2024-186": "etica-01",
+  "2025-009": "etica-01",
+  "2025-010": "etica-01",
+  "2025-198": "etica-01",
+  "2026-016": "etica-01",
+  "2026-017": "etica-01",
+  "2026-018": "etica-01"
+ }
+}

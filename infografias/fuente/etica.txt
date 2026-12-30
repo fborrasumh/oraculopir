@@ -1,0 +1,8 @@
+@etica-01|Deber|Situación|Actuación
+a1=Secreto profesional; a2=Bioética; a3=Límites de la relación; a4=Protección de menores; a5=Consentimiento
+b1=Orden judicial; b2=Principios en conflicto; b3=Citas según necesidad; b4=Relación dual; b5=Violencia sexual; b6=Progenitor condenado
+c1=Se puede romper; c2=Valorar el caso; c3=Justicia como equidad; c4=Riesgo durante o después; c5=Proteger y denunciar; c6=Basta el del otro progenitor
+a1>b1 cede ante una 1; a2>b2 trata los 3; a2>b3 permite 4; a3>b4 evitan la 5; a4>b5 obliga ante la 8; a5>b6 cambia si hay un 10; b1>c1 entonces 1; b2>c2 pide 3; b3>c3 cumple la 4; b4>c4 aparece 6; b5>c5 exige 9; b6>c6 porque 10
+T Edad|Quién consiente, en general
+r Desde los 16 años|La propia persona|13
+r Menos de 16|Los representantes|13
