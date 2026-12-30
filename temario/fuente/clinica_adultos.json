@@ -1,0 +1,3610 @@
+{
+ "asig": "clinica_adultos",
+ "temas": [
+  {
+   "id": "clinica_adultos-01",
+   "nombre": "Fobias específicas",
+   "resumen": "Fobia a la sangre, edad de inicio y diferencia con el pánico.",
+   "hechos": [
+    {
+     "texto": "La fobia a la sangre tiene una respuesta bifásica: suben la presión y el pulso, y luego caen.",
+     "preguntas": [
+      "2009-002",
+      "2012-061",
+      "2013-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fobias específicas suelen empezar en la infancia, entre los 7 y los 11 años.",
+     "preguntas": [
+      "2023-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fobias situacionales empiezan más tarde que las demás.",
+     "preguntas": [
+      "2024-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Transportes, túneles, puentes y ascensores son fobias de tipo situacional, con dos picos de inicio.",
+     "preguntas": [
+      "2014-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fobia específica es el diagnóstico secundario más frecuente en otros trastornos de ansiedad.",
+     "preguntas": [
+      "2012-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fobia específica es el trastorno menos incapacitante de los que comparaba el examen.",
+     "preguntas": [
+      "2010-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Orden de inicio: fobia específica en la infancia, fobia social en la adolescencia y, por último, ansiedad generalizada.",
+     "preguntas": [
+      "2013-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fobia, el ataque de pánico es situacional; en el trastorno de pánico, inesperado.",
+     "preguntas": [
+      "2016-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de Reiss explica las fobias con expectativas de ansiedad y de peligro.",
+     "preguntas": [
+      "2016-178"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos del DSM-5",
+     "puntos": [
+      "Animal, entorno natural, sangre-inyección-herida, situacional y otras.",
+      "La duración típica es de 6 meses o más en todas las edades."
+     ]
+    },
+    {
+     "titulo": "Modelo de Reiss",
+     "puntos": [
+      "Suma además la sensibilidad a la ansiedad: el miedo al propio miedo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Fobia con respuesta bifásica",
+     "r": "A la sangre, inyecciones o heridas"
+    },
+    {
+     "p": "Edad de inicio más frecuente de las fobias específicas",
+     "r": "Entre los 7 y los 11 años"
+    },
+    {
+     "p": "Fobias de inicio más tardío",
+     "r": "Las situacionales"
+    },
+    {
+     "p": "Ataque de pánico propio de las fobias",
+     "r": "El situacional"
+    },
+    {
+     "p": "Dos expectativas del modelo de Reiss",
+     "r": "De ansiedad y de peligro"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-02",
+   "nombre": "Pánico y agorafobia",
+   "resumen": "Ataque inesperado, exclusión de causas médicas y vulnerabilidad infantil.",
+   "hechos": [
+    {
+     "texto": "El trastorno de pánico exige ataques inesperados y recurrentes.",
+     "preguntas": [
+      "2011-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hay que descartar que se deba a una sustancia o a una enfermedad médica.",
+     "preguntas": [
+      "2014-202",
+      "2016-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre los síntomas del ataque de pánico están los escalofríos o el calor y el miedo a perder el control.",
+     "preguntas": [
+      "2023-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la CIE-10, un síntoma debe ser palpitaciones, sudoración, temblor o boca seca.",
+     "preguntas": [
+      "2014-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ataque limitado situacionalmente aparece casi siempre justo tras la señal.",
+     "preguntas": [
+      "2012-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ataques predispuestos situacionalmente son típicos del pánico con agorafobia.",
+     "preguntas": [
+      "2009-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La agorafobia es el miedo a lugares públicos con conductas de evitación.",
+     "preguntas": [
+      "2012-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ver sangre no es una situación agorafóbica típica.",
+     "preguntas": [
+      "2011-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ansiedad de separación infantil se propuso como vulnerabilidad para el pánico con agorafobia.",
+     "preguntas": [
+      "2012-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de Casey, Oei y Newcombe da relevancia a la autoeficacia ante el pánico.",
+     "preguntas": [
+      "2022-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno de pánico tiene una comorbilidad médica elevada.",
+     "preguntas": [
+      "2024-084"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Criterios del DSM-5",
+     "puntos": [
+      "Ataque: 4 o más de 13 síntomas, con un máximo en minutos.",
+      "Trastorno: ataques inesperados más 1 mes de preocupación o de cambio de conducta.",
+      "La agorafobia es un diagnóstico independiente: 2 o más de 5 situaciones y 6 meses."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tipo de ataque que define el trastorno de pánico",
+     "r": "El inesperado"
+    },
+    {
+     "p": "Antecedente infantil propuesto para el pánico con agorafobia",
+     "r": "La ansiedad de separación"
+    },
+    {
+     "p": "¿Qué hay que descartar antes de diagnosticar pánico?",
+     "r": "Sustancias y enfermedad médica"
+    },
+    {
+     "p": "Número mínimo de síntomas de un ataque de pánico",
+     "r": "4 de 13"
+    },
+    {
+     "p": "¿Es la agorafobia un diagnóstico independiente en el DSM-5?",
+     "r": "Sí"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-03",
+   "nombre": "Ansiedad social",
+   "resumen": "Adolescencia, evitación y comorbilidad.",
+   "hechos": [
+    {
+     "texto": "La adolescencia es la edad de mayor riesgo de inicio.",
+     "preguntas": [
+      "2016-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fobia social es más frecuente en mujeres.",
+     "preguntas": [
+      "2015-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fobia social generalizada abarca la mayoría de las situaciones sociales.",
+     "preguntas": [
+      "2011-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se solapa y coexiste con el trastorno de personalidad por evitación.",
+     "preguntas": [
+      "2013-112",
+      "2017-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La suma de fobia social y personalidad evitativa indica más gravedad y peor respuesta.",
+     "preguntas": [
+      "2011-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Raramente aparece aislada.",
+     "preguntas": [
+      "2025-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Usan la supresión expresiva para regular sus emociones.",
+     "preguntas": [
+      "2024-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DSM-5 ya no exige reconocer que el miedo es excesivo.",
+     "preguntas": [
+      "2023-045"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Criterios del DSM-5",
+     "puntos": [
+      "Miedo a ser evaluado en una o más situaciones sociales, desproporcionado y de 6 meses o más.",
+      "El especificador es «solo de actuación»; el subtipo generalizado desaparece."
+     ]
+    },
+    {
+     "titulo": "Comorbilidad",
+     "puntos": [
+      "Otros trastornos de ansiedad, depresión y consumo de alcohol."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Edad de inicio típica de la ansiedad social",
+     "r": "La adolescencia"
+    },
+    {
+     "p": "Trastorno de personalidad que se solapa con la ansiedad social",
+     "r": "El de evitación"
+    },
+    {
+     "p": "Especificador del DSM-5",
+     "r": "Solo de actuación"
+    },
+    {
+     "p": "Regulación emocional típica",
+     "r": "Supresión expresiva"
+    },
+    {
+     "p": "¿Exige el DSM-5 reconocer que el miedo es excesivo?",
+     "r": "No"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-04",
+   "nombre": "Ansiedad generalizada",
+   "resumen": "Preocupación crónica, seis meses y modelos explicativos.",
+   "hechos": [
+    {
+     "texto": "La preocupación excesiva y crónica es el síntoma primario.",
+     "preguntas": [
+      "2009-003",
+      "2011-130",
+      "2012-060",
+      "2016-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los síntomas deben durar al menos 6 meses.",
+     "preguntas": [
+      "2011-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La irritabilidad está entre los síntomas del DSM-5.",
+     "preguntas": [
+      "2023-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los dolores de cabeza no están en la lista de síntomas; sí la fatiga, el mal sueño y la falta de concentración.",
+     "preguntas": [
+      "2021-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No hay una evitación conductual clara.",
+     "preguntas": [
+      "2013-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Coexiste a menudo con la depresión.",
+     "preguntas": [
+      "2017-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para Borkovec, la preocupación reduce la activación que producen las imágenes negativas.",
+     "preguntas": [
+      "2022-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el modelo de Wells, lo característico es la preocupación tipo 2 y las metacreencias negativas.",
+     "preguntas": [
+      "2013-078",
+      "2024-123"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Seis síntomas asociados",
+     "puntos": [
+      "Inquietud, fatiga, mala concentración, irritabilidad, tensión muscular y problemas de sueño.",
+      "Se piden 3 en adultos y 1 en niños."
+     ]
+    },
+    {
+     "titulo": "Modelos",
+     "puntos": [
+      "Borkovec: evitación cognitiva. Dugas: intolerancia a la incertidumbre. Wells: metacognición. Barlow: aprensión ansiosa."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Síntoma central de la ansiedad generalizada",
+     "r": "La preocupación excesiva"
+    },
+    {
+     "p": "Duración mínima",
+     "r": "6 meses"
+    },
+    {
+     "p": "Preocuparse por estar preocupado",
+     "r": "Preocupación tipo 2 de Wells"
+    },
+    {
+     "p": "¿Qué función tiene la preocupación según Borkovec?",
+     "r": "Reducir la activación de las imágenes negativas"
+    },
+    {
+     "p": "Comorbilidad más frecuente",
+     "r": "La depresión"
+    },
+    {
+     "p": "Síntomas asociados exigidos en adultos",
+     "r": "3 de 6"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-05",
+   "nombre": "Trastorno obsesivo-compulsivo",
+   "resumen": "Reconocer obsesión y compulsión, comorbilidad e insight.",
+   "hechos": [
+    {
+     "texto": "Las imágenes intrusas son obsesiones; repetir palabras o llamadas para calmarse son compulsiones.",
+     "preguntas": [
+      "2013-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La persona reconoce que las obsesiones son producto de su mente.",
+     "preguntas": [
+      "2014-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La persona suele reconocer que sus obsesiones son absurdas.",
+     "preguntas": [
+      "2010-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La responsabilidad excesiva es la creencia central del modelo cognitivo.",
+     "preguntas": [
+      "2016-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tiene una prevalencia parecida en hombres y mujeres.",
+     "preguntas": [
+      "2016-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La depresión es su comorbilidad principal en adultos.",
+     "preguntas": [
+      "2016-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En torno al 30 % tiene además un trastorno de tics.",
+     "preguntas": [
+      "2025-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un insight bajo se asocia a más comorbilidad.",
+     "preguntas": [
+      "2024-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rachman relaciona la persistencia con disforia, estrés y falta de control, no con expresar mal las emociones.",
+     "preguntas": [
+      "2025-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clark separa el TOC de la ansiedad, entre otras razones, por su circuito; es falso que sea hipoactivo.",
+     "preguntas": [
+      "2025-118"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Criterios del DSM-5",
+     "puntos": [
+      "Obsesiones, compulsiones o ambas, que ocupan más de 1 hora al día o causan malestar.",
+      "Especificadores: introspección buena, poca o ausente, y relación con tics."
+     ]
+    },
+    {
+     "titulo": "Cambio de grupo",
+     "puntos": [
+      "El DSM-5 lo saca de los trastornos de ansiedad y crea un capítulo propio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Creencia central del TOC según el modelo cognitivo",
+     "r": "La responsabilidad excesiva"
+    },
+    {
+     "p": "Porcentaje con trastorno de tics",
+     "r": "En torno al 30 %"
+    },
+    {
+     "p": "Comorbilidad más frecuente en adultos con TOC",
+     "r": "La depresión"
+    },
+    {
+     "p": "Tiempo diario que piden los criterios",
+     "r": "Más de 1 hora"
+    },
+    {
+     "p": "Rezar para anular una imagen intrusa",
+     "r": "Compulsión"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-06",
+   "nombre": "Espectro obsesivo-compulsivo: dismorfia, acumulación y tricotilomanía",
+   "resumen": "Qué trastornos cambian de grupo en el DSM-5 y la CIE-11.",
+   "hechos": [
+    {
+     "texto": "El trastorno dismórfico corporal es una preocupación excesiva por un defecto leve o inexistente.",
+     "preguntas": [
+      "2010-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el DSM-IV, el trastorno dismórfico corporal era somatoforme.",
+     "preguntas": [
+      "2013-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si los rituales se limitan al aspecto físico, no se diagnostica un TOC.",
+     "preguntas": [
+      "2013-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Preocuparse por defectos del aspecto de otra persona es dismorfia corporal por poderes.",
+     "preguntas": [
+      "2021-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tricotilomanía pasó del control de los impulsos al espectro obsesivo-compulsivo.",
+     "preguntas": [
+      "2024-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Arrancarse vello de forma recurrente, en cualquier zona, es un trastorno de arrancarse el pelo.",
+     "preguntas": [
+      "2021-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acumulación exige dificultad persistente para renunciar a las posesiones.",
+     "preguntas": [
+      "2023-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si los objetos se amontonan sin intención de guardarlos, la CIE-11 habla de acumulación pasiva.",
+     "preguntas": [
+      "2026-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La CIE-11 sitúa la hipocondría en los trastornos obsesivo-compulsivos.",
+     "preguntas": [
+      "2024-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disforia por la integridad corporal es un deseo persistente de tener una discapacidad física.",
+     "preguntas": [
+      "2022-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se acompaña de incomodidad con la configuración actual del cuerpo.",
+     "preguntas": [
+      "2026-085"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Capítulo del DSM-5",
+     "puntos": [
+      "TOC, dismorfia corporal, acumulación, tricotilomanía y excoriación."
+     ]
+    },
+    {
+     "titulo": "Capítulo de la CIE-11",
+     "puntos": [
+      "Añade la hipocondría y el síndrome de referencia olfatorio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Grupo de la hipocondría en la CIE-11",
+     "r": "Obsesivo-compulsivo y relacionados"
+    },
+    {
+     "p": "Criterio imprescindible del trastorno de acumulación",
+     "r": "Dificultad persistente para deshacerse de las cosas"
+    },
+    {
+     "p": "Dónde estaba la tricotilomanía en el DSM-IV",
+     "r": "En los trastornos del control de los impulsos"
+    },
+    {
+     "p": "Preocupación por un defecto físico inexistente",
+     "r": "Trastorno dismórfico corporal"
+    },
+    {
+     "p": "Deseo persistente de tener una discapacidad",
+     "r": "Disforia por la integridad corporal"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-07",
+   "nombre": "Trastornos por trauma y estrés",
+   "resumen": "Reexperimentación, plazos y la versión compleja de la CIE-11.",
+   "hechos": [
+    {
+     "texto": "La reexperimentación es el síntoma nuclear del estrés postraumático: imágenes, recuerdos y pesadillas.",
+     "preguntas": [
+      "2009-008",
+      "2010-040",
+      "2012-068",
+      "2016-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un flashback se revive el suceso como si ocurriera ahora.",
+     "preguntas": [
+      "2016-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anestesia psíquica es más frecuente en el estrés postraumático.",
+     "preguntas": [
+      "2009-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sensación de futuro acortado es característica del estrés postraumático.",
+     "preguntas": [
+      "2010-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estrés postraumático puede incluir síntomas disociativos.",
+     "preguntas": [
+      "2011-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El inicio demorado exige al menos 6 meses desde el suceso.",
+     "preguntas": [
+      "2011-080",
+      "2017-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno de estrés agudo se diagnostica como máximo durante el primer mes.",
+     "preguntas": [
+      "2016-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La agresión sexual es el trauma con mayor probabilidad de causar el trastorno.",
+     "preguntas": [
+      "2016-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sin tratamiento, la remisión espontánea no es el curso más probable.",
+     "preguntas": [
+      "2013-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El abuso sexual prolongado en la infancia es un indicador negativo de recuperación.",
+     "preguntas": [
+      "2026-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estrés postraumático complejo de la CIE-11 añade mala regulación del afecto, autoconcepto negativo y problemas de relación.",
+     "preguntas": [
+      "2025-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La teoría de Brewin propone una memoria accesible verbalmente y otra accesible por la situación.",
+     "preguntas": [
+      "2025-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tristeza y preocupación a las dos semanas de un despido orientan a un trastorno de adaptación.",
+     "preguntas": [
+      "2026-125"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Plazos del DSM-5",
+     "puntos": [
+      "Estrés agudo: de 3 días a 1 mes. Estrés postraumático: más de 1 mes.",
+      "Trastorno de adaptación: empieza en los 3 meses siguientes y acaba en los 6 posteriores al estresor."
+     ]
+    },
+    {
+     "titulo": "Cuatro grupos de síntomas",
+     "puntos": [
+      "Intrusión, evitación, alteraciones cognitivas y del ánimo, y alerta."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Síntoma nuclear del estrés postraumático",
+     "r": "La reexperimentación"
+    },
+    {
+     "p": "Plazo máximo del trastorno de estrés agudo",
+     "r": "1 mes"
+    },
+    {
+     "p": "Inicio demorado del estrés postraumático",
+     "r": "Al menos 6 meses después"
+    },
+    {
+     "p": "Tres añadidos del estrés postraumático complejo",
+     "r": "Desregulación del afecto, autoconcepto negativo y problemas de relación"
+    },
+    {
+     "p": "Trauma con más riesgo",
+     "r": "La agresión sexual"
+    },
+    {
+     "p": "Dos memorias de Brewin",
+     "r": "Accesible verbalmente y accesible por la situación"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-08",
+   "nombre": "Depresión: diagnóstico",
+   "resumen": "Síntomas necesarios, especificadores y depresión doble.",
+   "hechos": [
+    {
+     "texto": "El episodio depresivo mayor exige ánimo deprimido o anhedonia.",
+     "preguntas": [
+      "2013-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anhedonia es la pérdida del disfrute y de las emociones positivas.",
+     "preguntas": [
+      "2016-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La depresión recurrente requiere dos o más episodios separados por al menos dos meses.",
+     "preguntas": [
+      "2012-054",
+      "2014-209",
+      "2017-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tres años sin mejoría es un episodio único crónico, en el DSM-IV.",
+     "preguntas": [
+      "2011-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La depresión doble une depresión mayor y distimia.",
+     "preguntas": [
+      "2013-101",
+      "2014-200",
+      "2017-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Depresión doble» es un término de investigación, no un diagnóstico oficial.",
+     "preguntas": [
+      "2024-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la melancolía hay anhedonia marcada o falta de reactividad a lo placentero.",
+     "preguntas": [
+      "2017-117",
+      "2022-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Antes de diagnosticar depresión mayor se excluye el trastorno esquizoafectivo.",
+     "preguntas": [
+      "2011-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El especificador «grave» implica una interferencia notable en el funcionamiento.",
+     "preguntas": [
+      "2023-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno mixto ansioso-depresivo une síntomas que por separado no bastan para un diagnóstico.",
+     "preguntas": [
+      "2012-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno disfórico premenstrual se confirma con registros diarios de al menos dos ciclos.",
+     "preguntas": [
+      "2022-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el DSM-IV, el trastorno disfórico premenstrual era un trastorno depresivo no especificado.",
+     "preguntas": [
+      "2014-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fototerapia se usa en el trastorno afectivo estacional.",
+     "preguntas": [
+      "2014-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Cotard es más probable en un episodio depresivo mayor.",
+     "preguntas": [
+      "2024-094"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Episodio depresivo mayor",
+     "puntos": [
+      "5 de 9 síntomas durante 2 semanas."
+     ]
+    },
+    {
+     "titulo": "Trastorno depresivo persistente",
+     "puntos": [
+      "El DSM-5 funde la distimia y la depresión mayor crónica: 2 años en adultos y 1 en menores."
+     ]
+    },
+    {
+     "titulo": "Melancolía",
+     "puntos": [
+      "Empeora por la mañana, con despertar precoz, enlentecimiento, pérdida de peso y culpa excesiva."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Síntomas de los que debe haber al menos uno",
+     "r": "Ánimo deprimido o anhedonia"
+    },
+    {
+     "p": "Separación mínima entre episodios recurrentes",
+     "r": "Dos meses"
+    },
+    {
+     "p": "Depresión mayor sobre distimia",
+     "r": "Depresión doble"
+    },
+    {
+     "p": "Nombre de la distimia en el DSM-5",
+     "r": "Trastorno depresivo persistente"
+    },
+    {
+     "p": "¿Cómo se confirma el trastorno disfórico premenstrual?",
+     "r": "Con registros diarios de dos ciclos"
+    },
+    {
+     "p": "Tratamiento clásico de la depresión estacional",
+     "r": "La fototerapia"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-09",
+   "nombre": "Depresión: curso, epidemiología y modelos",
+   "resumen": "Doble en mujeres, recaídas y remisión.",
+   "hechos": [
+    {
+     "texto": "La depresión es aproximadamente el doble de frecuente en mujeres.",
+     "preguntas": [
+      "2016-172",
+      "2016-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mayor riesgo de aparición está en los adultos jóvenes, de 25 a 45 años.",
+     "preguntas": [
+      "2016-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 75 % recae a lo largo de la vida.",
+     "preguntas": [
+      "2015-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El número de episodios previos aumenta el riesgo de recurrencia.",
+     "preguntas": [
+      "2016-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los síntomas residuales, aunque leves, predicen la recurrencia.",
+     "preguntas": [
+      "2025-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La remisión total exige dos meses sin síntomas significativos.",
+     "preguntas": [
+      "2024-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La recuperación se define como 6 meses sin síntomas significativos y con funcionamiento normal.",
+     "preguntas": [
+      "2015-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El kindling explica que estresores cada vez menores disparen nuevos episodios.",
+     "preguntas": [
+      "2023-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En su origen interactúan estrés, genética y procesos psicológicos.",
+     "preguntas": [
+      "2012-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para Lewinsohn, los responsables primarios son ambientales.",
+     "preguntas": [
+      "2016-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para Beck, los esquemas son latentes: se activan ante estresores específicos.",
+     "preguntas": [
+      "2015-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los sesgos negativos de interpretación son los más consistentes en la depresión.",
+     "preguntas": [
+      "2026-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hay una reacción intensa y duradera a lo negativo y atenuada a lo positivo.",
+     "preguntas": [
+      "2026-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El curso puede reflejar la adversidad ligada a pobreza, racismo y marginación.",
+     "preguntas": [
+      "2026-115"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Las cinco R",
+     "puntos": [
+      "Respuesta, remisión, recuperación, recaída y recurrencia.",
+      "Recaída: antes de la recuperación. Recurrencia: después."
+     ]
+    },
+    {
+     "titulo": "Factores que cronifican",
+     "puntos": [
+      "Inicio precoz, síntomas residuales, comorbilidad y más episodios."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Razón mujer-hombre en la depresión",
+     "r": "2 a 1"
+    },
+    {
+     "p": "Duración de la remisión total",
+     "r": "2 meses"
+    },
+    {
+     "p": "Tiempo que define la recuperación",
+     "r": "6 meses"
+    },
+    {
+     "p": "Fenómeno por el que bastan estresores menores",
+     "r": "Kindling o sensibilización"
+    },
+    {
+     "p": "Mejor predictor de recurrencia",
+     "r": "El número de episodios previos"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-10",
+   "nombre": "Trastorno bipolar",
+   "resumen": "Manía, hipomanía y diferencias con la depresión unipolar.",
+   "hechos": [
+    {
+     "texto": "El trastorno bipolar I requiere un episodio maníaco, haya o no depresión.",
+     "preguntas": [
+      "2015-122",
+      "2026-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno bipolar II exige depresión mayor y al menos una hipomanía.",
+     "preguntas": [
+      "2013-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un episodio maníaco o mixto excluye el bipolar II.",
+     "preguntas": [
+      "2014-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipomanía dura al menos 4 días y no tiene síntomas psicóticos.",
+     "preguntas": [
+      "2013-099",
+      "2026-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Diez días de euforia, gasto, fuga de ideas y poco sueño orientan a un episodio maníaco.",
+     "preguntas": [
+      "2012-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Manía y depresión todos los días durante una semana era un episodio mixto en el DSM-IV.",
+     "preguntas": [
+      "2013-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ciclotimia alterna síntomas hipomaníacos y depresivos que no completan un episodio.",
+     "preguntas": [
+      "2017-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ciclotimia puede confundirse con la personalidad histriónica.",
+     "preguntas": [
+      "2009-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En niños, la ciclotimia empieza de media a los 6 años y medio.",
+     "preguntas": [
+      "2023-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ciclador rápido tiene al menos cuatro episodios en 12 meses.",
+     "preguntas": [
+      "2015-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Depresión con hipomanía mixta» no figura entre los otros trastornos bipolares especificados.",
+     "preguntas": [
+      "2023-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno bipolar afecta por igual a ambos sexos.",
+     "preguntas": [
+      "2009-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El inicio más probable está entre los 20 y los 25 años.",
+     "preguntas": [
+      "2017-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno bipolar I puede empezar a cualquier edad.",
+     "preguntas": [
+      "2022-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los antecedentes familiares son el mejor predictor y abarcan más generaciones que en la depresión.",
+     "preguntas": [
+      "2015-125",
+      "2023-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es incorrecto fijar en un 50 % el máximo de riesgo del gemelo idéntico.",
+     "preguntas": [
+      "2024-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bipolar I tiene peor pronóstico que el II.",
+     "preguntas": [
+      "2011-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el bipolar II los tests cognitivos son peores, salvo memoria y fluidez semántica.",
+     "preguntas": [
+      "2022-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El riesgo de suicidio es de 20 a 30 veces el de la población general.",
+     "preguntas": [
+      "2025-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia cognitivo-conductual mejora la adherencia y el funcionamiento.",
+     "preguntas": [
+      "2009-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la depresión bipolar se prefieren las técnicas conductuales.",
+     "preguntas": [
+      "2013-224"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Depresión bipolar frente a unipolar",
+     "puntos": [
+      "Más hipersomnia, enlentecimiento y síntomas psicóticos, con inicio más temprano."
+     ]
+    },
+    {
+     "titulo": "Duraciones",
+     "puntos": [
+      "Manía: 1 semana, o cualquier duración si hay hospitalización.",
+      "Hipomanía: 4 días. Ciclotimia: 2 años; 1 en menores."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué basta para diagnosticar bipolar I?",
+     "r": "Un episodio maníaco"
+    },
+    {
+     "p": "Duración mínima de la hipomanía",
+     "r": "4 días"
+    },
+    {
+     "p": "Cuatro episodios en 12 meses",
+     "r": "Ciclador rápido"
+    },
+    {
+     "p": "¿Puede haber síntomas psicóticos en la hipomanía?",
+     "r": "No"
+    },
+    {
+     "p": "Mejor predictor del trastorno bipolar",
+     "r": "Los antecedentes familiares"
+    },
+    {
+     "p": "Edad típica de inicio",
+     "r": "Entre 20 y 25 años"
+    },
+    {
+     "p": "Duración de la ciclotimia en adultos",
+     "r": "2 años"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-11",
+   "nombre": "Depresión bipolar frente a unipolar",
+   "resumen": "Una comparación que ha caído nueve veces.",
+   "hechos": [
+    {
+     "texto": "Los síntomas atípicos son más probables en la depresión bipolar.",
+     "preguntas": [
+      "2021-083",
+      "2022-127",
+      "2023-039",
+      "2024-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los episodios suelen ser más cortos en la depresión bipolar.",
+     "preguntas": [
+      "2025-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los trastornos bipolares tienen más episodios a lo largo de la vida.",
+     "preguntas": [
+      "2011-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prevalencia anual es de un 7 % en la depresión mayor y de un 0,6 % en el trastorno bipolar.",
+     "preguntas": [
+      "2024-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los trastornos depresivos fracasan menos las relaciones de pareja que en los bipolares.",
+     "preguntas": [
+      "2026-113"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Datos que orientan a bipolaridad",
+     "puntos": [
+      "Inicio temprano, historia familiar, episodios breves y numerosos, y mala respuesta a los antidepresivos."
+     ]
+    },
+    {
+     "titulo": "Síntomas atípicos",
+     "puntos": [
+      "Hipersomnia, hiperfagia, pesadez en las extremidades y sensibilidad al rechazo.",
+      "El ánimo mejora ante sucesos positivos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿En qué depresión son más frecuentes los síntomas atípicos?",
+     "r": "En la bipolar"
+    },
+    {
+     "p": "¿Qué episodios duran menos?",
+     "r": "Los de la depresión bipolar"
+    },
+    {
+     "p": "Prevalencia anual de la depresión mayor",
+     "r": "En torno al 7 %"
+    },
+    {
+     "p": "Prevalencia anual del trastorno bipolar",
+     "r": "En torno al 0,6 %"
+    },
+    {
+     "p": "Dos síntomas atípicos",
+     "r": "Hipersomnia e hiperfagia"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-12",
+   "nombre": "Conducta suicida y autolesión",
+   "resumen": "Conceptos, factores de riesgo y teorías del marco ideación-acción.",
+   "hechos": [
+    {
+     "texto": "Los hombres mueren más por suicidio y las mujeres hacen más intentos.",
+     "preguntas": [
+      "2026-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Conducta suicida reúne pensamientos y comportamientos dirigidos a quitarse la vida, según O'Connor y Nock.",
+     "preguntas": [
+      "2024-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la CIE-11, el comportamiento suicida son actos preparatorios que aún no constituyen un intento.",
+     "preguntas": [
+      "2026-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la autolesión no suicida, el alivio llega durante la autolesión o poco después.",
+     "preguntas": [
+      "2024-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de desesperanza de Beck no pertenece al marco ideación-acción.",
+     "preguntas": [
+      "2026-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de crisis suicida de Galynker es un estado previo con desregulación cognitiva y afectiva.",
+     "preguntas": [
+      "2025-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La desesperanza, los trastornos del ánimo, el consumo de sustancias y la personalidad límite aumentan el riesgo; la serotonina alta, no.",
+     "preguntas": [
+      "2009-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen de 2013 daba por falso que los intentos por aliviar el sufrimiento sean más peligrosos que los dirigidos a cambiar el entorno.",
+     "preguntas": [
+      "2013-143"
+     ],
+     "nota": "Cualquier intento exige una evaluación completa del riesgo, sea cual sea su motivo aparente."
+    },
+    {
+     "texto": "En las psicosis, el riesgo es mayor en los primeros años.",
+     "preguntas": [
+      "2024-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la esquizofrenia elevan el riesgo ser varón, la depresión postpsicótica y las voces imperativas; no la ansiedad de los primeros episodios.",
+     "preguntas": [
+      "2012-100"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Teorías ideación-acción",
+     "puntos": [
+      "Joiner: sentirse una carga, no pertenecer y capacidad adquirida.",
+      "O'Connor: modelo motivacional-volitivo.",
+      "Klonsky y May: tres pasos, con dolor, desesperanza y conexión."
+     ]
+    },
+    {
+     "titulo": "En la práctica",
+     "puntos": [
+      "Preguntar por el suicidio no lo provoca.",
+      "El mejor predictor es un intento previo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Paradoja de género en el suicidio",
+     "r": "Mueren más hombres y lo intentan más mujeres"
+    },
+    {
+     "p": "Tres factores de Joiner",
+     "r": "Sentirse una carga, no pertenencia y capacidad adquirida"
+    },
+    {
+     "p": "¿Está Beck en el marco ideación-acción?",
+     "r": "No"
+    },
+    {
+     "p": "Etapa de más riesgo en la psicosis",
+     "r": "Los primeros años"
+    },
+    {
+     "p": "Autor del síndrome de crisis suicida",
+     "r": "Galynker"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-13",
+   "nombre": "Esquizofrenia: clínica y subtipos",
+   "resumen": "Positivos, negativos, desorganizados y los subtipos del DSM-IV que ya no existen.",
+   "hechos": [
+    {
+     "texto": "Las alucinaciones son un síntoma positivo.",
+     "preguntas": [
+      "2013-116",
+      "2015-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las alucinaciones más frecuentes son voces que hablan al paciente.",
+     "preguntas": [
+      "2011-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El subtipo desorganizado equivale a la hebefrenia: habla y conducta desorganizadas, con inicio precoz.",
+     "preguntas": [
+      "2011-094",
+      "2012-082",
+      "2013-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El subtipo paranoide se caracteriza por alucinaciones auditivas.",
+     "preguntas": [
+      "2013-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anhedonia no es propia de la catatonia.",
+     "preguntas": [
+      "2013-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anhedonia rasgo parece un factor de vulnerabilidad para la psicosis.",
+     "preguntas": [
+      "2021-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la dimensión cognitiva destacan la memoria verbal y la velocidad de procesamiento.",
+     "preguntas": [
+      "2021-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fase residual predominan los síntomas negativos sobre los positivos.",
+     "preguntas": [
+      "2023-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El continuo psicótico de Van Os y Kapur incluye las dimensiones psicótica, desorganizada, negativa y afectiva.",
+     "preguntas": [
+      "2026-092"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cambio en el DSM-5",
+     "puntos": [
+      "Suprime los subtipos paranoide, desorganizado, catatónico, indiferenciado y residual.",
+      "La catatonia queda como especificador de varios trastornos."
+     ]
+    },
+    {
+     "titulo": "Criterios",
+     "puntos": [
+      "Dos o más síntomas durante 1 mes; al menos uno debe ser delirio, alucinación o habla desorganizada.",
+      "Signos continuos durante 6 meses."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Hebefrenia en el DSM-IV",
+     "r": "Subtipo desorganizado"
+    },
+    {
+     "p": "¿Mantiene el DSM-5 los subtipos de esquizofrenia?",
+     "r": "No"
+    },
+    {
+     "p": "Dominios cognitivos más afectados",
+     "r": "Memoria verbal y velocidad de procesamiento"
+    },
+    {
+     "p": "Síntomas de la fase residual",
+     "r": "Sobre todo negativos"
+    },
+    {
+     "p": "Duración mínima de los signos en la esquizofrenia",
+     "r": "6 meses"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-14",
+   "nombre": "Esquizofrenia: curso, epidemiología y pronóstico",
+   "resumen": "Edad y sexo, predictores y modelos de vulnerabilidad.",
+   "hechos": [
+    {
+     "texto": "La esquizofrenia suele empezar al final de la adolescencia o al inicio de la edad adulta.",
+     "preguntas": [
+      "2016-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los hombres la desarrollan antes que las mujeres.",
+     "preguntas": [
+      "2026-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen de 2021, en los hombres hay más delirios de grandeza y en las mujeres más alucinaciones y conducta extraña.",
+     "preguntas": [
+      "2021-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La padece en torno al 1 % de la población y al 10 % de los familiares de primer grado.",
+     "preguntas": [
+      "2015-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto estacional del nacimiento es la variable epidemiológica más consistente.",
+     "preguntas": [
+      "2016-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cursa en brotes, con remisiones parciales y deterioro progresivo.",
+     "preguntas": [
+      "2009-062",
+      "2010-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El inicio con síntomas negativos y el mal ajuste premórbido indican peor pronóstico.",
+     "preguntas": [
+      "2012-083",
+      "2014-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Más de la mitad de los adultos mantiene síntomas psicóticos durante casi 10 años.",
+     "preguntas": [
+      "2022-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de Zubin no la considera un trastorno crónico.",
+     "preguntas": [
+      "2023-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rehabilitación busca la máxima autonomía en la comunidad.",
+     "preguntas": [
+      "2013-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La emoción expresada incluye calor, hostilidad y sobreimplicación; la ambivalencia, no.",
+     "preguntas": [
+      "2017-165"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mejor pronóstico",
+     "puntos": [
+      "Ser mujer, inicio agudo y tardío, buen ajuste previo y síntomas afectivos."
+     ]
+    },
+    {
+     "titulo": "Modelo de Zubin",
+     "puntos": [
+      "El episodio aparece cuando el estrés supera el umbral de vulnerabilidad.",
+      "Lo permanente es la vulnerabilidad, no el trastorno."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Quiénes enferman antes, hombres o mujeres?",
+     "r": "Los hombres"
+    },
+    {
+     "p": "Prevalencia aproximada de la esquizofrenia",
+     "r": "1 %"
+    },
+    {
+     "p": "Riesgo en familiares de primer grado",
+     "r": "En torno al 10 %"
+    },
+    {
+     "p": "Dos predictores de mal pronóstico",
+     "r": "Síntomas negativos iniciales y mal ajuste premórbido"
+    },
+    {
+     "p": "Modelo de vulnerabilidad-estrés de la esquizofrenia",
+     "r": "Zubin"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-15",
+   "nombre": "Otros trastornos psicóticos y estados de alto riesgo",
+   "resumen": "La duración separa los diagnósticos.",
+   "hechos": [
+    {
+     "texto": "El trastorno psicótico breve dura de un día a menos de un mes.",
+     "preguntas": [
+      "2015-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Representa en torno al 9 % de los primeros episodios y es más frecuente en mujeres.",
+     "preguntas": [
+      "2021-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno esquizofreniforme dura entre 1 y 6 meses.",
+     "preguntas": [
+      "2011-092",
+      "2013-085",
+      "2013-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El esquizofreniforme empieza más rápido y con menos síntomas negativos que la esquizofrenia.",
+     "preguntas": [
+      "2023-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el trastorno delirante, el funcionamiento apenas se altera aparte del delirio.",
+     "preguntas": [
+      "2017-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el tipo erotomaníaco, la persona cree que otra está enamorada de ella.",
+     "preguntas": [
+      "2015-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno esquizoafectivo exige al menos 2 semanas de psicosis sin síntomas afectivos.",
+     "preguntas": [
+      "2026-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno esquizoafectivo afecta al 0,3 % y más a las mujeres.",
+     "preguntas": [
+      "2025-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los síntomas psicóticos atenuados son el grupo de alto riesgo más frecuente, pero no el de mayor transición.",
+     "preguntas": [
+      "2025-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Más de la mitad de las personas en alto riesgo tiene ideación suicida.",
+     "preguntas": [
+      "2025-171"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Escala de duración",
+     "puntos": [
+      "Breve: menos de 1 mes. Esquizofreniforme: de 1 a 6 meses. Esquizofrenia: más de 6 meses.",
+      "Delirante: 1 mes o más."
+     ]
+    },
+    {
+     "titulo": "Grupos de alto riesgo",
+     "puntos": [
+      "Síntomas atenuados; psicosis breve intermitente y limitada, con mayor transición; y riesgo genético con deterioro."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Duración del trastorno psicótico breve",
+     "r": "De 1 día a menos de 1 mes"
+    },
+    {
+     "p": "Duración del trastorno esquizofreniforme",
+     "r": "De 1 a 6 meses"
+    },
+    {
+     "p": "Delirio de ser amado por otra persona",
+     "r": "Erotomaníaco"
+    },
+    {
+     "p": "Tiempo de psicosis sin síntomas afectivos en el esquizoafectivo",
+     "r": "2 semanas"
+    },
+    {
+     "p": "Grupo de alto riesgo más frecuente",
+     "r": "Síntomas psicóticos atenuados"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-16",
+   "nombre": "Anorexia nerviosa",
+   "resumen": "Criterios, subtipos, curso y señales de gravedad.",
+   "hechos": [
+    {
+     "texto": "Son básicos la restricción, el miedo a engordar y la alteración de la imagen corporal.",
+     "preguntas": [
+      "2026-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es característico el deseo irrefrenable de seguir adelgazando.",
+     "preguntas": [
+      "2009-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el DSM-IV, la amenorrea era un criterio.",
+     "preguntas": [
+      "2014-214"
+     ],
+     "nota": "Superado: el DSM-5 eliminó la amenorrea de los criterios."
+    },
+    {
+     "texto": "En la CIE-11, el peso es bajo con un índice de masa corporal menor de 18,5 en adultos o bajo el percentil 5 en menores.",
+     "preguntas": [
+      "2023-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con peso muy bajo, atracones y purgas, el diagnóstico es anorexia de tipo compulsivo-purgativo.",
+     "preguntas": [
+      "2011-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el tipo restrictivo se compensa con dieta, ayuno y ejercicio.",
+     "preguntas": [
+      "2014-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Perfeccionismo, rigidez e ineficacia son más frecuentes en la anorexia restrictiva.",
+     "preguntas": [
+      "2010-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la anorexia atípica, el peso es normal o alto y se cumple lo demás.",
+     "preguntas": [
+      "2024-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anorexia está entre los trastornos mentales con más mortalidad, por complicaciones médicas o suicidio.",
+     "preguntas": [
+      "2013-107",
+      "2024-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipopotasemia puede presentarse en la anorexia.",
+     "preguntas": [
+      "2015-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tiroxina no está alta en la anorexia.",
+     "preguntas": [
+      "2023-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras recuperar el peso, sigue habiendo una psicopatología considerable.",
+     "preguntas": [
+      "2015-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una larga duración previa al tratamiento predice peor resultado.",
+     "preguntas": [
+      "2017-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hay más trastornos depresivos y bipolares en los familiares de primer grado.",
+     "preguntas": [
+      "2021-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si hay depresión comórbida, suele empezar el mismo año o el siguiente al diagnóstico.",
+     "preguntas": [
+      "2025-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se solapa con la fobia social, el TOC y la dismorfia corporal.",
+     "preguntas": [
+      "2021-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un índice de masa corporal inferior a 14 era criterio de ingreso, según Treasure.",
+     "preguntas": [
+      "2009-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una pérdida superior al 50 % del peso en 6 meses exige derivar a urgencias.",
+     "preguntas": [
+      "2016-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el hospital se recomienda recuperar entre 0,5 y 1 kg por semana.",
+     "preguntas": [
+      "2022-141"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Subtipos del DSM-5",
+     "puntos": [
+      "Restrictivo y con atracones o purgas, según los últimos 3 meses.",
+      "La gravedad se fija por el índice de masa corporal en adultos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tres rasgos básicos de la anorexia",
+     "r": "Restricción, miedo a engordar y alteración de la imagen corporal"
+    },
+    {
+     "p": "¿Exige el DSM-5 amenorrea?",
+     "r": "No"
+    },
+    {
+     "p": "Anorexia con peso normal",
+     "r": "Anorexia nerviosa atípica"
+    },
+    {
+     "p": "Causas principales de muerte en la anorexia",
+     "r": "Complicaciones médicas y suicidio"
+    },
+    {
+     "p": "Predictor de mal resultado con más consenso",
+     "r": "La duración previa al tratamiento"
+    },
+    {
+     "p": "Punto de corte de la CIE-11 en adultos",
+     "r": "Índice de masa corporal de 18,5"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-17",
+   "nombre": "Bulimia, atracón y otros trastornos alimentarios",
+   "resumen": "Qué separa cada diagnóstico y la gravedad de la bulimia.",
+   "hechos": [
+    {
+     "texto": "La bulimia une atracones y conductas compensatorias inapropiadas.",
+     "preguntas": [
+      "2009-035",
+      "2014-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El atracón exige mucha comida y sensación de pérdida de control.",
+     "preguntas": [
+      "2011-097",
+      "2013-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el trastorno por atracón no hay conductas compensatorias.",
+     "preguntas": [
+      "2013-110",
+      "2016-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la bulimia son frecuentes la impulsividad y las decisiones rápidas.",
+     "preguntas": [
+      "2014-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Anorexia y bulimia comparten la sobrevaloración de la delgadez.",
+     "preguntas": [
+      "2016-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El subtipo purgativo tiene más psicopatología depresiva y obsesiva.",
+     "preguntas": [
+      "2010-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En algunos casos, vomitar se convierte en el objetivo.",
+     "preguntas": [
+      "2021-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre 8 y 13 conductas compensatorias por semana, la bulimia es grave.",
+     "preguntas": [
+      "2024-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la bulimia hay a menudo irregularidades menstruales.",
+     "preguntas": [
+      "2026-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prematuridad sí se ha asociado a riesgo de bulimia.",
+     "preguntas": [
+      "2022-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En torno a la mitad de los pacientes con anorexia desarrolla bulimia.",
+     "preguntas": [
+      "2017-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El paso de bulimia a anorexia es minoritario.",
+     "preguntas": [
+      "2025-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las purgas sin atracones son un trastorno por purgas, dentro de «otro especificado».",
+     "preguntas": [
+      "2026-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el DSM-IV, atracones y vómitos de una vez al mes eran un trastorno no especificado.",
+     "preguntas": [
+      "2011-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno de evitación y restricción incluye una variedad insuficiente de alimentos.",
+     "preguntas": [
+      "2024-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En él se evita la comida por su aspecto, color u olor, no por el peso.",
+     "preguntas": [
+      "2025-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Herman y Polivy: creer que se ha roto el límite desencadena la desinhibición.",
+     "preguntas": [
+      "2025-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ingreso y la modalidad de tratamiento dependen de la gravedad y de criterios específicos.",
+     "preguntas": [
+      "2011-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tener ideas disfuncionales sobre el peso no basta para ingresar en la bulimia.",
+     "preguntas": [
+      "2011-172"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Frecuencia en el DSM-5",
+     "puntos": [
+      "Bulimia y atracón: una vez por semana durante 3 meses."
+     ]
+    },
+    {
+     "titulo": "Gravedad de la bulimia por semana",
+     "puntos": [
+      "Leve, de 1 a 3; moderada, de 4 a 7; grave, de 8 a 13; extrema, 14 o más."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué distingue la bulimia del trastorno por atracón?",
+     "r": "Las conductas compensatorias"
+    },
+    {
+     "p": "Dos rasgos de un atracón",
+     "r": "Mucha comida y pérdida de control"
+    },
+    {
+     "p": "Frecuencia mínima de la bulimia en el DSM-5",
+     "r": "1 vez por semana durante 3 meses"
+    },
+    {
+     "p": "Purgas sin atracones",
+     "r": "Trastorno por purgas (otro especificado)"
+    },
+    {
+     "p": "10 conductas compensatorias por semana",
+     "r": "Bulimia grave"
+    },
+    {
+     "p": "Evitar alimentos por su textura u olor",
+     "r": "Trastorno de evitación y restricción"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-18",
+   "nombre": "Consumo de sustancias",
+   "resumen": "Alcohol, cocaína, cannabis y LSD: el signo propio de cada una.",
+   "hechos": [
+    {
+     "texto": "El cannabis es la droga ilegal más consumida.",
+     "preguntas": [
+      "2009-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al cannabis se le atribuye el síndrome amotivacional.",
+     "preguntas": [
+      "2010-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cocaína quita el hambre y la sed y da energía.",
+     "preguntas": [
+      "2009-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El crash es el abatimiento intenso tras dejar la cocaína.",
+     "preguntas": [
+      "2010-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La abstinencia de cocaína cursa con disforia, fatiga, sueños vívidos y más apetito.",
+     "preguntas": [
+      "2011-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El LSD puede dejar flashbacks.",
+     "preguntas": [
+      "2010-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El delirium tremens es un cuadro agudo de la abstinencia de alcohol.",
+     "preguntas": [
+      "2009-044",
+      "2011-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Comienza entre el segundo y el cuarto día de abstinencia.",
+     "preguntas": [
+      "2010-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alucinosis alcohólica es un episodio psicótico tras varios días de consumo intenso.",
+     "preguntas": [
+      "2014-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Wernicke-Korsakoff es un trastorno amnésico por alcohol.",
+     "preguntas": [
+      "2013-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dependencia del alcohol cursa con episodios de amnesia.",
+     "preguntas": [
+      "2009-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El alcoholismo delta de Jellinek es el consumo diario y continuo de vino.",
+     "preguntas": [
+      "2009-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El craving es el deseo intenso de consumir.",
+     "preguntas": [
+      "2017-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de abstinencia tardío persiste meses o años.",
+     "preguntas": [
+      "2014-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La patología dual une un trastorno mental y otro por consumo.",
+     "preguntas": [
+      "2016-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según Naciones Unidas, una de cada 20 personas consumió una droga ilegal en el último año.",
+     "preguntas": [
+      "2023-068"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de Jellinek",
+     "puntos": [
+      "Alfa: alivio psicológico. Beta: complicaciones médicas. Gamma: pérdida de control. Delta: incapacidad de abstenerse. Épsilon: episódico."
+     ]
+    },
+    {
+     "titulo": "DSM-5",
+     "puntos": [
+      "Un solo trastorno por consumo con 11 criterios: leve, 2-3; moderado, 4-5; grave, 6 o más.",
+      "El craving es criterio nuevo; los problemas legales desaparecen."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Droga ilegal más consumida",
+     "r": "El cannabis"
+    },
+    {
+     "p": "¿Cuándo empieza el delirium tremens?",
+     "r": "Entre el segundo y el cuarto día"
+    },
+    {
+     "p": "Trastorno amnésico del alcoholismo",
+     "r": "Wernicke-Korsakoff"
+    },
+    {
+     "p": "Abatimiento tras dejar la cocaína",
+     "r": "Crash"
+    },
+    {
+     "p": "Droga asociada a flashbacks",
+     "r": "El LSD"
+    },
+    {
+     "p": "Alcoholismo de consumo diario sin pérdida de control",
+     "r": "Delta"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-19",
+   "nombre": "Juego patológico",
+   "resumen": "La única adicción sin sustancia del DSM-5, sus fases y su gravedad.",
+   "hechos": [
+    {
+     "texto": "El trastorno de juego es la única adicción conductual reconocida en el DSM-5-TR.",
+     "preguntas": [
+      "2026-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el DSM-IV estaba en los trastornos del control de los impulsos.",
+     "preguntas": [
+      "2010-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Seis criterios de nueve indican gravedad moderada; si hay síntomas continuos, es persistente.",
+     "preguntas": [
+      "2026-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La remisión inicial es de 3 a 12 meses sin criterios.",
+     "preguntas": [
+      "2026-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fases de Custer son ganancia, pérdida y desesperación.",
+     "preguntas": [
+      "2011-056",
+      "2025-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El refuerzo de razón variable mantiene el juego.",
+     "preguntas": [
+      "2009-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ilusión de control es su sesgo típico.",
+     "preguntas": [
+      "2010-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se asocia al trastorno antisocial de la personalidad.",
+     "preguntas": [
+      "2010-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las mujeres con juego patológico tienen más trastornos afectivos.",
+     "preguntas": [
+      "2024-150"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Gravedad en el DSM-5",
+     "puntos": [
+      "Leve, 4-5 criterios; moderado, 6-7; grave, 8-9.",
+      "Remisión continuada: 12 meses o más."
+     ]
+    },
+    {
+     "titulo": "Fases",
+     "puntos": [
+      "Lesieur añadió después la fase de abandono o desesperanza."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tres fases de Custer",
+     "r": "Ganancia, pérdida y desesperación"
+    },
+    {
+     "p": "Programa de refuerzo que mantiene el juego",
+     "r": "Razón variable"
+    },
+    {
+     "p": "Sesgo cognitivo típico",
+     "r": "La ilusión de control"
+    },
+    {
+     "p": "Gravedad con 6 criterios",
+     "r": "Moderada"
+    },
+    {
+     "p": "Remisión inicial",
+     "r": "De 3 a 12 meses"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-20",
+   "nombre": "Trastornos sexuales y disforia de género",
+   "resumen": "Clasificación por fases y cambios del DSM-5 y la CIE-11.",
+   "hechos": [
+    {
+     "texto": "Las disfunciones sexuales dificultan participar o disfrutar de la actividad sexual.",
+     "preguntas": [
+      "2009-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se clasifican según la fase de la respuesta sexual.",
+     "preguntas": [
+      "2016-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eyaculación precoz es la disfunción masculina más frecuente.",
+     "preguntas": [
+      "2016-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anorgasmia es más frecuente en mujeres.",
+     "preguntas": [
+      "2016-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El deseo inhibido es falta de interés, aunque puede haber excitación y orgasmo.",
+     "preguntas": [
+      "2009-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El deseo sexual hipoactivo es una disfunción sexual.",
+     "preguntas": [
+      "2016-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el deseo hipoactivo del varón, la deficiencia la juzga el clínico.",
+     "preguntas": [
+      "2022-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el DSM-IV, la aversión al sexo era un trastorno del deseo; el DSM-5 la elimina.",
+     "preguntas": [
+      "2013-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dispareunia es dolor genital en el coito, antes o después.",
+     "preguntas": [
+      "2010-078",
+      "2014-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El vaginismo son espasmos del tercio externo de la vagina.",
+     "preguntas": [
+      "2011-099",
+      "2017-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No tener nunca erección nocturna o al despertar sugiere causa orgánica.",
+     "preguntas": [
+      "2013-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DSM-5 mantiene la disfunción sexual inducida por sustancias.",
+     "preguntas": [
+      "2023-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El voyeurismo se hace a escondidas y sin consentimiento.",
+     "preguntas": [
+      "2009-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los trastornos de la inclinación sexual comprenden parafilias y trastornos parafílicos.",
+     "preguntas": [
+      "2013-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fetichismo travestista no es una categoría del DSM-5.",
+     "preguntas": [
+      "2023-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los trastornos parafílicos no están en el capítulo de salud sexual de la CIE-11.",
+     "preguntas": [
+      "2023-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una conducta sexual atípica no indica por sí misma disforia de género.",
+     "preguntas": [
+      "2022-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el DSM-5, la preferencia por el travestismo es un criterio de disforia en niños asignados varones.",
+     "preguntas": [
+      "2021-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estrógenos y antiandrógenos suelen reducir la libido.",
+     "preguntas": [
+      "2022-152"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cambios del DSM-5",
+     "puntos": [
+      "Une vaginismo y dispareunia en el trastorno de dolor genitopélvico y penetración.",
+      "Une deseo y excitación en la mujer.",
+      "Exige 6 meses y un 75-100 % de las ocasiones en la mayoría de disfunciones."
+     ]
+    },
+    {
+     "titulo": "CIE-11",
+     "puntos": [
+      "La discordancia de género sale de los trastornos mentales y pasa a las condiciones de salud sexual."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Criterio de clasificación de las disfunciones sexuales",
+     "r": "La fase de la respuesta sexual"
+    },
+    {
+     "p": "Disfunción masculina más frecuente",
+     "r": "La eyaculación precoz"
+    },
+    {
+     "p": "Dato que sugiere causa orgánica en la erección",
+     "r": "No tener nunca erecciones nocturnas"
+    },
+    {
+     "p": "Diagnóstico del DSM-5 que une vaginismo y dispareunia",
+     "r": "Dolor genitopélvico y penetración"
+    },
+    {
+     "p": "Lugar de la discordancia de género en la CIE-11",
+     "r": "Condiciones de salud sexual"
+    },
+    {
+     "p": "Parafilia oculta y sin consentimiento de la víctima",
+     "r": "Voyeurismo"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-21",
+   "nombre": "Trastornos del sueño",
+   "resumen": "Narcolepsia, parasomnias y su relación con otras enfermedades.",
+   "hechos": [
+    {
+     "texto": "Las alucinaciones hipnagógicas son probables en la narcolepsia.",
+     "preguntas": [
+      "2009-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cataplejía es típica de la narcolepsia.",
+     "preguntas": [
+      "2010-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cataplejía se desencadena por emociones intensas.",
+     "preguntas": [
+      "2014-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La narcolepsia se asocia a obesidad.",
+     "preguntas": [
+      "2026-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los niños, la parálisis del sueño no suele aparecer tras la pubertad, según el examen.",
+     "preguntas": [
+      "2021-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sonambulismo ocurre en el sueño lento profundo.",
+     "preguntas": [
+      "2021-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El somniloquio es hablar durante el sueño.",
+     "preguntas": [
+      "2009-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La apnea son pausas respiratorias de más de 10 segundos.",
+     "preguntas": [
+      "2009-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Kleine-Levin cursa con somnolencia excesiva.",
+     "preguntas": [
+      "2010-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno de conducta del sueño REM puede anticipar una enfermedad como el Parkinson.",
+     "preguntas": [
+      "2026-101"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Narcolepsia",
+     "puntos": [
+      "Tétrada: somnolencia, cataplejía, parálisis del sueño y alucinaciones.",
+      "El tipo con cataplejía se debe a un déficit de hipocretina."
+     ]
+    },
+    {
+     "titulo": "Parasomnias",
+     "puntos": [
+      "Del sueño no REM: sonambulismo y terrores. Del sueño REM: pesadillas y trastorno de conducta."
+     ]
+    },
+    {
+     "titulo": "Kleine-Levin",
+     "puntos": [
+      "Episodios de hipersomnia, hiperfagia e hipersexualidad, sobre todo en varones adolescentes."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Pérdida del tono muscular por una emoción",
+     "r": "Cataplejía"
+    },
+    {
+     "p": "Tétrada de la narcolepsia",
+     "r": "Somnolencia, cataplejía, parálisis del sueño y alucinaciones"
+    },
+    {
+     "p": "Fase del sonambulismo",
+     "r": "Sueño lento profundo"
+    },
+    {
+     "p": "Parasomnia que anuncia el Parkinson",
+     "r": "Trastorno de conducta del sueño REM"
+    },
+    {
+     "p": "Duración mínima de una apnea",
+     "r": "10 segundos"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-22",
+   "nombre": "Trastornos somáticos y facticios",
+   "resumen": "Qué separa conversión, hipocondría, síntomas somáticos y facticio.",
+   "hechos": [
+    {
+     "texto": "En los trastornos somatomorfos, una enfermedad no explica del todo los síntomas físicos.",
+     "preguntas": [
+      "2011-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los trastornos psicosomáticos sí hay un daño fisiológico.",
+     "preguntas": [
+      "2009-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el DSM-IV, la conversión era un trastorno somatoforme.",
+     "preguntas": [
+      "2009-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conversión afecta a funciones motoras o sensoriales y simula un trastorno neurológico.",
+     "preguntas": [
+      "2011-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el estudio de Slater y Glithero, solo 7 de 85 pacientes mantenían el diagnóstico de histeria.",
+     "preguntas": [
+      "2010-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los síntomas neurológicos funcionales, el diagnóstico precoz y la edad joven predicen mejor resultado.",
+     "preguntas": [
+      "2026-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipocondría interpreta mal las sensaciones corporales como enfermedad.",
+     "preguntas": [
+      "2010-035",
+      "2013-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la somatización, los síntomas se cuentan de forma vaga y exagerada.",
+     "preguntas": [
+      "2013-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La somatización es crónica y fluctuante.",
+     "preguntas": [
+      "2014-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rasgo de personalidad más típico de la somatización es el histriónico.",
+     "preguntas": [
+      "2010-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El embarazo imaginado con signos físicos era un somatoforme no especificado.",
+     "preguntas": [
+      "2010-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un síntoma somático con ansiedad y pensamientos desproporcionados es un trastorno de síntomas somáticos.",
+     "preguntas": [
+      "2022-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los factores psicológicos que llevan a urgencias médicas se especifican como graves.",
+     "preguntas": [
+      "2022-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno facticio no suele empezar en la adolescencia, sino en la edad adulta temprana.",
+     "preguntas": [
+      "2023-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno facticio aplicado a otro se diagnostica al autor, no a la víctima.",
+     "preguntas": [
+      "2022-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El perfeccionismo orientado a la salud no figura entre las variables transdiagnósticas somáticas.",
+     "preguntas": [
+      "2026-117"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "DSM-5",
+     "puntos": [
+      "Trastorno de síntomas somáticos: hay síntomas y reacción excesiva, 6 meses.",
+      "Ansiedad por enfermedad: pocos síntomas y mucha preocupación, 6 meses.",
+      "Ya no se exige que los síntomas no tengan explicación médica."
+     ]
+    },
+    {
+     "titulo": "Facticio y simulación",
+     "puntos": [
+      "Facticio: engaño sin recompensa externa clara. Simulación: con ganancia externa; no es un trastorno."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Pérdida motora sin base neurológica",
+     "r": "Conversión o síntomas neurológicos funcionales"
+    },
+    {
+     "p": "¿A quién se diagnostica el trastorno facticio aplicado a otro?",
+     "r": "Al autor"
+    },
+    {
+     "p": "Muchos síntomas y reacción excesiva",
+     "r": "Trastorno de síntomas somáticos"
+    },
+    {
+     "p": "Pocos síntomas y mucha preocupación",
+     "r": "Ansiedad por enfermedad"
+    },
+    {
+     "p": "¿Qué distingue simulación y trastorno facticio?",
+     "r": "La ganancia externa"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-23",
+   "nombre": "Trastornos disociativos y personalidad",
+   "resumen": "Amnesia, despersonalización, Ganser y diferencias entre trastornos de personalidad.",
+   "hechos": [
+    {
+     "texto": "El síndrome de Ganser se considera disociativo.",
+     "preguntas": [
+      "2009-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La personalidad múltiple se diagnosticaba en el eje I pese a su nombre.",
+     "preguntas": [
+      "2009-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amnesia disociativa impide recordar información personal, a menudo traumática.",
+     "preguntas": [
+      "2014-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amnesia disociativa generalizada es una pérdida transitoria de la memoria sobre el propio pasado.",
+     "preguntas": [
+      "2021-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La despersonalización es un trastorno disociativo.",
+     "preguntas": [
+      "2014-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la despersonalización no hay amnesia y se conserva el sentido de la realidad.",
+     "preguntas": [
+      "2011-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno esquizoide se distancia de los demás y expresa poca emoción.",
+     "preguntas": [
+      "2011-060",
+      "2013-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No desear relaciones íntimas es del esquizoide, no del esquizotípico.",
+     "preguntas": [
+      "2024-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno histriónico busca ser el centro, con teatralidad y seducción.",
+     "preguntas": [
+      "2013-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El narcisista explota a los demás para lograr sus fines.",
+     "preguntas": [
+      "2016-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El límite se caracteriza por conductas suicidas o autolesivas recurrentes.",
+     "preguntas": [
+      "2016-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es típica del trastorno límite la impulsividad y la baja tolerancia a la frustración.",
+     "preguntas": [
+      "2012-255"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sumisión y no expresar desacuerdo son del dependiente, no del límite.",
+     "preguntas": [
+      "2011-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El evitativo y el dependiente comparten inferioridad e hipersensibilidad a la crítica.",
+     "preguntas": [
+      "2011-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El obsesivo-compulsivo de la personalidad se pierde en detalles, normas y listas.",
+     "preguntas": [
+      "2014-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno obsesivo-compulsivo de la personalidad no tiene obsesiones ni compulsiones.",
+     "preguntas": [
+      "2014-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Kernberg desarrolló la difusión de identidad.",
+     "preguntas": [
+      "2023-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DSM-5 ofrece en la sección III un modelo híbrido de los trastornos de personalidad.",
+     "preguntas": [
+      "2023-142"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Grupos del DSM",
+     "puntos": [
+      "A: paranoide, esquizoide y esquizotípico.",
+      "B: antisocial, límite, histriónico y narcisista.",
+      "C: evitativo, dependiente y obsesivo-compulsivo."
+     ]
+    },
+    {
+     "titulo": "CIE-11",
+     "puntos": [
+      "Un solo diagnóstico por gravedad: leve, moderado o grave, con rasgos y un patrón límite opcional."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Trastorno de personalidad que prefiere la soledad",
+     "r": "Esquizoide"
+    },
+    {
+     "p": "Autor de la difusión de identidad",
+     "r": "Kernberg"
+    },
+    {
+     "p": "¿Hay obsesiones en el trastorno obsesivo-compulsivo de la personalidad?",
+     "r": "No"
+    },
+    {
+     "p": "¿Hay amnesia en la despersonalización?",
+     "r": "No"
+    },
+    {
+     "p": "Tres trastornos del grupo C",
+     "r": "Evitativo, dependiente y obsesivo-compulsivo"
+    },
+    {
+     "p": "¿Cómo clasifica la CIE-11 los trastornos de personalidad?",
+     "r": "Por gravedad"
+    }
+   ]
+  },
+  {
+   "id": "clinica_adultos-24",
+   "nombre": "Trastornos neurocognitivos y factores transdiagnósticos",
+   "resumen": "Diferenciar demencias por su curso y su síntoma inicial.",
+   "hechos": [
+    {
+     "texto": "La demencia vascular fluctúa y avanza en brotes.",
+     "preguntas": [
+      "2022-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La demencia frontotemporal avanza más deprisa que el alzhéimer y tiene menor supervivencia.",
+     "preguntas": [
+      "2022-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Frialdad emocional, conductas compulsivas y mal juicio orientan a una demencia frontotemporal.",
+     "preguntas": [
+      "2026-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dificultad para enfocar y mover los ojos no es típica del Parkinson.",
+     "preguntas": [
+      "2022-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las alucinaciones visuales no separan la demencia por cuerpos de Lewy de la del Parkinson.",
+     "preguntas": [
+      "2026-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Barlow propone como núcleos comunes autopreocupación, incontrolabilidad, conductas emocionales y evitación emocional.",
+     "preguntas": [
+      "2025-129"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Primer síntoma",
+     "puntos": [
+      "Alzhéimer: memoria. Frontotemporal: conducta o lenguaje. Lewy: atención fluctuante, alucinaciones y parkinsonismo."
+     ]
+    },
+    {
+     "titulo": "Lewy frente a Parkinson",
+     "puntos": [
+      "Regla de un año: en la demencia por cuerpos de Lewy, lo cognitivo aparece antes o en el primer año del parkinsonismo."
+     ]
+    },
+    {
+     "titulo": "DSM-5",
+     "puntos": [
+      "Mayor: pierde autonomía. Leve: la conserva con más esfuerzo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Demencia que evoluciona en brotes",
+     "r": "La vascular"
+    },
+    {
+     "p": "Demencia que empieza por la conducta",
+     "r": "La frontotemporal"
+    },
+    {
+     "p": "¿Qué separa Lewy de la demencia del Parkinson?",
+     "r": "El orden: la regla de un año"
+    },
+    {
+     "p": "Trastorno neurocognitivo que conserva la autonomía",
+     "r": "El leve"
+    },
+    {
+     "p": "Primer dominio afectado en el alzhéimer",
+     "r": "La memoria"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-002": "clinica_adultos-01",
+  "2009-003": "clinica_adultos-04",
+  "2009-005": "clinica_adultos-02",
+  "2009-008": "clinica_adultos-07",
+  "2009-009": "clinica_adultos-07",
+  "2009-011": "clinica_adultos-22",
+  "2009-013": "clinica_adultos-23",
+  "2009-014": "clinica_adultos-23",
+  "2009-016": "clinica_adultos-22",
+  "2009-019": "clinica_adultos-10",
+  "2009-020": "clinica_adultos-12",
+  "2009-024": "clinica_adultos-21",
+  "2009-032": "clinica_adultos-20",
+  "2009-033": "clinica_adultos-20",
+  "2009-034": "clinica_adultos-20",
+  "2009-035": "clinica_adultos-17",
+  "2009-036": "clinica_adultos-16",
+  "2009-037": "clinica_adultos-21",
+  "2009-038": "clinica_adultos-21",
+  "2009-041": "clinica_adultos-19",
+  "2009-042": "clinica_adultos-18",
+  "2009-043": "clinica_adultos-18",
+  "2009-044": "clinica_adultos-18",
+  "2009-045": "clinica_adultos-18",
+  "2009-046": "clinica_adultos-18",
+  "2009-062": "clinica_adultos-14",
+  "2009-122": "clinica_adultos-10",
+  "2009-135": "clinica_adultos-16",
+  "2009-208": "clinica_adultos-10",
+  "2010-029": "clinica_adultos-07",
+  "2010-030": "clinica_adultos-22",
+  "2010-031": "clinica_adultos-01",
+  "2010-035": "clinica_adultos-22",
+  "2010-036": "clinica_adultos-06",
+  "2010-037": "clinica_adultos-22",
+  "2010-038": "clinica_adultos-22",
+  "2010-040": "clinica_adultos-07",
+  "2010-043": "clinica_adultos-05",
+  "2010-046": "clinica_adultos-14",
+  "2010-074": "clinica_adultos-17",
+  "2010-075": "clinica_adultos-21",
+  "2010-076": "clinica_adultos-21",
+  "2010-078": "clinica_adultos-20",
+  "2010-079": "clinica_adultos-19",
+  "2010-080": "clinica_adultos-19",
+  "2010-081": "clinica_adultos-19",
+  "2010-082": "clinica_adultos-16",
+  "2010-083": "clinica_adultos-18",
+  "2010-084": "clinica_adultos-18",
+  "2010-085": "clinica_adultos-18",
+  "2010-087": "clinica_adultos-18",
+  "2011-056": "clinica_adultos-19",
+  "2011-057": "clinica_adultos-18",
+  "2011-058": "clinica_adultos-18",
+  "2011-059": "clinica_adultos-22",
+  "2011-060": "clinica_adultos-23",
+  "2011-061": "clinica_adultos-23",
+  "2011-062": "clinica_adultos-22",
+  "2011-063": "clinica_adultos-23",
+  "2011-064": "clinica_adultos-23",
+  "2011-069": "clinica_adultos-02",
+  "2011-070": "clinica_adultos-02",
+  "2011-071": "clinica_adultos-04",
+  "2011-072": "clinica_adultos-03",
+  "2011-075": "clinica_adultos-07",
+  "2011-080": "clinica_adultos-07",
+  "2011-082": "clinica_adultos-11",
+  "2011-083": "clinica_adultos-10",
+  "2011-087": "clinica_adultos-08",
+  "2011-089": "clinica_adultos-08",
+  "2011-092": "clinica_adultos-15",
+  "2011-094": "clinica_adultos-13",
+  "2011-095": "clinica_adultos-13",
+  "2011-096": "clinica_adultos-17",
+  "2011-097": "clinica_adultos-17",
+  "2011-098": "clinica_adultos-16",
+  "2011-099": "clinica_adultos-20",
+  "2011-130": "clinica_adultos-04",
+  "2011-161": "clinica_adultos-17",
+  "2011-171": "clinica_adultos-03",
+  "2011-172": "clinica_adultos-17",
+  "2012-048": "clinica_adultos-09",
+  "2012-051": "clinica_adultos-08",
+  "2012-054": "clinica_adultos-08",
+  "2012-055": "clinica_adultos-10",
+  "2012-060": "clinica_adultos-04",
+  "2012-061": "clinica_adultos-01",
+  "2012-062": "clinica_adultos-02",
+  "2012-064": "clinica_adultos-01",
+  "2012-068": "clinica_adultos-07",
+  "2012-069": "clinica_adultos-02",
+  "2012-082": "clinica_adultos-13",
+  "2012-083": "clinica_adultos-14",
+  "2012-096": "clinica_adultos-02",
+  "2012-100": "clinica_adultos-12",
+  "2012-255": "clinica_adultos-23",
+  "2013-078": "clinica_adultos-04",
+  "2013-079": "clinica_adultos-05",
+  "2013-080": "clinica_adultos-01",
+  "2013-081": "clinica_adultos-01",
+  "2013-082": "clinica_adultos-04",
+  "2013-085": "clinica_adultos-15",
+  "2013-088": "clinica_adultos-13",
+  "2013-089": "clinica_adultos-22",
+  "2013-090": "clinica_adultos-06",
+  "2013-091": "clinica_adultos-22",
+  "2013-098": "clinica_adultos-18",
+  "2013-099": "clinica_adultos-10",
+  "2013-100": "clinica_adultos-10",
+  "2013-101": "clinica_adultos-08",
+  "2013-102": "clinica_adultos-08",
+  "2013-103": "clinica_adultos-23",
+  "2013-104": "clinica_adultos-13",
+  "2013-105": "clinica_adultos-20",
+  "2013-106": "clinica_adultos-20",
+  "2013-107": "clinica_adultos-16",
+  "2013-108": "clinica_adultos-06",
+  "2013-109": "clinica_adultos-17",
+  "2013-110": "clinica_adultos-17",
+  "2013-112": "clinica_adultos-03",
+  "2013-113": "clinica_adultos-23",
+  "2013-116": "clinica_adultos-13",
+  "2013-118": "clinica_adultos-15",
+  "2013-119": "clinica_adultos-10",
+  "2013-120": "clinica_adultos-13",
+  "2013-130": "clinica_adultos-07",
+  "2013-143": "clinica_adultos-12",
+  "2013-179": "clinica_adultos-20",
+  "2013-187": "clinica_adultos-14",
+  "2013-224": "clinica_adultos-10",
+  "2014-150": "clinica_adultos-08",
+  "2014-182": "clinica_adultos-18",
+  "2014-191": "clinica_adultos-14",
+  "2014-192": "clinica_adultos-23",
+  "2014-196": "clinica_adultos-23",
+  "2014-197": "clinica_adultos-23",
+  "2014-198": "clinica_adultos-20",
+  "2014-199": "clinica_adultos-16",
+  "2014-200": "clinica_adultos-08",
+  "2014-202": "clinica_adultos-02",
+  "2014-203": "clinica_adultos-23",
+  "2014-205": "clinica_adultos-22",
+  "2014-206": "clinica_adultos-01",
+  "2014-207": "clinica_adultos-05",
+  "2014-208": "clinica_adultos-08",
+  "2014-209": "clinica_adultos-08",
+  "2014-211": "clinica_adultos-17",
+  "2014-213": "clinica_adultos-17",
+  "2014-214": "clinica_adultos-16",
+  "2014-215": "clinica_adultos-10",
+  "2014-217": "clinica_adultos-02",
+  "2014-223": "clinica_adultos-18",
+  "2014-224": "clinica_adultos-21",
+  "2015-117": "clinica_adultos-03",
+  "2015-118": "clinica_adultos-15",
+  "2015-119": "clinica_adultos-15",
+  "2015-120": "clinica_adultos-13",
+  "2015-121": "clinica_adultos-14",
+  "2015-122": "clinica_adultos-10",
+  "2015-123": "clinica_adultos-09",
+  "2015-124": "clinica_adultos-09",
+  "2015-125": "clinica_adultos-10",
+  "2015-126": "clinica_adultos-10",
+  "2015-127": "clinica_adultos-09",
+  "2015-160": "clinica_adultos-16",
+  "2015-174": "clinica_adultos-16",
+  "2016-128": "clinica_adultos-16",
+  "2016-172": "clinica_adultos-09",
+  "2016-174": "clinica_adultos-09",
+  "2016-175": "clinica_adultos-07",
+  "2016-176": "clinica_adultos-03",
+  "2016-177": "clinica_adultos-01",
+  "2016-178": "clinica_adultos-01",
+  "2016-179": "clinica_adultos-02",
+  "2016-181": "clinica_adultos-07",
+  "2016-182": "clinica_adultos-04",
+  "2016-183": "clinica_adultos-05",
+  "2016-184": "clinica_adultos-08",
+  "2016-186": "clinica_adultos-07",
+  "2016-189": "clinica_adultos-07",
+  "2016-190": "clinica_adultos-05",
+  "2016-192": "clinica_adultos-18",
+  "2016-193": "clinica_adultos-09",
+  "2016-194": "clinica_adultos-09",
+  "2016-195": "clinica_adultos-09",
+  "2016-197": "clinica_adultos-17",
+  "2016-198": "clinica_adultos-20",
+  "2016-199": "clinica_adultos-20",
+  "2016-200": "clinica_adultos-17",
+  "2016-202": "clinica_adultos-20",
+  "2016-203": "clinica_adultos-20",
+  "2016-206": "clinica_adultos-23",
+  "2016-207": "clinica_adultos-23",
+  "2016-210": "clinica_adultos-14",
+  "2016-226": "clinica_adultos-05",
+  "2016-227": "clinica_adultos-14",
+  "2017-077": "clinica_adultos-04",
+  "2017-079": "clinica_adultos-03",
+  "2017-084": "clinica_adultos-20",
+  "2017-086": "clinica_adultos-10",
+  "2017-097": "clinica_adultos-07",
+  "2017-099": "clinica_adultos-18",
+  "2017-103": "clinica_adultos-15",
+  "2017-113": "clinica_adultos-08",
+  "2017-114": "clinica_adultos-08",
+  "2017-116": "clinica_adultos-10",
+  "2017-117": "clinica_adultos-08",
+  "2017-118": "clinica_adultos-17",
+  "2017-165": "clinica_adultos-14",
+  "2017-172": "clinica_adultos-16",
+  "2021-049": "clinica_adultos-04",
+  "2021-069": "clinica_adultos-13",
+  "2021-073": "clinica_adultos-06",
+  "2021-074": "clinica_adultos-06",
+  "2021-079": "clinica_adultos-16",
+  "2021-081": "clinica_adultos-13",
+  "2021-083": "clinica_adultos-11",
+  "2021-084": "clinica_adultos-14",
+  "2021-085": "clinica_adultos-15",
+  "2021-090": "clinica_adultos-16",
+  "2021-091": "clinica_adultos-21",
+  "2021-092": "clinica_adultos-21",
+  "2021-093": "clinica_adultos-20",
+  "2021-095": "clinica_adultos-17",
+  "2021-098": "clinica_adultos-23",
+  "2022-079": "clinica_adultos-14",
+  "2022-082": "clinica_adultos-08",
+  "2022-084": "clinica_adultos-08",
+  "2022-087": "clinica_adultos-24",
+  "2022-088": "clinica_adultos-24",
+  "2022-090": "clinica_adultos-24",
+  "2022-093": "clinica_adultos-17",
+  "2022-098": "clinica_adultos-02",
+  "2022-099": "clinica_adultos-04",
+  "2022-100": "clinica_adultos-10",
+  "2022-101": "clinica_adultos-22",
+  "2022-102": "clinica_adultos-06",
+  "2022-103": "clinica_adultos-22",
+  "2022-105": "clinica_adultos-20",
+  "2022-110": "clinica_adultos-20",
+  "2022-127": "clinica_adultos-11",
+  "2022-141": "clinica_adultos-16",
+  "2022-144": "clinica_adultos-22",
+  "2022-152": "clinica_adultos-20",
+  "2022-202": "clinica_adultos-10",
+  "2023-025": "clinica_adultos-22",
+  "2023-026": "clinica_adultos-16",
+  "2023-033": "clinica_adultos-09",
+  "2023-035": "clinica_adultos-10",
+  "2023-036": "clinica_adultos-08",
+  "2023-038": "clinica_adultos-10",
+  "2023-039": "clinica_adultos-11",
+  "2023-040": "clinica_adultos-10",
+  "2023-043": "clinica_adultos-06",
+  "2023-044": "clinica_adultos-02",
+  "2023-045": "clinica_adultos-03",
+  "2023-047": "clinica_adultos-04",
+  "2023-048": "clinica_adultos-20",
+  "2023-049": "clinica_adultos-20",
+  "2023-050": "clinica_adultos-20",
+  "2023-051": "clinica_adultos-15",
+  "2023-052": "clinica_adultos-13",
+  "2023-053": "clinica_adultos-14",
+  "2023-062": "clinica_adultos-16",
+  "2023-068": "clinica_adultos-18",
+  "2023-142": "clinica_adultos-23",
+  "2023-196": "clinica_adultos-23",
+  "2023-208": "clinica_adultos-01",
+  "2024-054": "clinica_adultos-23",
+  "2024-070": "clinica_adultos-06",
+  "2024-074": "clinica_adultos-05",
+  "2024-079": "clinica_adultos-08",
+  "2024-080": "clinica_adultos-11",
+  "2024-084": "clinica_adultos-02",
+  "2024-085": "clinica_adultos-12",
+  "2024-094": "clinica_adultos-08",
+  "2024-099": "clinica_adultos-12",
+  "2024-100": "clinica_adultos-12",
+  "2024-101": "clinica_adultos-17",
+  "2024-115": "clinica_adultos-06",
+  "2024-119": "clinica_adultos-17",
+  "2024-120": "clinica_adultos-16",
+  "2024-121": "clinica_adultos-16",
+  "2024-122": "clinica_adultos-01",
+  "2024-123": "clinica_adultos-04",
+  "2024-124": "clinica_adultos-03",
+  "2024-150": "clinica_adultos-19",
+  "2024-152": "clinica_adultos-09",
+  "2024-154": "clinica_adultos-11",
+  "2024-157": "clinica_adultos-10",
+  "2025-081": "clinica_adultos-03",
+  "2025-082": "clinica_adultos-09",
+  "2025-109": "clinica_adultos-17",
+  "2025-110": "clinica_adultos-16",
+  "2025-111": "clinica_adultos-17",
+  "2025-112": "clinica_adultos-17",
+  "2025-113": "clinica_adultos-05",
+  "2025-116": "clinica_adultos-05",
+  "2025-117": "clinica_adultos-12",
+  "2025-118": "clinica_adultos-05",
+  "2025-120": "clinica_adultos-19",
+  "2025-123": "clinica_adultos-07",
+  "2025-126": "clinica_adultos-07",
+  "2025-129": "clinica_adultos-24",
+  "2025-134": "clinica_adultos-11",
+  "2025-136": "clinica_adultos-10",
+  "2025-160": "clinica_adultos-15",
+  "2025-161": "clinica_adultos-15",
+  "2025-171": "clinica_adultos-15",
+  "2026-085": "clinica_adultos-06",
+  "2026-086": "clinica_adultos-06",
+  "2026-091": "clinica_adultos-09",
+  "2026-092": "clinica_adultos-13",
+  "2026-094": "clinica_adultos-16",
+  "2026-095": "clinica_adultos-17",
+  "2026-098": "clinica_adultos-17",
+  "2026-101": "clinica_adultos-21",
+  "2026-102": "clinica_adultos-21",
+  "2026-104": "clinica_adultos-12",
+  "2026-105": "clinica_adultos-12",
+  "2026-106": "clinica_adultos-12",
+  "2026-112": "clinica_adultos-09",
+  "2026-113": "clinica_adultos-11",
+  "2026-115": "clinica_adultos-09",
+  "2026-116": "clinica_adultos-22",
+  "2026-117": "clinica_adultos-22",
+  "2026-124": "clinica_adultos-07",
+  "2026-125": "clinica_adultos-07",
+  "2026-132": "clinica_adultos-10",
+  "2026-133": "clinica_adultos-10",
+  "2026-134": "clinica_adultos-14",
+  "2026-135": "clinica_adultos-15",
+  "2026-136": "clinica_adultos-24",
+  "2026-148": "clinica_adultos-19",
+  "2026-150": "clinica_adultos-19",
+  "2026-151": "clinica_adultos-19",
+  "2026-203": "clinica_adultos-24"
+ }
+}

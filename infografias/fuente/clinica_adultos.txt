@@ -1,0 +1,199 @@
+@clinica_adultos-01|Tipo o modelo|Rasgo|Dato
+a1=Sangre e inyecciones; a2=Situacional; a3=Fobia específica en general; a4=Modelo de Reiss
+b1=Respuesta bifásica; b2=Túneles, puentes, ascensores; b3=Ataque de pánico situacional; b4=Expectativas de ansiedad y peligro
+c1=Suben y luego caen presión y pulso; c2=Inicio más tardío; c3=Inicio entre los 7 y los 11 años; c4=Sensibilidad a la ansiedad; c5=Diagnóstico secundario frecuente
+a1>b1 se distingue por 1; a2>b2 incluye 4; a2>c2 tiene un 3; a3>b3 cursa con 8; a3>c3 tiene su 2; a3>c5 es un 5; a4>b4 usa 9; b1>c1 consiste en 1; b4>c4 se completa con 12
+T Trastorno|Etapa de inicio
+r Fobia específica|Infancia|7
+r Fobia social|Adolescencia|7
+r Ansiedad generalizada|La última|7
+@clinica_adultos-02|Cuadro|Criterio o rasgo|Detalle
+a1=Trastorno de pánico; a2=Agorafobia; a3=Tipos de ataque
+b1=Ataques inesperados; b2=Causa médica o sustancia; b3=Miedo a lugares públicos; b4=Limitado situacionalmente; b5=Predispuesto situacionalmente
+c1=4 de 13 síntomas; c2=Hay que excluirla; c3=Evitación; c4=Aparece justo tras la señal; c5=Típico del pánico con agorafobia; c6=Ansiedad de separación infantil; c7=Diagnóstico independiente
+a1>b1 exige 1; a1>b2 obliga a revisar la 2; a2>b3 es el 7; a3>b4 incluyen el 5; a3>b5 incluyen el 6; b1>c1 cada ataque: 12; b2>c2 porque 2; b3>c3 lleva a la 7; b4>c4 porque 5; b5>c5 es 6; a2>c6 vulnerabilidad: 9; a2>c7 es un 14
+T Pregunta|Respuesta
+r ¿Ver sangre es agorafobia?|No|8
+r Comorbilidad médica|Elevada|11
+@clinica_adultos-03|Aspecto|Dato|Consecuencia
+a1=Inicio; a2=Comorbilidad; a3=Regulación emocional; a4=Criterios del DSM-5
+b1=Adolescencia; b2=Personalidad evitativa; b3=Rara vez aislada; b4=Supresión expresiva; b5=Miedo a ser evaluado; b6=Especificador «solo de actuación»
+c1=Más frecuente en mujeres; c2=Más gravedad; c3=6 meses o más; c4=Sin exigir reconocer el exceso; c5=Desaparece el subtipo generalizado
+a1>b1 sobre todo en la 1; a2>b2 se solapa con la 4; a2>b3 porque es 6; a3>b4 usan la 7; a4>b5 piden 9; a4>b6 añaden el 10; a1>c1 además es 2; b2>c2 juntas indican 5; b5>c3 durante 9; a4>c4 van 8; b6>c5 porque 10
+T Comorbilidad|Grupo
+r Depresión|Ánimo|11
+r Alcohol|Consumo|11
+@clinica_adultos-04|Aspecto|Contenido|Detalle
+a1=Síntoma central; a2=Criterios; a3=Modelos
+b1=Preocupación excesiva; b2=6 meses; b3=Irritabilidad y fatiga; b4=Borkovec; b5=Wells
+c1=Sin evitación conductual clara; c2=3 síntomas en adultos; c3=Reduce la activación de las imágenes; c4=Preocupación tipo 2; c5=Depresión comórbida; c6=El dolor de cabeza no cuenta
+a1>b1 es la 1; a2>b2 exigen 2; a2>b3 incluyen 3,9; a3>b4 destaca el de 7; a3>b5 destaca el de 8; b1>c1 cursa 5; b3>c2 se piden 10; b4>c3 la preocupación 7; b5>c4 subraya la 8; a1>c5 se une a 6; a2>c6 en la lista, 4
+T Modelo|Idea
+r Dugas|Intolerancia a la incertidumbre|11
+r Barlow|Aprensión ansiosa|11
+@clinica_adultos-05|Aspecto|Elemento|Detalle
+a1=Síntomas; a2=Modelo cognitivo; a3=Comorbilidad; a4=Clasificación
+b1=Obsesión; b2=Compulsión; b3=Responsabilidad excesiva; b4=Depresión; b5=Tics; b6=Capítulo propio
+c1=Producto de la propia mente; c2=Repetir para calmarse; c3=Creencia central; c4=La principal en adultos; c5=En torno al 30 %; c6=Fuera de los trastornos de ansiedad; c7=Más de 1 hora al día
+a1>b1 incluyen la 1,11; a1>b2 incluyen la 1,11; a2>b3 destaca la 4; a3>b4 incluye la 6; a3>b5 incluye los 7; a4>b6 tiene 13; b1>c1 se reconoce como 2; b2>c2 consiste en 1; b3>c3 es la 4; b4>c4 es 6; b5>c5 afectan a 7; b6>c6 queda 13; a1>c7 ocupan 11
+T Dato|Valor
+r Sexo|Prevalencia parecida|5
+r Insight bajo|Más comorbilidad|8
+@clinica_adultos-06|Trastorno|Rasgo|Clasificación
+a1=Dismorfia corporal; a2=Acumulación; a3=Tricotilomanía; a4=Hipocondría; a5=Integridad corporal
+b1=Defecto leve o inexistente; b2=Por poderes; b3=Dificultad para renunciar a objetos; b4=Forma pasiva; b5=Arrancarse el pelo; b6=Deseo de tener una discapacidad
+c1=Antes, somatoforme; c2=Antes, control de impulsos; c3=Espectro obsesivo en la CIE-11; c4=Amontonar sin intención; c5=Defecto en otra persona
+a1>b1 preocupa un 1; a1>b2 puede ser 4; a2>b3 exige 7; a2>b4 puede tener 8; a3>b5 consiste en 6; a5>b6 es un 10; a1>c1 estaba 2; a3>c2 estaba 5; a4>c3 pertenece al 9; b4>c4 es 8; b2>c5 preocupa un 4
+T Manual|Capítulo obsesivo-compulsivo
+r DSM-5|Incluye la excoriación|12
+r CIE-11|Añade la hipocondría|13
+@clinica_adultos-07|Cuadro|Rasgo|Detalle
+a1=Estrés postraumático; a2=Estrés agudo; a3=Forma compleja (CIE-11); a4=Adaptación
+b1=Reexperimentación; b2=Futuro acortado; b3=Inicio demorado; b4=Hasta 1 mes; b5=Mala regulación del afecto; b6=Autoconcepto negativo; b7=Estresor como un despido
+c1=Flashback; c2=Al menos 6 meses después; c3=Problemas de relación; c4=Tristeza y preocupación; c5=Agresión sexual, más riesgo; c6=Dos memorias de Brewin
+a1>b1 síntoma nuclear 1; a1>b2 es típica la sensación de 4; a1>b3 puede tener 6; b1>c1 como en el 2; b3>c2 aparece 6; a2>b4 se diagnostica 7,14; a3>b5 añade 11; a3>b6 añade 11; a3>c3 añade 11; a4>b7 sigue a un 13; b7>c4 provoca 13; a1>c5 tras una 8; a1>c6 se explica con las 12
+T Grupo de síntomas|Ejemplo del bloque
+r Intrusión|Recuerdos y pesadillas|1,16
+r Evitación|Uno de los cuatro grupos|16
+r Alerta|Uno de los cuatro grupos|16
+@clinica_adultos-08|Diagnóstico|Criterio|Detalle
+a1=Episodio depresivo mayor; a2=Depresión recurrente; a3=Depresión doble; a4=Melancolía; a5=Disfórico premenstrual
+b1=Ánimo deprimido o anhedonia; b2=5 de 9 síntomas; b3=Dos episodios; b4=Depresión mayor y distimia; b5=Anhedonia marcada; b6=Registros diarios
+c1=Pérdida del disfrute; c2=Durante 2 semanas; c3=Separados dos meses; c4=Término de investigación; c5=Empeora por la mañana; c6=Al menos dos ciclos
+a1>b1 exige 1; a1>b2 exige 15; a2>b3 exige 3; a3>b4 une 5; a4>b5 cursa con 7; a5>b6 se confirma con 11; b1>c1 la anhedonia es 2; b2>c2 presentes 15; b3>c3 quedan 3; b4>c4 es un 6; b5>c5 además 17; b6>c6 durante 11
+T Cuadro|Asociación
+r Trastorno estacional|Fototerapia|13
+r Síndrome de Cotard|Episodio depresivo mayor|14
+@clinica_adultos-09|Aspecto|Concepto|Dato
+a1=Epidemiología; a2=Curso; a3=Modelos
+b1=Sexo; b2=Edad de riesgo; b3=Remisión total; b4=Recuperación; b5=Kindling; b6=Lewinsohn; b7=Beck
+c1=Doble en mujeres; c2=De 25 a 45 años; c3=Dos meses sin síntomas; c4=6 meses y buen funcionamiento; c5=Bastan estresores menores; c6=Causas ambientales; c7=Esquemas latentes
+a1>b1 varía por 1; a1>b2 varía por 2; a2>b3 distingue la 6,15; a2>b4 distingue la 7,15; a2>b5 se agrava por 8; a3>b6 incluyen el de 10; a3>b7 incluyen el de 11; b1>c1 es el 1; b2>c2 va 2; b3>c3 exige 6; b4>c4 exige 7; b5>c5 después 8; b6>c6 señala 10; b7>c7 propone 11
+T Predictor de recurrencia|Efecto
+r Episodios previos|Aumentan el riesgo|4
+r Síntomas residuales|Predicen la recurrencia|5
+@clinica_adultos-10|Diagnóstico|Requisito|Detalle
+a1=Bipolar I; a2=Bipolar II; a3=Ciclotimia; a4=Ciclador rápido
+b1=Episodio maníaco; b2=Hipomanía; b3=Depresión mayor; b4=Síntomas que no completan episodios; b5=Cuatro episodios
+c1=1 semana u hospitalización; c2=4 días sin psicosis; c3=2 años en adultos; c4=En 12 meses; c5=Peor pronóstico; c6=Excluye el bipolar II
+a1>b1 basta un 1; a2>b2 exige 2; a2>b3 exige 2; a3>b4 alterna 7; a4>b5 presenta 10; b1>c1 dura 23; b1>c6 y 3; b2>c2 dura 4; b4>c3 durante 24; b5>c4 ocurren 10; a1>c5 tiene 17
+T Dato|Valor
+r Sexo|Igual en ambos|12
+r Edad de inicio|De 20 a 25 años|13
+r Suicidio|De 20 a 30 veces más|19
+@clinica_adultos-11|Trastorno|Rasgo|Detalle
+a1=Depresión bipolar; a2=Depresión unipolar
+b1=Síntomas atípicos; b2=Episodios más cortos; b3=Más episodios en la vida; b4=Más frecuente; b5=Pareja más estable; b6=Historia familiar
+c1=Hipersomnia; c2=Hiperfagia; c3=Ánimo reactivo; c4=Un 7 % anual; c5=Un 0,6 % anual
+a1>b1 más a menudo 1; a1>b2 tiene 2; a1>b3 tiene 3; a1>b6 orienta la 6; a2>b4 es 4; a2>b5 tiene 5; b1>c1 como 7; b1>c2 como 7; b1>c3 como 8; b4>c4 con 4; a1>c5 con 4
+T Señal de bipolaridad|Sentido
+r Inicio|Temprano|6
+r Respuesta a antidepresivos|Mala|6
+@clinica_adultos-12|Aspecto|Concepto|Detalle
+a1=Epidemiología; a2=Teorías; a3=Psicosis; a4=Definiciones
+b1=Hombres; b2=Mujeres; b3=Joiner; b4=O'Connor; b5=Klonsky y May; b6=Primeros años; b7=Autolesión no suicida
+c1=Más muertes; c2=Más intentos; c3=Carga y no pertenencia; c4=Motivacional-volitivo; c5=Tres pasos; c6=Mayor riesgo; c7=Alivio durante o poco después
+a1>b1 distingue 1; a1>b2 distingue 1; a2>b3 incluyen la de 11; a2>b4 incluyen la de 12; a2>b5 incluyen la de 13; a3>b6 vigilar los 9; a4>b7 incluyen la 4; b1>c1 tienen 1; b2>c2 tienen 1; b3>c3 une 11; b4>c4 propone el 12; b5>c5 describen 13; b6>c6 son de 9; b7>c7 da 4
+T Idea clave|Dato
+r Preguntar por el suicidio|No lo provoca|14
+r Mejor predictor|Un intento previo|15
+@clinica_adultos-13|Dimensión o subtipo|Síntoma|Dato
+a1=Positivos; a2=Negativos; a3=Cognitivos; a4=Subtipos del DSM-IV
+b1=Alucinaciones; b2=Anhedonia; b3=Memoria verbal; b4=Velocidad de procesamiento; b5=Desorganizado; b6=Paranoide
+c1=Voces que hablan al paciente; c2=Posible vulnerabilidad; c3=Predominan en la fase residual; c4=Equivale a la hebefrenia; c5=Alucinaciones auditivas; c6=Suprimidos después
+a1>b1 incluyen 1; a2>b2 incluyen la 6; a3>b3 falla la 7; a3>b4 falla la 7; a4>b5 incluyen el 3; a4>b6 incluyen el 4; b1>c1 sobre todo 2; b2>c2 como rasgo 6; a2>c3 son los que 8; b5>c4 es el que 3; b6>c5 se define por 4; a4>c6 quedaron 10
+T Criterio|Duración
+r Síntomas activos|1 mes|12
+r Signos continuos|6 meses|13
+@clinica_adultos-14|Aspecto|Factor|Dato
+a1=Epidemiología; a2=Pronóstico; a3=Modelo de Zubin; a4=Familia
+b1=Hombres; b2=Familiares de primer grado; b3=Síntomas negativos iniciales; b4=Buen ajuste previo; b5=Vulnerabilidad permanente; b6=Emoción expresada
+c1=Inicio más temprano; c2=Riesgo en torno al 10 %; c3=Peor evolución; c4=Mejor evolución; c5=El trastorno no es crónico; c6=Hostilidad y sobreimplicación
+a1>b1 distingue a los 2; a1>b2 distingue a los 4; a2>b3 influyen los 7; a2>b4 influye el 12; a3>b5 propone una 14; a4>b6 se mide la 11; b1>c1 tienen un 2; b2>c2 tienen un 4; b3>c3 indican 7; b4>c4 indica 12; b5>c5 por eso 9; b6>c6 incluye 11
+T Dato|Valor
+r Prevalencia|1 %|4
+r Estación del nacimiento|Efecto más consistente|5
+@clinica_adultos-15|Trastorno|Duración|Rasgo
+a1=Psicótico breve; a2=Esquizofreniforme; a3=Esquizofrenia; a4=Esquizoafectivo; a5=Delirante; a6=Alto riesgo
+b1=De 1 día a 1 mes; b2=De 1 a 6 meses; b3=Más de 6 meses; b4=2 semanas de psicosis sin afecto; b5=1 mes o más; b6=Síntomas atenuados
+c1=Más en mujeres; c2=Menos síntomas negativos; c3=Funcionamiento conservado; c4=Erotomanía; c5=El grupo más frecuente; c6=Ideación suicida en más de la mitad
+a1>b1 dura 1; a2>b2 dura 3; a3>b3 dura 11; a4>b4 exige 7; a5>b5 dura 12; a6>b6 incluye 9; a1>c1 es 2; a4>c1 afecta 8; a2>c2 cursa con 4; a5>c3 tiene el 5; a5>c4 puede ser 6; b6>c5 son 9; a6>c6 presenta 10
+T Grupo de alto riesgo|Transición
+r Síntomas atenuados|No es la mayor|9
+r Psicosis breve intermitente|La mayor|13
+@clinica_adultos-16|Aspecto|Elemento|Detalle
+a1=Criterios; a2=Tipos; a3=Curso; a4=Gravedad
+b1=Restricción y miedo a engordar; b2=Imagen corporal alterada; b3=Restrictivo; b4=Compulsivo-purgativo; b5=Atípica; b6=Mortalidad elevada; b7=Pérdida rápida de peso
+c1=Amenorrea eliminada; c2=Dieta, ayuno y ejercicio; c3=Atracones y purgas; c4=Peso normal o alto; c5=Complicaciones médicas y suicidio; c6=Derivar a urgencias; c7=Perfeccionismo y rigidez
+a1>b1 incluyen 1; a1>b2 incluyen la 1; a1>c1 desde el DSM-5, 3; a2>b3 incluyen el 6,20; a2>b4 incluyen el 5,20; a2>b5 además, la 8; a3>b6 tiene una 9; a4>b7 preocupa la 18; b3>c2 compensa con 6; b3>c7 se une a 7; b4>c3 cursa con 5; b5>c4 tiene 8; b6>c5 por 9; b7>c6 obliga a 18
+T Cifra|Significado
+r 18,5|Punto de corte de la CIE-11 en adultos|4
+r De 0,5 a 1 kg|Recuperación semanal en el hospital|19
+@clinica_adultos-17|Trastorno|Rasgo|Dato
+a1=Bulimia; a2=Atracón; a3=Purgas sin atracones; a4=Evitación y restricción
+b1=Pérdida de control; b2=Conductas compensatorias; b3=Sin compensación; b4=Otro especificado; b5=Rechazo sensorial
+c1=Impulsividad; c2=1 vez por semana, 3 meses; c3=Trastorno por purgas; c4=Aspecto, color u olor; c5=Gravedad según frecuencia; c6=No importa el peso
+a1>b1 hay 2; a1>b2 hay 1; a2>b1 hay 2; a2>b3 cursa 3; a3>b4 entra en 13; a4>b5 se basa en un 16; a1>c1 es frecuente la 4; b1>c2 mínimo: 20; b2>c5 marcan la 8,21; b4>c3 como 13; b5>c4 por 16; b5>c6 porque 16
+T Gravedad de la bulimia|Conductas por semana
+r Leve|De 1 a 3|21
+r Moderada|De 4 a 7|21
+r Grave|De 8 a 13|8,21
+r Extrema|14 o más|21
+@clinica_adultos-18|Sustancia|Cuadro|Detalle
+a1=Alcohol; a2=Cocaína; a3=Cannabis; a4=LSD
+b1=Delirium tremens; b2=Alucinosis alcohólica; b3=Wernicke-Korsakoff; b4=Crash; b5=Síndrome amotivacional; b6=Flashbacks
+c1=Entre el segundo y cuarto día; c2=Tras días de consumo intenso; c3=Trastorno amnésico; c4=Abatimiento, fatiga y más apetito; c5=La droga ilegal más consumida; c6=Quita hambre y sed
+a1>b1 su abstinencia puede causar 7; a1>b2 puede causar 9; a1>b3 puede causar 10; a2>b4 deja un 4; a3>b5 se asocia al 2; a4>b6 puede dejar 6; b1>c1 empieza 8; b2>c2 aparece 9; b3>c3 es un 10; b4>c4 con 4,5; a3>c5 es 1; a2>c6 su consumo 3
+T Tipo de Jellinek|Rasgo
+r Gamma|Pérdida de control|17
+r Delta|Consumo diario, sin poder abstenerse|12,17
+r Épsilon|Episódico|17
+@clinica_adultos-19|Aspecto|Elemento|Detalle
+a1=Clasificación; a2=Fases de Custer; a3=Mantenimiento; a4=Comorbilidad
+b1=DSM-IV; b2=DSM-5; b3=Ganancia; b4=Pérdida; b5=Desesperación; b6=Razón variable; b7=Ilusión de control
+c1=Control de los impulsos; c2=Única adicción conductual; c3=Personalidad antisocial; c4=Más trastornos afectivos en mujeres; c5=Sesgo típico; c6=Primera fase
+a1>b1 en el 2; a1>b2 en el 1; b1>c1 estaba en 2; b2>c2 es la 1; a2>b3 empiezan por 5; a2>b4 siguen con 5; a2>b5 acaban en 5; b3>c6 es la 5; a3>b6 lo refuerza la 6; a3>b7 influye la 7; b7>c5 es su 7; a4>c3 incluye la 8; a4>c4 hay 9
+T Gravedad|Criterios
+r Leve|4-5|10
+r Moderado|6-7|3,10
+r Grave|8-9|10
+@clinica_adultos-20|Grupo|Trastorno|Dato
+a1=Disfunciones; a2=Dolor; a3=Parafilias; a4=Identidad de género
+b1=Eyaculación precoz; b2=Anorgasmia; b3=Deseo hipoactivo; b4=Dispareunia; b5=Vaginismo; b6=Voyeurismo; b7=Discordancia de género
+c1=La más frecuente en varones; c2=Más en mujeres; c3=La juzga el clínico en el varón; c4=Unidas en el DSM-5; c5=A escondidas; c6=Fuera de los trastornos mentales; c7=Según la fase de la respuesta
+a1>b1 incluyen la 3; a1>b2 incluyen la 4; a1>b3 incluyen el 6; a2>b4 incluye la 9; a2>b5 incluye el 10; a3>b6 incluyen el 13; a4>b7 en la CIE-11 23; b1>c1 es 3; b2>c2 ocurre 4; b3>c3 la deficiencia 7; b4>c4 aparecen 20; b5>c4 aparecen 20; b6>c5 actúa 13; b7>c6 queda 23; a1>c7 se clasifican 2
+T Clave diagnóstica|Interpretación
+r Sin erección nocturna nunca|Causa orgánica probable|11
+r Conducta sexual atípica|No implica disforia|17
+@clinica_adultos-21|Trastorno|Síntoma o fase|Detalle
+a1=Narcolepsia; a2=Sonambulismo; a3=Conducta del sueño REM; a4=Apnea; a5=Kleine-Levin
+b1=Cataplejía; b2=Alucinaciones hipnagógicas; b3=Obesidad; b4=Sueño lento profundo; b5=Pausas respiratorias; b6=Somnolencia excesiva
+c1=Emociones intensas; c2=Déficit de hipocretina; c3=Puede anticipar el Parkinson; c4=Más de 10 segundos; c5=Varones adolescentes
+a1>b1 presenta 2; a1>b2 presenta 1; a1>b3 se asocia a 4; a2>b4 ocurre en 6; a4>b5 consiste en 8; a5>b6 cursa con 9; b1>c1 la desencadenan 3; b1>c2 se debe al 12; a3>c3 es la que 10; b5>c4 duran 8; b6>c5 sobre todo en 14
+T Fase|Parasomnias
+r No REM|Sonambulismo y terrores|13
+r REM|Pesadillas y trastorno de conducta|13
+@clinica_adultos-22|Trastorno|Rasgo|Detalle
+a1=Conversión; a2=Hipocondría; a3=Síntomas somáticos; a4=Facticio; a5=Psicosomático
+b1=Función motora o sensorial; b2=Interpreta mal sensaciones; b3=Reacción desproporcionada; b4=Engaño; b5=Daño fisiológico
+c1=Simula un cuadro neurológico; c2=Mejor si es precoz; c3=Ansiedad por enfermedad; c4=6 meses; c5=Sin recompensa externa; c6=Se diagnostica al autor
+a1>b1 altera la 4; a2>b2 es quien 7; a3>b3 muestra 12,17; a4>b4 hay 20; a5>b5 existe 2; b1>c1 así 4; a1>c2 el pronóstico es 6; b2>c3 hoy suele ser 18; b3>c4 durante 17; b4>c5 pero 20; a4>c6 si se aplica a otro 15
+T Engaño|Ganancia externa
+r Facticio|No|20
+r Simulación|Sí|20
+@clinica_adultos-23|Grupo|Trastorno|Rasgo
+a1=Disociativos; a2=Grupo A; a3=Grupo B; a4=Grupo C
+b1=Amnesia disociativa; b2=Despersonalización; b3=Esquizoide; b4=Límite; b5=Histriónico; b6=Narcisista; b7=Dependiente; b8=Obsesivo-compulsivo
+c1=Olvida datos personales; c2=Conserva la realidad; c3=No desea intimidad; c4=Autolesiones e impulsividad; c5=Quiere ser el centro; c6=Explota a los demás; c7=Sumisión; c8=Sin obsesiones ni compulsiones
+a1>b1 incluyen la 3; a1>b2 incluyen la 5; a2>b3 incluye el 19; a3>b4 incluye el 20; a3>b5 incluye el 20; a3>b6 incluye el 20; a4>b7 incluye el 21; a4>b8 incluye el 21; b1>c1 la persona 3; b2>c2 la persona 6; b3>c3 la persona 8; b4>c4 presenta 11,12; b5>c5 la persona 9; b6>c6 la persona 10; b7>c7 muestra 13; b8>c8 cursa 16
+T Marco|Propuesta
+r DSM-5, sección III|Modelo híbrido|18
+r Clasificación de la OMS|Gravedad y rasgos|22
+@clinica_adultos-24|Demencia|Primer signo|Curso o clave
+a1=Alzhéimer; a2=Vascular; a3=Frontotemporal; a4=Cuerpos de Lewy
+b1=Memoria; b2=Brotes; b3=Conducta y frialdad; b4=Atención fluctuante; b5=Alucinaciones visuales
+c1=Deterioro fluctuante; c2=Avance más rápido; c3=No la separan del Parkinson; c4=Regla de un año
+a1>b1 empieza por la 7; a2>b2 avanza en 1; a3>b3 empieza por 3,7; a4>b4 cursa con 7; a4>b5 cursa con 7; b2>c1 da un 1; a3>c2 tiene un 2; b5>c3 pero 5; a4>c4 se distingue por la 8
+T Trastorno neurocognitivo|Autonomía
+r Mayor|Se pierde|9
+r Leve|Se conserva con esfuerzo|9

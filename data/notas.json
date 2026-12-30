@@ -65,6 +65,14 @@
    "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
    "revisada": false,
    "aviso": ""
+  },
+  "2014-214": {
+   "estado": "desactualizada",
+   "nota": "La pregunta se refiere al DSM-IV-TR. El DSM-5 (2013) eliminó la amenorrea de los criterios de la anorexia nerviosa.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
   }
  }
 }
