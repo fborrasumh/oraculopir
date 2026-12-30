@@ -1,0 +1,96 @@
+@basica-01|Aspecto|Concepto|Rasgo
+a1=Procedimiento; a2=Teoría; a3=Fenómeno
+b1=Huella; b2=Hacia atrás; b3=Orden superior; b4=Aversión al sabor; b5=Rescorla y Wagner; b6=Mackintosh; b7=Ensombrecimiento; b8=Extinción
+c1=Intervalo vacío; c2=Primero lo incondicionado; c3=Sin incondicionado primario; c4=Intervalos largos; c5=Sorpresa; c6=Atención al predictor válido; c7=Gana el más saliente; c8=Aprendizaje nuevo
+a1>b1 incluye la 3; a1>b2 incluye el 4; a1>b3 incluye el 5; a1>b4 incluye la 7; a2>b5 incluye la de 9; a2>b6 incluye la de 10; a3>b7 incluye el 11; a3>b8 incluye la 13; b1>c1 deja un 3; b2>c2 porque 4; b3>c3 porque 5; b4>c4 admite 7; b5>c5 destaca la 9; b6>c6 destaca la 10; b7>c7 porque 11; b8>c8 es un 13
+T Proceso oponente|Papel
+r A|Respuesta al estímulo|17
+r B|Reacción contraria|17
+@basica-02|Proceso|Contingencia|Efecto
+a1=Refuerzo; a2=Castigo; a3=Antecedente; a4=Conducta verbal
+b1=Refuerzo positivo; b2=Refuerzo negativo; b3=Castigo positivo; b4=Omisión; b5=Estímulo discriminativo; b6=Tacto; b7=Conducta gobernada por reglas
+c1=Aumenta la conducta; c2=Retira algo aversivo; c3=Reduce la conducta; c4=Retira algo agradable; c5=Señala la contingencia; c6=Nombra algo; c7=Menos sensible al ambiente
+a1>b1 puede ser 18; a1>b2 puede ser 4; a2>b3 puede ser 18; a2>b4 incluye la 7; a3>b5 incluye el 10; a4>b6 incluye el 14; a4>b7 da lugar a la 15; b1>c1 según 18; b2>c1 también 4; b2>c2 porque 4; b3>c3 según 18; b4>c4 porque 7; b5>c5 y 10; b6>c6 porque 17; b7>c7 es 15
+T Conducta|Consecuencia
+r Escape|Termina lo aversivo|5
+r Evitación pasiva|No hacer lo castigado|6
+@basica-03|Criterio|Programa|Patrón
+a1=Continuo; a2=Razón; a3=Intervalo; a4=Extinción
+b1=Conducta nueva; b2=Razón fija; b3=Razón variable; b4=Intervalo fijo; b5=Intervalo variable; b6=Estallido
+c1=Pausa tras el refuerzo; c2=Tasa estable; c3=Resiste la extinción; c4=Festón; c5=Revisar el correo; c6=Aumento inicial
+a1>b1 conviene para una 1; a2>b2 puede ser 3; a2>b3 puede ser 5; a3>b4 puede ser 7; a3>b5 puede ser 9; a4>b6 empieza con un 12; b2>c1 hace una 4; b3>c2 da la 6; b3>c3 es la que más 6; b4>c4 dibuja un 8; b5>c5 ocurre al 15; b6>c6 es un 12
+T Ejemplo|Programa
+r Tragaperras|Razón variable|15
+r Nómina|Intervalo fijo|15
+@basica-04|Autor|Idea|Dato
+a1=Bandura; a2=Jones; a3=Sechenov; a4=Tolman; a5=Köhler
+b1=Modelado; b2=Eliminar un miedo; b3=Todo es reflejo; b4=Mapa cognitivo; b5=Insight
+c1=Lo dificulta la ansiedad; c2=La repetición ayuda a lo complejo; c3=El niño Pedro; c4=Aprendizaje latente; c5=Chimpancés
+a1>b1 explicó el 9; a2>b2 logró 7; a3>b3 defendía 5; a4>b4 propuso el 10; a5>b5 describió el 10; b1>c1 según 1; b1>c2 en la retención 3; b2>c3 en el caso de 7; b4>c4 explica el 10; b5>c5 se vio en 10
+T Proceso de Bandura|Orden
+r Atención|Primero|9
+r Motivación|Último|9
+@basica-05|Modelo o tipo|Concepto|Rasgo
+a1=Filtro; a2=Control; a3=Medida; a4=Saliencia
+b1=Broadbent; b2=Treisman; b3=Sistema supervisor; b4=Procesos automáticos; b5=Stroop; b6=Vigilancia; b7=Pop out
+c1=Rígido y temprano; c2=Atenuado; c3=Máximo control; c4=Consumen poca atención; c5=Interferencia entre palabra y tinta; c6=Atención sostenida; c7=Destaca lo amenazante
+a1>b1 en el modelo de 6; a1>b2 en el modelo de 15; a2>b3 propone el 7; a2>b4 se opone a los 8; a3>b5 usa el 9; a3>b6 usa la 2; a4>b7 se llama 13; b1>c1 es 15; b2>c2 es 15; b3>c3 ejerce el 7; b4>c4 porque 8; b5>c5 muestra 9; b6>c6 mide la 2; b7>c7 porque 13
+T Teoría|Recurso
+r Kahneman|Único|16
+r Wickens|Múltiple|16
+@basica-06|Autor o teoría|Concepto|Detalle
+a1=Fechner; a2=Stevens; a3=Detección de señales; a4=Hering; a5=Gestalt; a6=Retina
+b1=Función logarítmica; b2=Función de potencia; b3=Sensibilidad; b4=Criterio; b5=Procesos oponentes; b6=El todo es diferente; b7=Inhibición lateral
+c1=Fundó la psicofísica; c2=Expansión de respuesta; c3=Falsa alarma; c4=Tres pares; c5=Bandas de Mach; c6=Punto ciego
+a1>b1 propuso una 2; a2>b2 propuso una 3; a3>b3 separa la 7; a3>b4 separa el 7; a4>b5 propuso los 18; a5>b6 dice que 9; a6>b7 usa la 13; a1>c1 además 1; b2>c2 explica la 4; b4>c3 influye en la 8; b5>c4 son 14; b7>c5 explica las 13; a6>c6 tiene un 12
+T Umbral|Definición
+r Absoluto|Mínimo detectable, 50 %|5
+r Diferencial|Mínimo cambio notable|6
+@basica-07|Sistema|Tipo|Rasgo
+a1=Sensorial; a2=Trabajo; a3=Largo plazo
+b1=Registro icónico; b2=Ejecutivo central; b3=Buffer episódico; b4=Declarativa; b5=Procedimental; b6=Prospectiva; b7=Semántica
+c1=Informe parcial; c2=Control atencional; c3=Integra lo verbal y lo visual; c4=Accesible a la conciencia; c5=Cómo se hacen las cosas; c6=Lo que hay que hacer; c7=Conciencia noética
+a1>b1 incluye el 13; a2>b2 incluye el 2; a2>b3 incluye el 2; a3>b4 incluye la 5; a3>b5 incluye la 6; a3>b6 incluye la 7; a3>b7 incluye la 5; b1>c1 se estudia con 9; b2>c2 ejerce el 2; b3>c3 porque 3; b4>c4 es 5; b5>c5 guarda 6; b6>c6 recuerda 7; b7>c7 tiene 10
+T Memoria|Conciencia
+r Episódica|Autonoética|11
+r Procedimental|Anoética|11
+@basica-08|Factor|Efecto|Detalle
+a1=Interferencia; a2=Emoción y contexto; a3=Codificación; a4=Recuperación
+b1=Proactiva; b2=Retroactiva; b3=Dependencia del estado; b4=Congruencia; b5=Repaso elaborativo; b6=Generación; b7=Olvido inducido
+c1=Lo antiguo estorba; c2=Lo nuevo estorba; c3=Mismas condiciones; c4=Contenido acorde a la emoción; c5=Mejor a largo plazo; c6=Lo que uno produce; c7=Recordar unos hace olvidar otros
+a1>b1 puede ser 1; a1>b2 puede ser 2; a2>b3 incluye la 4; a2>b4 incluye la 5; a3>b5 mejora con el 8; a3>b6 mejora con la 7; a4>b7 puede causar 11; b1>c1 porque 1; b2>c2 porque 2; b3>c3 exige las 4; b4>c4 favorece el 5; b5>c5 fija 8; b6>c6 favorece 7; b7>c7 porque 11
+T Posición en la lista|Almacén
+r Primacía|Largo plazo|15
+r Recencia|Corto plazo|15
+@basica-09|Proceso|Elemento|Detalle
+a1=Producción; a2=Léxico; a3=Texto; a4=Pensamiento
+b1=Conceptualizador; b2=Formulador; b3=Articulador; b4=Lemma; b5=Decisión léxica; b6=Coherencia; b7=Inferencias; b8=Sapir y Whorf
+c1=Nivel preverbal; c2=Nivel lingüístico; c3=Nivel motor; c4=Sintaxis; c5=Palabra o no; c6=Conexión de ideas; c7=Información implícita; c8=El lenguaje influye
+a1>b1 empieza en el 1; a1>b2 sigue en el 1; a1>b3 acaba en el 1; a2>b4 contiene el 2; a2>b5 se estudia con 3; a3>b6 necesita 5; a3>b7 necesita 6; a4>b8 lo relacionan 8; b1>c1 es el 1; b2>c2 es el 1; b3>c3 es el 1; b4>c4 incluye la 2; b5>c5 pregunta 3; b6>c6 es la 5,11; b7>c7 dan la 6; b8>c8 dicen que 8
+T Parte de la palabra|Contenido
+r Lemma|Sintaxis y significado|10
+r Lexema|Forma y sonido|10
+@basica-10|Área|Concepto|Detalle
+a1=Juicio; a2=Razonamiento; a3=Problemas; a4=Conceptos e imágenes
+b1=Representatividad; b2=Disponibilidad; b3=Tarea de Wason; b4=Efecto atmósfera; b5=Torre de Hanoi; b6=Insight; b7=Prototipo; b8=Rotación mental
+c1=Falacia del jugador; c2=Lo fácil de recordar; c3=Cuatro tarjetas; c4=Impresión de las premisas; c5=Transformación; c6=Gestalt; c7=Teoría probabilística; c8=Shepard
+a1>b1 usa la 1,14; a1>b2 usa la 2,14; a2>b3 se estudia con 5; a2>b4 sufre el 6; a3>b5 incluyen la 7; a3>b6 se resuelven por 8; a4>b7 usan el 11; a4>b8 incluyen la 10; b1>c1 explica la 1; b2>c2 prima 2; b3>c3 usa 5; b4>c4 se basa en la 6; b5>c5 es de 7; b6>c6 lo propone la 8; b7>c7 es de la 11; b8>c8 la estudió 10
+T Autor|Teoría de la inteligencia
+r Sternberg|Componentes selectivos|12
+r Gardner|Intrapersonal, entre otras|13
+@basica-11|Autor|Tesis|Clave
+a1=James y Lange; a2=Cannon y Bard; a3=Schachter y Singer; a4=Damasio; a5=Öhman; a6=Ekman
+b1=El cuerpo primero; b2=A la vez; b3=Dos factores; b4=Marcador somático; b5=Origen preatencional; b6=Emociones básicas
+c1=Activación necesaria; c2=Activación y atribución; c3=Información somática; c4=Expresión facial; c5=Innatas; c6=Sin conciencia previa
+a1>b1 ponen 13; a2>b2 ocurren 2; a3>b3 proponen 3; a4>b4 propone el 4; a5>b5 defiende un 5; a6>b6 defiende las 6,13; b1>c1 exige la 1; b3>c2 suma 3; b4>c3 usa la 4; b5>c6 surge 5; b6>c4 tienen 7; b6>c5 son 7
+T Dimensión|Significado
+r Valencia|Agrado o desagrado|9,14
+r Activación|Intensidad|14
+@basica-12|Tema|Concepto|Detalle
+a1=Hull; a2=Motivación intrínseca; a3=Homeostasis; a4=Sueño
+b1=Impulso e incentivo; b2=Competencia; b3=Coste oculto; b4=Retroalimentación negativa; b5=Fase II; b6=Fases profundas; b7=REM
+c1=Requiere hábito; c2=Autodeterminación; c3=Recompensa externa; c4=Detiene la conducta; c5=Husos y complejos K; c6=Ondas delta; c7=Sueños y atonía
+a1>b1 exige 2; a2>b2 crece con la 3; a2>b3 baja por el 4; a3>b4 usa la 6; a4>b5 incluye la 9; a4>b6 incluye las 11; a4>b7 incluye el 11; b1>c1 además 2; b2>c2 junto a la 3; b3>c3 lo causa una 4; b4>c4 porque 6; b5>c5 muestra 9; b6>c6 muestran 11; b7>c7 tiene 11
+T Atribución del fracaso|Resultado
+r Interna, estable y global|Indefensión|5
+r Competencia percibida|Motivación intrínseca|3

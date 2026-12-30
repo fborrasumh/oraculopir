@@ -1,0 +1,1861 @@
+{
+ "asig": "basica",
+ "temas": [
+  {
+   "id": "basica-01",
+   "nombre": "Condicionamiento clásico",
+   "resumen": "Procedimientos temporales, fenómenos y teorías.",
+   "hechos": [
+    {
+     "texto": "El condicionamiento clásico es aprender relaciones entre estímulos.",
+     "preguntas": [
+      "2013-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estímulo incondicionado provoca la respuesta sin aprendizaje previo.",
+     "preguntas": [
+      "2012-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el condicionamiento de huella hay un intervalo entre el fin del estímulo condicionado y el incondicionado.",
+     "preguntas": [
+      "2026-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el condicionamiento hacia atrás, el estímulo incondicionado aparece y acaba antes.",
+     "preguntas": [
+      "2016-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el condicionamiento de orden superior no hace falta un estímulo incondicionado primario.",
+     "preguntas": [
+      "2017-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El precondicionamiento sensorial empieza con dos estímulos neutros.",
+     "preguntas": [
+      "2012-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aversión al sabor se aprende con intervalos muy largos entre estímulos.",
+     "preguntas": [
+      "2011-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la respuesta emocional condicionada se suprime la respuesta operante.",
+     "preguntas": [
+      "2011-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rescorla y Wagner: se aprende en función de lo sorprendente que sea el estímulo incondicionado.",
+     "preguntas": [
+      "2012-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mackintosh: se atiende al estímulo condicionado como predictor válido.",
+     "preguntas": [
+      "2011-256"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ensombrecimiento ocurre cuando un estímulo más saliente impide aprender sobre otro.",
+     "preguntas": [
+      "2024-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La habituación reduce la respuesta ante un estímulo repetido.",
+     "preguntas": [
+      "2009-222",
+      "2023-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La extinción es un aprendizaje nuevo que se superpone al anterior.",
+     "preguntas": [
+      "2021-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Generalizar o discriminar es adaptativo según lo que exija el ambiente.",
+     "preguntas": [
+      "2024-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El miedo a estímulos preparados resiste más la extinción, como predice Seligman.",
+     "preguntas": [
+      "2013-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los insultos pueden actuar como estímulos aversivos condicionados.",
+     "preguntas": [
+      "2016-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la teoría del proceso oponente, tras la exposición prolongada, el proceso A provoca un proceso B contrario.",
+     "preguntas": [
+      "2026-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reconsolidación se asocia a cambios en la fosforilación de receptores de glutamato.",
+     "preguntas": [
+      "2023-209"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fenómenos",
+     "puntos": [
+      "Bloqueo: el estímulo previo impide aprender del nuevo. Inhibición latente: preexponer el estímulo condicionado retrasa el aprendizaje."
+     ]
+    },
+    {
+     "titulo": "Eficacia temporal",
+     "puntos": [
+      "De mayor a menor: demora corta, huella, simultáneo y hacia atrás."
+     ]
+    },
+    {
+     "titulo": "Recuperación",
+     "puntos": [
+      "Espontánea, renovación por el contexto y reinstauración: demuestran que la extinción no borra."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Estímulo saliente que anula a otro",
+     "r": "Ensombrecimiento"
+    },
+    {
+     "p": "Aprender primero A impide aprender B",
+     "r": "Bloqueo"
+    },
+    {
+     "p": "Idea central de Rescorla y Wagner",
+     "r": "La sorpresa"
+    },
+    {
+     "p": "¿Borra la extinción lo aprendido?",
+     "r": "No, añade un aprendizaje nuevo"
+    },
+    {
+     "p": "Dos estímulos neutros al inicio",
+     "r": "Precondicionamiento sensorial"
+    },
+    {
+     "p": "Condicionamiento que tolera horas de demora",
+     "r": "La aversión al sabor"
+    }
+   ]
+  },
+  {
+   "id": "basica-02",
+   "nombre": "Condicionamiento operante: contingencias",
+   "resumen": "Refuerzo, castigo, escape, evitación y omisión.",
+   "hechos": [
+    {
+     "texto": "Thorndike formuló la ley del efecto.",
+     "preguntas": [
+      "2009-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conducta operante actúa sobre el ambiente.",
+     "preguntas": [
+      "2013-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Positivo» es presentar un estímulo; «negativo» es retirarlo.",
+     "preguntas": [
+      "2009-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El refuerzo negativo aumenta la conducta porque elimina o previene algo aversivo.",
+     "preguntas": [
+      "2014-228",
+      "2015-006",
+      "2016-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el escape, la respuesta termina el estímulo aversivo.",
+     "preguntas": [
+      "2009-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La evitación pasiva es inhibir una conducta castigada.",
+     "preguntas": [
+      "2021-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La omisión retira un reforzador positivo tras la respuesta.",
+     "preguntas": [
+      "2017-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coste de respuesta retira un estímulo apetitivo; la extinción retira lo que mantiene la conducta.",
+     "preguntas": [
+      "2017-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El castigo es menos eficaz cuanto más se demora.",
+     "preguntas": [
+      "2010-120"
+     ],
+     "nota": "La pregunta recoge la demora como respuesta; también lo debilita empezar con poca intensidad."
+    },
+    {
+     "texto": "El estímulo discriminativo antecede a la conducta y señala la contingencia; el condicionado la provoca.",
+     "preguntas": [
+      "2012-102",
+      "2022-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Premack: la actividad más probable refuerza a la menos probable.",
+     "preguntas": [
+      "2017-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El moldeamiento refuerza aproximaciones sucesivas.",
+     "preguntas": [
+      "2012-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La devaluación asocia el reforzador con algo contrario.",
+     "preguntas": [
+      "2022-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tacto es una operante verbal controlada por un estímulo no verbal.",
+     "preguntas": [
+      "2022-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conducta gobernada por reglas es menos sensible a las contingencias.",
+     "preguntas": [
+      "2022-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El descuento por demora es preferir lo inmediato a lo demorado.",
+     "preguntas": [
+      "2024-066"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Operantes verbales de Skinner",
+     "puntos": [
+      "Mando: pide algo. Tacto: nombra algo. Ecoica: repite. Intraverbal: responde a otra verbalización. Textual: lee."
+     ]
+    },
+    {
+     "titulo": "Cuadro básico",
+     "puntos": [
+      "Refuerzo: aumenta la conducta. Castigo: la reduce. Los dos pueden ser positivos o negativos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Aumenta o reduce la conducta el refuerzo negativo?",
+     "r": "La aumenta"
+    },
+    {
+     "p": "Tomar un analgésico para el dolor de cabeza",
+     "r": "Refuerzo negativo"
+    },
+    {
+     "p": "Usar el recreo para reforzar los deberes",
+     "r": "Principio de Premack"
+    },
+    {
+     "p": "Pedir agua, según Skinner",
+     "r": "Mando"
+    },
+    {
+     "p": "Decir «perro» al ver uno",
+     "r": "Tacto"
+    },
+    {
+     "p": "Autor de la ley del efecto",
+     "r": "Thorndike"
+    }
+   ]
+  },
+  {
+   "id": "basica-03",
+   "nombre": "Programas de reforzamiento y extinción",
+   "resumen": "Razón, intervalo y resistencia a la extinción.",
+   "hechos": [
+    {
+     "texto": "El refuerzo continuo es el mejor para enseñar una conducta nueva.",
+     "preguntas": [
+      "2009-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El refuerzo intermitente es el mejor para mantenerla.",
+     "preguntas": [
+      "2010-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la razón fija se refuerza cada cierto número de respuestas.",
+     "preguntas": [
+      "2009-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La razón fija da una tasa alta con pausa después del refuerzo.",
+     "preguntas": [
+      "2025-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la razón variable, el número de respuestas cambia, como los golpes en el golf.",
+     "preguntas": [
+      "2026-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La razón variable es la más estable y la más resistente a la extinción.",
+     "preguntas": [
+      "2011-141",
+      "2012-118",
+      "2015-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el intervalo fijo se refuerza la primera respuesta tras un tiempo determinado.",
+     "preguntas": [
+      "2021-138",
+      "2022-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El intervalo fijo produce un patrón en festón.",
+     "preguntas": [
+      "2016-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El intervalo variable refuerza, de media, tras un tiempo y con respuesta.",
+     "preguntas": [
+      "2017-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La extinción debilita la conducta al quitar los refuerzos.",
+     "preguntas": [
+      "2016-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras el refuerzo intermitente, la extinción es más lenta.",
+     "preguntas": [
+      "2017-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estallido de extinción es un aumento inicial de la conducta.",
+     "preguntas": [
+      "2015-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Desvanecer una economía de fichas supone alargar la entrega.",
+     "preguntas": [
+      "2017-156"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Patrones",
+     "puntos": [
+      "Razón: tasas altas. Intervalo: tasas más bajas. Fijo: pausas. Variable: constancia."
+     ]
+    },
+    {
+     "titulo": "Ejemplos",
+     "puntos": [
+      "Tragaperras: razón variable. Trabajo a destajo: razón fija. Nómina: intervalo fijo. Revisar el correo: intervalo variable."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Máquina tragaperras",
+     "r": "Razón variable"
+    },
+    {
+     "p": "Patrón en festón",
+     "r": "Intervalo fijo"
+    },
+    {
+     "p": "Programa para empezar a enseñar",
+     "r": "Continuo"
+    },
+    {
+     "p": "Programa más resistente a la extinción",
+     "r": "Razón variable"
+    },
+    {
+     "p": "Empeora al empezar la extinción",
+     "r": "Estallido de extinción"
+    }
+   ]
+  },
+  {
+   "id": "basica-04",
+   "nombre": "Modelado y otros aprendizajes",
+   "resumen": "Observación, enfoques cognitivos y pioneros.",
+   "hechos": [
+    {
+     "texto": "Un nivel alto de ansiedad en el observador dificulta el modelado.",
+     "preguntas": [
+      "2010-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelado negativo es aprender conductas no deseadas en ambientes naturales.",
+     "preguntas": [
+      "2010-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la retención, las conductas complejas se benefician más de la repetición.",
+     "preguntas": [
+      "2017-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las teorías cognitivas explican el aprendizaje como adquisición de conocimiento y relaciones.",
+     "preguntas": [
+      "2012-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sechenov veía los procesos psíquicos superiores como reflejos.",
+     "preguntas": [
+      "2009-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El arco reflejo usa el menor número de conexiones para una acción refleja.",
+     "preguntas": [
+      "2010-252"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mary Cover Jones eliminó el miedo del niño Pedro.",
+     "preguntas": [
+      "2009-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un suceso impredecible resulta más estresante.",
+     "preguntas": [
+      "2017-089"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Bandura: cuatro procesos",
+     "puntos": [
+      "Atención, retención, reproducción motora y motivación."
+     ]
+    },
+    {
+     "titulo": "Aprendizaje cognitivo",
+     "puntos": [
+      "Tolman: mapa cognitivo y aprendizaje latente. Köhler: insight en chimpancés."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Cuatro procesos del modelado",
+     "r": "Atención, retención, reproducción y motivación"
+    },
+    {
+     "p": "Autora que quitó el miedo a Pedro",
+     "r": "Mary Cover Jones"
+    },
+    {
+     "p": "Aprendizaje latente",
+     "r": "Tolman"
+    },
+    {
+     "p": "Autor del insight en chimpancés",
+     "r": "Köhler"
+    },
+    {
+     "p": "Autor de los reflejos psíquicos",
+     "r": "Sechenov"
+    }
+   ]
+  },
+  {
+   "id": "basica-05",
+   "nombre": "Atención",
+   "resumen": "Filtro, automatismos, Stroop y vigilancia.",
+   "hechos": [
+    {
+     "texto": "La amplitud es la cantidad de información que se puede atender a la vez.",
+     "preguntas": [
+      "2009-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las tareas de vigilancia miden la atención sostenida.",
+     "preguntas": [
+      "2012-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto cóctel es atender a una voz entre varias.",
+     "preguntas": [
+      "2010-250"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la escucha dicótica, del mensaje ignorado se detecta el cambio de sexo de la voz.",
+     "preguntas": [
+      "2021-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la amplitud de memoria dividida, cada oído recibe un mensaje distinto a la vez.",
+     "preguntas": [
+      "2013-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Broadbent: solo lo que pasa el filtro se procesa y se hace consciente.",
+     "preguntas": [
+      "2021-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Norman y Shallice: el sistema atencional supervisor da el máximo control.",
+     "preguntas": [
+      "2010-243"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los procesos automáticos no exigen conciencia, consumen poco e interfieren poco, pero requieren entrenamiento.",
+     "preguntas": [
+      "2015-231",
+      "2024-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto Stroop aparece al nombrar la tinta de una palabra de otro color.",
+     "preguntas": [
+      "2016-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El período refractario psicológico baja si se separan más los estímulos.",
+     "preguntas": [
+      "2017-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La búsqueda de un lápiz rojo se asocia a la flexibilidad, según el examen.",
+     "preguntas": [
+      "2014-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La visión en túnel se debe al papel de la atención como activación.",
+     "preguntas": [
+      "2014-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estímulos amenazantes destacan en la búsqueda visual: saliencia o pop out.",
+     "preguntas": [
+      "2025-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Responder a un estímulo visual activa los campos oculares frontales y los parietales.",
+     "preguntas": [
+      "2021-028"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Modelos de filtro",
+     "puntos": [
+      "Broadbent: rígido y temprano. Treisman: atenuado. Deutsch y Deutsch: tardío."
+     ]
+    },
+    {
+     "titulo": "Modelos de recursos",
+     "puntos": [
+      "Kahneman: esfuerzo limitado. Navon y Gopher; Wickens: recursos múltiples."
+     ]
+    },
+    {
+     "titulo": "Redes de Posner",
+     "puntos": [
+      "Alerta, orientación y ejecutiva."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Filtro atenuado",
+     "r": "Treisman"
+    },
+    {
+     "p": "Filtro tardío",
+     "r": "Deutsch y Deutsch"
+    },
+    {
+     "p": "Modelo de recursos con esfuerzo",
+     "r": "Kahneman"
+    },
+    {
+     "p": "Tres redes de Posner",
+     "r": "Alerta, orientación y ejecutiva"
+    },
+    {
+     "p": "Interferencia entre leer y nombrar el color",
+     "r": "Stroop"
+    },
+    {
+     "p": "Tarea para medir la atención sostenida",
+     "r": "Vigilancia"
+    }
+   ]
+  },
+  {
+   "id": "basica-06",
+   "nombre": "Percepción y psicofísica",
+   "resumen": "Umbrales, Fechner, Stevens y detección de señales.",
+   "hechos": [
+    {
+     "texto": "Fechner fundó la psicofísica.",
+     "preguntas": [
+      "2012-251"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fechner: la sensación crece con el logaritmo del estímulo.",
+     "preguntas": [
+      "2017-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Stevens usa una función de potencia.",
+     "preguntas": [
+      "2023-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la descarga eléctrica, la sensación crece más que el estímulo: expansión de respuesta.",
+     "preguntas": [
+      "2024-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El umbral absoluto es la intensidad mínima detectada el 50 % de las veces.",
+     "preguntas": [
+      "2014-018",
+      "2017-185",
+      "2025-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El umbral diferencial es el cambio mínimo que se nota.",
+     "preguntas": [
+      "2016-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la detección de señales influyen la sensibilidad y el criterio de respuesta.",
+     "preguntas": [
+      "2025-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Decir «sí» sin señal es una falsa alarma.",
+     "preguntas": [
+      "2012-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Gestalt: el todo es diferente de la suma de las partes.",
+     "preguntas": [
+      "2010-246"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disparidad binocular da profundidad porque cada ojo ve una imagen distinta.",
+     "preguntas": [
+      "2010-245"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El área de Panum es menor cerca del punto de fijación.",
+     "preguntas": [
+      "2022-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El punto ciego no tiene receptores.",
+     "preguntas": [
+      "2009-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las bandas de Mach se explican por la inhibición lateral.",
+     "preguntas": [
+      "2017-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hering propuso los pares blanco-negro, rojo-verde y amarillo-azul.",
+     "preguntas": [
+      "2022-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la protanopia, los rojos se ven más apagados y se confunden con los verdes.",
+     "preguntas": [
+      "2026-003"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Detección de señales",
+     "puntos": [
+      "Acierto, omisión, falsa alarma y rechazo correcto. d': sensibilidad. Beta: criterio."
+     ]
+    },
+    {
+     "titulo": "Ley de Weber",
+     "puntos": [
+      "El cambio mínimo es una proporción constante del estímulo."
+     ]
+    },
+    {
+     "titulo": "Color",
+     "puntos": [
+      "Young y Helmholtz: tricromática, en la retina. Hering: oponente, después de los receptores."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Decir que sí cuando no hay señal",
+     "r": "Falsa alarma"
+    },
+    {
+     "p": "Función de Stevens",
+     "r": "La potencia"
+    },
+    {
+     "p": "Función de Fechner",
+     "r": "El logaritmo"
+    },
+    {
+     "p": "Umbral del 50 % de detección",
+     "r": "El absoluto"
+    },
+    {
+     "p": "Falta del cono de onda larga",
+     "r": "Protanopia"
+    },
+    {
+     "p": "Mecanismo de las bandas de Mach",
+     "r": "Inhibición lateral"
+    }
+   ]
+  },
+  {
+   "id": "basica-07",
+   "nombre": "Memoria: sistemas",
+   "resumen": "Trabajo, declarativa, procedimental y prospectiva.",
+   "hechos": [
+    {
+     "texto": "La memoria de trabajo guarda la información el tiempo necesario para una tarea.",
+     "preguntas": [
+      "2011-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Baddeley: ejecutivo central, lazo fonológico, agenda visoespacial y buffer episódico.",
+     "preguntas": [
+      "2013-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El buffer episódico integra información verbal, visual y autobiográfica.",
+     "preguntas": [
+      "2026-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La memoria de referencia es a largo plazo y permite usar bien la información nueva.",
+     "preguntas": [
+      "2011-255"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La memoria declarativa es accesible a la conciencia: hechos y episodios.",
+     "preguntas": [
+      "2010-249"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La memoria procedimental guarda cómo se hacen las cosas.",
+     "preguntas": [
+      "2013-011",
+      "2016-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La memoria prospectiva recuerda lo que hay que hacer.",
+     "preguntas": [
+      "2014-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La memoria implícita se evalúa con priming de repetición.",
+     "preguntas": [
+      "2015-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El informe parcial estudia el registro sensorial visual.",
+     "preguntas": [
+      "2016-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tulving asocia la memoria semántica con la conciencia noética.",
+     "preguntas": [
+      "2012-233"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Conciencia según Tulving",
+     "puntos": [
+      "Episódica: autonoética. Semántica: noética. Procedimental: anoética."
+     ]
+    },
+    {
+     "titulo": "Capacidad",
+     "puntos": [
+      "Miller: siete más o menos dos. Cowan: unos cuatro."
+     ]
+    },
+    {
+     "titulo": "Registros",
+     "puntos": [
+      "Icónico: visual, Sperling. Ecoico: auditivo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Componente añadido por Baddeley en 2000",
+     "r": "Buffer episódico"
+    },
+    {
+     "p": "Conciencia de la memoria episódica",
+     "r": "Autonoética"
+    },
+    {
+     "p": "Saber montar en bici",
+     "r": "Memoria procedimental"
+    },
+    {
+     "p": "Recordar una cita futura",
+     "r": "Memoria prospectiva"
+    },
+    {
+     "p": "Autor del informe parcial",
+     "r": "Sperling"
+    },
+    {
+     "p": "Técnica para la memoria implícita",
+     "r": "Priming de repetición"
+    }
+   ]
+  },
+  {
+   "id": "basica-08",
+   "nombre": "Memoria: olvido y efectos",
+   "resumen": "Interferencia, estado de ánimo y memorias falsas.",
+   "hechos": [
+    {
+     "texto": "En la interferencia proactiva, lo antiguo estorba a lo nuevo.",
+     "preguntas": [
+      "2014-012",
+      "2024-007",
+      "2026-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la interferencia retroactiva, lo nuevo estorba a lo antiguo.",
+     "preguntas": [
+      "2009-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sobrecarga de claves dificulta recordar el desayuno de hace una semana.",
+     "preguntas": [
+      "2025-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la dependencia del estado, se recuerda mejor en las mismas condiciones en que se aprendió.",
+     "preguntas": [
+      "2012-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la congruencia con el estado de ánimo, se recuerda mejor lo que encaja con la emoción actual.",
+     "preguntas": [
+      "2026-008",
+      "2026-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto de primacía favorece los primeros elementos de una lista.",
+     "preguntas": [
+      "2015-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto de generación favorece lo producido por uno mismo.",
+     "preguntas": [
+      "2009-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El repaso elaborativo es el que mejor fija a largo plazo.",
+     "preguntas": [
+      "2023-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reminiscencia es recordar algo olvidado sin nuevo aprendizaje.",
+     "preguntas": [
+      "2017-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ebbinghaus midió la retención con el método de los ahorros.",
+     "preguntas": [
+      "2017-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Recuperar unos recuerdos puede hacer olvidar otros relacionados.",
+     "preguntas": [
+      "2022-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto de la hermanita fea es recuperar una y otra vez una palabra parecida e incorrecta.",
+     "preguntas": [
+      "2009-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Imaginar con detalles personales favorece las memorias falsas.",
+     "preguntas": [
+      "2025-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La criptomnesia ocurre siempre con material semántico, según el examen.",
+     "preguntas": [
+      "2025-147"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Curva de posición serial",
+     "puntos": [
+      "Primacía: largo plazo. Recencia: corto plazo; desaparece con una tarea distractora."
+     ]
+    },
+    {
+     "titulo": "Especificidad de la codificación",
+     "puntos": [
+      "Tulving: la clave ayuda si estaba presente al aprender."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Pulsar el piso antiguo en el ascensor",
+     "r": "Interferencia proactiva"
+    },
+    {
+     "p": "Recordar cosas tristes estando triste",
+     "r": "Congruencia con el estado de ánimo"
+    },
+    {
+     "p": "Los últimos elementos se recuerdan mejor",
+     "r": "Recencia"
+    },
+    {
+     "p": "Autor del método de los ahorros",
+     "r": "Ebbinghaus"
+    },
+    {
+     "p": "Tipo de repaso más eficaz",
+     "r": "El elaborativo"
+    },
+    {
+     "p": "Autores de los niveles de procesamiento",
+     "r": "Craik y Lockhart"
+    }
+   ]
+  },
+  {
+   "id": "basica-09",
+   "nombre": "Lenguaje",
+   "resumen": "Producción, comprensión y relación con el pensamiento.",
+   "hechos": [
+    {
+     "texto": "La producción pasa por el conceptualizador, el formulador y el articulador.",
+     "preguntas": [
+      "2013-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El lemma de Levelt contiene la sintaxis de la palabra.",
+     "preguntas": [
+      "2023-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La decisión léxica pide decir si una cadena de letras es una palabra.",
+     "preguntas": [
+      "2013-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prosodia es el uso de la entonación para añadir significado.",
+     "preguntas": [
+      "2015-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La coherencia mantiene la conexión conceptual de un texto.",
+     "preguntas": [
+      "2010-258"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La información implícita se obtiene con inferencias.",
+     "preguntas": [
+      "2013-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anáfora ambigua se resuelve al final de la frase, según Gernsbacher.",
+     "preguntas": [
+      "2021-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sapir y Whorf: el lenguaje influye en el pensamiento.",
+     "preguntas": [
+      "2024-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Collins y Quillian usaron la verificación de frases.",
+     "preguntas": [
+      "2023-009"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Levelt",
+     "puntos": [
+      "Lemma: sintaxis y significado. Lexema: forma y sonido."
+     ]
+    },
+    {
+     "titulo": "Texto",
+     "puntos": [
+      "Cohesión: enlaces en la superficie. Coherencia: conexión de ideas. Kintsch: modelo de construcción-integración."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tres fases de la producción",
+     "r": "Conceptualizador, formulador y articulador"
+    },
+    {
+     "p": "¿Qué contiene el lemma?",
+     "r": "La sintaxis"
+    },
+    {
+     "p": "Tarea de palabra o no palabra",
+     "r": "Decisión léxica"
+    },
+    {
+     "p": "Hipótesis de la relatividad lingüística",
+     "r": "Sapir y Whorf"
+    },
+    {
+     "p": "Tarea de Collins y Quillian",
+     "r": "Verificación de frases"
+    }
+   ]
+  },
+  {
+   "id": "basica-10",
+   "nombre": "Pensamiento y solución de problemas",
+   "resumen": "Heurísticos, razonamiento, inteligencia y conceptos.",
+   "hechos": [
+    {
+     "texto": "La representatividad explica la falacia del jugador.",
+     "preguntas": [
+      "2022-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disponibilidad hace sobrestimar lo que se recuerda con facilidad.",
+     "preguntas": [
+      "2026-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los heurísticos ahorran esfuerzo, reducen la búsqueda y pueden producir sesgos.",
+     "preguntas": [
+      "2013-013",
+      "2016-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los heurísticos no son modelos normativos.",
+     "preguntas": [
+      "2024-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tarea de Wason usa cuatro tarjetas.",
+     "preguntas": [
+      "2023-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto atmósfera explica conclusiones por la impresión global de las premisas.",
+     "preguntas": [
+      "2023-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La torre de Hanoi es un problema de transformación: se busca una secuencia de pasos hasta la meta.",
+     "preguntas": [
+      "2014-020",
+      "2017-229",
+      "2022-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La Gestalt explica la solución por insight.",
+     "preguntas": [
+      "2015-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fijación funcional limita el uso de un objeto a su función habitual.",
+     "preguntas": [
+      "2025-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Shepard estudió la rotación mental con figuras tridimensionales.",
+     "preguntas": [
+      "2009-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La teoría probabilística forma los conceptos alrededor de un prototipo.",
+     "preguntas": [
+      "2026-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sternberg: codificación, combinación y comparación selectivas para adquirir conocimiento.",
+     "preguntas": [
+      "2023-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inteligencia intrapersonal es tener un modelo ajustado de uno mismo.",
+     "preguntas": [
+      "2015-044"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Heurísticos de Tversky y Kahneman",
+     "puntos": [
+      "Representatividad, disponibilidad, y anclaje y ajuste."
+     ]
+    },
+    {
+     "titulo": "Tipos de problemas de Greeno",
+     "puntos": [
+      "Inducción de estructura, transformación y ordenación."
+     ]
+    },
+    {
+     "titulo": "Wason",
+     "puntos": [
+      "Respuesta correcta: comprobar p y no-q. Sesgo habitual: confirmación."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tres heurísticos clásicos",
+     "r": "Representatividad, disponibilidad y anclaje"
+    },
+    {
+     "p": "Juzgar por lo que viene antes a la mente",
+     "r": "Disponibilidad"
+    },
+    {
+     "p": "Tarjetas que hay que girar en Wason",
+     "r": "p y no-q"
+    },
+    {
+     "p": "Torre de Hanoi, según Greeno",
+     "r": "Transformación"
+    },
+    {
+     "p": "No ver que una moneda sirve de destornillador",
+     "r": "Fijación funcional"
+    },
+    {
+     "p": "Autor de las inteligencias múltiples",
+     "r": "Gardner"
+    }
+   ]
+  },
+  {
+   "id": "basica-11",
+   "nombre": "Emoción",
+   "resumen": "James-Lange, Cannon-Bard, Schachter-Singer y Öhman.",
+   "hechos": [
+    {
+     "texto": "James y Lange: la activación fisiológica es necesaria para la emoción.",
+     "preguntas": [
+      "2011-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cannon y Bard: emoción y respuesta corporal ocurren a la vez.",
+     "preguntas": [
+      "2025-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Schachter y Singer: hacen falta activación y atribución cognitiva.",
+     "preguntas": [
+      "2016-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Damasio: el procesamiento emocional depende de la información somática.",
+     "preguntas": [
+      "2024-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Öhman: el origen de las emociones puede ser preatencional.",
+     "preguntas": [
+      "2011-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ekman, neodarwinista, destaca la expresión facial.",
+     "preguntas": [
+      "2010-248"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una emoción básica es innata, con expresión y patrón fisiológico propios.",
+     "preguntas": [
+      "2013-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sorpresa es una emoción básica.",
+     "preguntas": [
+      "2009-256"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La valencia es el tono hedónico.",
+     "preguntas": [
+      "2011-253"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El lado izquierdo de la cara es más expresivo.",
+     "preguntas": [
+      "2010-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tristeza despierta simpatía y atención en los demás.",
+     "preguntas": [
+      "2014-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fredrickson y Losada propusieron una proporción de 3 a 1 de emociones positivas.",
+     "preguntas": [
+      "2024-043"
+     ],
+     "nota": "El modelo matemático que respaldaba esa proporción exacta fue refutado en 2013 (Brown, Sokal y Friedman)."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Seis emociones de Ekman",
+     "puntos": [
+      "Alegría, tristeza, miedo, ira, asco y sorpresa."
+     ]
+    },
+    {
+     "titulo": "Dimensiones",
+     "puntos": [
+      "Valencia, activación y control, según Lang."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Lloro y por eso estoy triste",
+     "r": "James y Lange"
+    },
+    {
+     "p": "Emoción y cuerpo a la vez",
+     "r": "Cannon y Bard"
+    },
+    {
+     "p": "Activación más etiqueta",
+     "r": "Schachter y Singer"
+    },
+    {
+     "p": "Seis emociones básicas de Ekman",
+     "r": "Alegría, tristeza, miedo, ira, asco y sorpresa"
+    },
+    {
+     "p": "Dimensión del agrado",
+     "r": "Valencia"
+    },
+    {
+     "p": "Origen preatencional de la emoción",
+     "r": "Öhman"
+    }
+   ]
+  },
+  {
+   "id": "basica-12",
+   "nombre": "Motivación y sueño",
+   "resumen": "Hull, motivación intrínseca, homeostasis y fases del sueño.",
+   "hechos": [
+    {
+     "texto": "Cannon: la activación cumple una función energética.",
+     "preguntas": [
+      "2011-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hull: la conducta requiere hábito, impulso e incentivo; el incentivo se añadió después.",
+     "preguntas": [
+      "2012-226",
+      "2016-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La autodeterminación y la competencia favorecen la motivación intrínseca.",
+     "preguntas": [
+      "2014-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coste oculto es que una recompensa externa reduce la motivación intrínseca.",
+     "preguntas": [
+      "2014-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Atribuir el fracaso a causas internas, estables y globales favorece la indefensión.",
+     "preguntas": [
+      "2014-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La retroalimentación negativa detiene la conducta al llegar al equilibrio.",
+     "preguntas": [
+      "2021-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el ayuno hay mucho glucagón.",
+     "preguntas": [
+      "2013-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dement y Kleitman clasificaron las fases del sueño.",
+     "preguntas": [
+      "2009-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los husos y los complejos K son de la fase II.",
+     "preguntas": [
+      "2013-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sueño ineficiente altera las ondas lentas.",
+     "preguntas": [
+      "2009-039"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases del sueño",
+     "puntos": [
+      "I: adormecimiento, theta. II: husos y complejos K. III y IV: ondas delta. REM: sueños y atonía."
+     ]
+    },
+    {
+     "titulo": "Teoría de la autodeterminación",
+     "puntos": [
+      "Deci y Ryan: autonomía, competencia y relación."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Fase de los husos de sueño",
+     "r": "La II"
+    },
+    {
+     "p": "Premiar lo que ya gustaba reduce el interés",
+     "r": "Coste oculto de la recompensa"
+    },
+    {
+     "p": "Tres necesidades de Deci y Ryan",
+     "r": "Autonomía, competencia y relación"
+    },
+    {
+     "p": "Elemento que añadió Hull",
+     "r": "El incentivo"
+    },
+    {
+     "p": "Hormona alta en el ayuno",
+     "r": "Glucagón"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-039": "basica-12",
+  "2009-040": "basica-12",
+  "2009-097": "basica-02",
+  "2009-098": "basica-03",
+  "2009-099": "basica-03",
+  "2009-100": "basica-02",
+  "2009-165": "basica-08",
+  "2009-217": "basica-04",
+  "2009-218": "basica-04",
+  "2009-219": "basica-05",
+  "2009-220": "basica-10",
+  "2009-221": "basica-02",
+  "2009-222": "basica-01",
+  "2009-223": "basica-08",
+  "2009-224": "basica-08",
+  "2009-225": "basica-06",
+  "2009-256": "basica-11",
+  "2010-117": "basica-04",
+  "2010-119": "basica-04",
+  "2010-120": "basica-02",
+  "2010-121": "basica-03",
+  "2010-189": "basica-11",
+  "2010-243": "basica-05",
+  "2010-245": "basica-06",
+  "2010-246": "basica-06",
+  "2010-248": "basica-11",
+  "2010-249": "basica-07",
+  "2010-250": "basica-05",
+  "2010-252": "basica-04",
+  "2010-258": "basica-09",
+  "2011-141": "basica-03",
+  "2011-229": "basica-07",
+  "2011-231": "basica-11",
+  "2011-232": "basica-11",
+  "2011-233": "basica-12",
+  "2011-234": "basica-01",
+  "2011-235": "basica-01",
+  "2011-253": "basica-11",
+  "2011-255": "basica-07",
+  "2011-256": "basica-01",
+  "2012-066": "basica-08",
+  "2012-102": "basica-02",
+  "2012-118": "basica-03",
+  "2012-119": "basica-02",
+  "2012-211": "basica-04",
+  "2012-212": "basica-01",
+  "2012-226": "basica-12",
+  "2012-227": "basica-01",
+  "2012-229": "basica-01",
+  "2012-230": "basica-05",
+  "2012-232": "basica-06",
+  "2012-233": "basica-07",
+  "2012-251": "basica-06",
+  "2013-005": "basica-01",
+  "2013-006": "basica-11",
+  "2013-007": "basica-05",
+  "2013-008": "basica-02",
+  "2013-009": "basica-09",
+  "2013-010": "basica-09",
+  "2013-011": "basica-07",
+  "2013-012": "basica-09",
+  "2013-013": "basica-10",
+  "2013-036": "basica-12",
+  "2013-037": "basica-12",
+  "2013-115": "basica-01",
+  "2013-230": "basica-07",
+  "2014-012": "basica-08",
+  "2014-013": "basica-12",
+  "2014-014": "basica-12",
+  "2014-015": "basica-07",
+  "2014-016": "basica-12",
+  "2014-018": "basica-06",
+  "2014-020": "basica-10",
+  "2014-022": "basica-05",
+  "2014-166": "basica-05",
+  "2014-228": "basica-02",
+  "2014-230": "basica-11",
+  "2015-001": "basica-07",
+  "2015-002": "basica-08",
+  "2015-003": "basica-10",
+  "2015-005": "basica-03",
+  "2015-006": "basica-02",
+  "2015-015": "basica-09",
+  "2015-044": "basica-10",
+  "2015-137": "basica-03",
+  "2015-231": "basica-05",
+  "2016-118": "basica-01",
+  "2016-131": "basica-02",
+  "2016-135": "basica-12",
+  "2016-137": "basica-07",
+  "2016-138": "basica-06",
+  "2016-139": "basica-10",
+  "2016-140": "basica-03",
+  "2016-141": "basica-01",
+  "2016-142": "basica-05",
+  "2016-143": "basica-07",
+  "2016-230": "basica-11",
+  "2016-231": "basica-03",
+  "2017-089": "basica-04",
+  "2017-147": "basica-03",
+  "2017-149": "basica-02",
+  "2017-150": "basica-02",
+  "2017-156": "basica-03",
+  "2017-162": "basica-04",
+  "2017-181": "basica-05",
+  "2017-182": "basica-02",
+  "2017-183": "basica-03",
+  "2017-184": "basica-01",
+  "2017-185": "basica-06",
+  "2017-186": "basica-06",
+  "2017-187": "basica-06",
+  "2017-188": "basica-08",
+  "2017-189": "basica-08",
+  "2017-229": "basica-10",
+  "2021-009": "basica-12",
+  "2021-010": "basica-09",
+  "2021-011": "basica-05",
+  "2021-013": "basica-05",
+  "2021-014": "basica-01",
+  "2021-028": "basica-05",
+  "2021-101": "basica-02",
+  "2021-138": "basica-03",
+  "2022-001": "basica-06",
+  "2022-002": "basica-10",
+  "2022-004": "basica-03",
+  "2022-005": "basica-08",
+  "2022-006": "basica-02",
+  "2022-007": "basica-10",
+  "2022-165": "basica-02",
+  "2022-166": "basica-02",
+  "2022-167": "basica-02",
+  "2022-210": "basica-06",
+  "2023-008": "basica-09",
+  "2023-009": "basica-09",
+  "2023-010": "basica-10",
+  "2023-011": "basica-06",
+  "2023-012": "basica-08",
+  "2023-014": "basica-10",
+  "2023-101": "basica-10",
+  "2023-209": "basica-01",
+  "2023-210": "basica-01",
+  "2024-001": "basica-01",
+  "2024-002": "basica-01",
+  "2024-004": "basica-11",
+  "2024-005": "basica-06",
+  "2024-006": "basica-09",
+  "2024-007": "basica-08",
+  "2024-008": "basica-10",
+  "2024-009": "basica-05",
+  "2024-043": "basica-11",
+  "2024-066": "basica-02",
+  "2025-001": "basica-03",
+  "2025-002": "basica-10",
+  "2025-003": "basica-11",
+  "2025-006": "basica-05",
+  "2025-007": "basica-06",
+  "2025-008": "basica-08",
+  "2025-146": "basica-08",
+  "2025-147": "basica-08",
+  "2025-208": "basica-06",
+  "2026-001": "basica-07",
+  "2026-002": "basica-08",
+  "2026-003": "basica-06",
+  "2026-004": "basica-10",
+  "2026-005": "basica-01",
+  "2026-006": "basica-01",
+  "2026-007": "basica-10",
+  "2026-008": "basica-08",
+  "2026-196": "basica-08",
+  "2026-206": "basica-03"
+ }
+}
