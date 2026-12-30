@@ -1,0 +1,1458 @@
+{
+ "asig": "personalidad",
+ "temas": [
+  {
+   "id": "personalidad-01",
+   "nombre": "Conceptos y métodos",
+   "resumen": "Rasgo, estado, consistencia y enfoques.",
+   "hechos": [
+    {
+     "texto": "El rasgo es una predisposición estable a actuar de cierta forma.",
+     "preguntas": [
+      "2009-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estado de ansiedad manifiesta la predisposición del rasgo.",
+     "preguntas": [
+      "2011-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los rasgos, como disposiciones amplias, predicen rangos de conducta.",
+     "preguntas": [
+      "2012-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La consistencia transituacional es actuar de forma similar en situaciones distintas.",
+     "preguntas": [
+      "2011-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La consistencia de segundo orden es que el patrón de cambio es estable.",
+     "preguntas": [
+      "2010-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Consistencia y estabilidad exigen que situaciones y conductas sean comparables.",
+     "preguntas": [
+      "2015-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La personalidad abarca la conducta visible y la experiencia privada.",
+     "preguntas": [
+      "2011-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carácter reúne costumbres, sentimientos e ideales que hacen predecible a la persona.",
+     "preguntas": [
+      "2024-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los valores, actitudes e intereses son rasgos motivacionales y orientan la conducta.",
+     "preguntas": [
+      "2010-004",
+      "2015-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Kelly ofrece un modelo idiográfico.",
+     "preguntas": [
+      "2009-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método correlacional usa sobre todo el análisis factorial.",
+     "preguntas": [
+      "2024-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método clínico permite estudiar fenómenos excepcionales.",
+     "preguntas": [
+      "2011-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen de 2011 relaciona el enfoque idiográfico con investigaciones estadísticas.",
+     "preguntas": [
+      "2011-001"
+     ],
+     "nota": "El enfoque idiográfico estudia al individuo; lo habitual es asociar la estadística de grupos al enfoque nomotético."
+    },
+    {
+     "texto": "El enfoque transcultural busca universales.",
+     "preguntas": [
+      "2009-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La frenología de Gall no pudo contrastarse.",
+     "preguntas": [
+      "2012-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inestabilidad emocional aumenta la discrepancia entre pensar y hacer.",
+     "preguntas": [
+      "2011-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las necesidades básicas no figuran entre los elementos de la definición de Costa y McCrae.",
+     "preguntas": [
+      "2026-054"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Términos",
+     "puntos": [
+      "Temperamento: base biológica. Carácter: base aprendida. Personalidad: conjunto de ambos."
+     ]
+    },
+    {
+     "titulo": "Enfoques",
+     "puntos": [
+      "Internalista: la persona. Situacionista: la situación. Interaccionista: las dos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Predisposición estable",
+     "r": "Rasgo"
+    },
+    {
+     "p": "Enfoque centrado en el individuo",
+     "r": "Idiográfico"
+    },
+    {
+     "p": "Enfoque de leyes generales",
+     "r": "Nomotético"
+    },
+    {
+     "p": "Conducta parecida en situaciones distintas",
+     "r": "Consistencia transituacional"
+    },
+    {
+     "p": "Autor de la frenología",
+     "r": "Gall"
+    }
+   ]
+  },
+  {
+   "id": "personalidad-02",
+   "nombre": "Modelos biológicos: Eysenck, Gray y Cloninger",
+   "resumen": "Dimensiones, activación y neurotransmisores.",
+   "hechos": [
+    {
+     "texto": "Eysenck propone extraversión, neuroticismo y psicoticismo.",
+     "preguntas": [
+      "2016-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los extravertidos tienen activación cortical baja.",
+     "preguntas": [
+      "2010-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un neuroticismo alto es una predisposición, no un trastorno.",
+     "preguntas": [
+      "2009-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El psicoticismo es la dimensión menos respaldada.",
+     "preguntas": [
+      "2012-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El psicoticismo incluye agresividad, frialdad, egocentrismo e impulsividad.",
+     "preguntas": [
+      "2014-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El colérico es extravertido e inestable.",
+     "preguntas": [
+      "2014-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El psicoticismo se relaciona con baja cordialidad y baja responsabilidad.",
+     "preguntas": [
+      "2021-102",
+      "2023-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El EPI se construyó con estrategia factorial.",
+     "preguntas": [
+      "2021-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Gray: la impulsividad une extraversión y neuroticismo altos.",
+     "preguntas": [
+      "2010-003",
+      "2017-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Gray: la ansiedad depende del sistema de inhibición conductual.",
+     "preguntas": [
+      "2011-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Gray une impulsividad y ansiedad con mecanismos biológicos y con recompensas y castigos.",
+     "preguntas": [
+      "2022-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cloninger mide la búsqueda de novedad en el TCI y la asocia a la dopamina.",
+     "preguntas": [
+      "2009-195",
+      "2012-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La persistencia es temperamento, no carácter, en el TCI-R.",
+     "preguntas": [
+      "2024-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sistema nervioso autónomo explica una parte de las diferencias en ansiedad.",
+     "preguntas": [
+      "2009-163"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cuatro temperamentos en Eysenck",
+     "puntos": [
+      "Sanguíneo: extravertido estable. Colérico: extravertido inestable. Flemático: introvertido estable. Melancólico: introvertido inestable."
+     ]
+    },
+    {
+     "titulo": "Cloninger",
+     "puntos": [
+      "Temperamento: búsqueda de novedad (dopamina), evitación del daño (serotonina), dependencia de la recompensa (noradrenalina) y persistencia.",
+      "Carácter: autodirección, cooperación y autotrascendencia."
+     ]
+    },
+    {
+     "titulo": "Gray",
+     "puntos": [
+      "Aproximación: responde al premio. Inhibición: responde al castigo y al conflicto."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tres dimensiones de Eysenck",
+     "r": "Extraversión, neuroticismo y psicoticismo"
+    },
+    {
+     "p": "Temperamento introvertido e inestable",
+     "r": "Melancólico"
+    },
+    {
+     "p": "Sistema de la ansiedad en Gray",
+     "r": "El de inhibición conductual"
+    },
+    {
+     "p": "Neurotransmisor de la búsqueda de novedad",
+     "r": "Dopamina"
+    },
+    {
+     "p": "Tres dimensiones del carácter en Cloninger",
+     "r": "Autodirección, cooperación y autotrascendencia"
+    },
+    {
+     "p": "Activación cortical del extravertido",
+     "r": "Baja"
+    }
+   ]
+  },
+  {
+   "id": "personalidad-03",
+   "nombre": "Cinco grandes y modelo de Cattell",
+   "resumen": "Origen léxico, factores, facetas y datos T.",
+   "hechos": [
+    {
+     "texto": "Los cinco grandes proceden del estudio del lenguaje común y del análisis factorial.",
+     "preguntas": [
+      "2014-044",
+      "2016-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo se replica de forma aceptable en distintas lenguas y culturas.",
+     "preguntas": [
+      "2010-005",
+      "2012-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El NEO-PI-R mide neuroticismo, extraversión, apertura, amabilidad y responsabilidad.",
+     "preguntas": [
+      "2009-196",
+      "2011-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sentimientos, ideas y valores son facetas de la apertura.",
+     "preguntas": [
+      "2014-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La búsqueda de emociones es faceta de la extraversión y va con gregarismo, actividad y asertividad.",
+     "preguntas": [
+      "2017-218",
+      "2022-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La impulsividad se incluye en el neuroticismo.",
+     "preguntas": [
+      "2016-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La responsabilidad separa a las personas formales de las descuidadas.",
+     "preguntas": [
+      "2024-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cordialidad refleja la calidad de la interacción.",
+     "preguntas": [
+      "2023-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La masculinidad-feminidad no está en el modelo.",
+     "preguntas": [
+      "2021-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tupes y Christal propusieron antes un modelo de cinco factores.",
+     "preguntas": [
+      "2023-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Zuckerman propuso otro modelo de cinco factores.",
+     "preguntas": [
+      "2015-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Neuroticismo y extraversión aparecen en casi todos los modelos factoriales.",
+     "preguntas": [
+      "2011-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor p se relaciona con neuroticismo, baja responsabilidad y baja amabilidad.",
+     "preguntas": [
+      "2023-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El neuroticismo equivale al afecto negativo.",
+     "preguntas": [
+      "2012-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cattell partió del análisis del lenguaje.",
+     "preguntas": [
+      "2022-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los datos T de Cattell proceden de tests objetivos que la persona no puede manipular.",
+     "preguntas": [
+      "2014-045",
+      "2016-235",
+      "2017-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En Cattell, ergios y sentimientos son rasgos dinámicos; los temperamentales son más estables.",
+     "preguntas": [
+      "2011-010",
+      "2015-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Quien puntúa alto en parmia es emprendedor.",
+     "preguntas": [
+      "2013-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 16PF es el test más representativo de las teorías factoriales.",
+     "preguntas": [
+      "2017-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La objetividad es un factor primario del modelo de Guilford.",
+     "preguntas": [
+      "2022-048"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Datos de Cattell",
+     "puntos": [
+      "L: vida, observadores. Q: cuestionarios. T: tests objetivos."
+     ]
+    },
+    {
+     "titulo": "Rasgos de Cattell",
+     "puntos": [
+      "Aptitudinales, temperamentales y dinámicos. Superficiales y fuente."
+     ]
+    },
+    {
+     "titulo": "Zuckerman",
+     "puntos": [
+      "Sociabilidad, neuroticismo-ansiedad, búsqueda de sensaciones impulsiva, agresión-hostilidad y actividad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Cinco factores del NEO",
+     "r": "Neuroticismo, extraversión, apertura, amabilidad y responsabilidad"
+    },
+    {
+     "p": "Dimensión de la búsqueda de emociones",
+     "r": "Extraversión"
+    },
+    {
+     "p": "Dimensión de la impulsividad en el NEO",
+     "r": "Neuroticismo"
+    },
+    {
+     "p": "Datos de tests objetivos en Cattell",
+     "r": "Datos T"
+    },
+    {
+     "p": "Origen de los cinco grandes",
+     "r": "El léxico y el análisis factorial"
+    },
+    {
+     "p": "Primeros autores de los cinco factores",
+     "r": "Tupes y Christal"
+    }
+   ]
+  },
+  {
+   "id": "personalidad-04",
+   "nombre": "Herencia, edad y bienestar",
+   "resumen": "Heredabilidad, desarrollo, sexo y felicidad.",
+   "hechos": [
+    {
+     "texto": "La heredabilidad de los cinco grandes está entre el 40 % y el 60 %.",
+     "preguntas": [
+      "2010-015",
+      "2021-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pesa más el ambiente no compartido que el compartido.",
+     "preguntas": [
+      "2017-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La heredabilidad se estudia también con genética molecular.",
+     "preguntas": [
+      "2015-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La extraversión baja con la edad.",
+     "preguntas": [
+      "2009-168",
+      "2011-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los mayores puntúan más en autocontrol, responsabilidad y cooperación.",
+     "preguntas": [
+      "2025-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El orden entre personas se mantiene muy estable a lo largo de la vida.",
+     "preguntas": [
+      "2024-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aunque la conducta varíe, los rasgos son estables.",
+     "preguntas": [
+      "2013-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los metaanálisis no hallan diferencias de sexo en impulsividad y reflexividad.",
+     "preguntas": [
+      "2010-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Twenge relaciona el aumento de ansiedad con más personas solas y menos nacimientos.",
+     "preguntas": [
+      "2026-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las personas extravertidas y poco neuróticas son más felices.",
+     "preguntas": [
+      "2010-008",
+      "2011-003",
+      "2016-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El neuroticismo se asocia al afrontamiento centrado en la emoción.",
+     "preguntas": [
+      "2009-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen de 2012 señaló el neuroticismo como mejor predictor del rendimiento laboral.",
+     "preguntas": [
+      "2012-001"
+     ],
+     "nota": "Los metaanálisis (Barrick y Mount, 1991) señalan la responsabilidad como el predictor más constante."
+    },
+    {
+     "texto": "En las culturas colectivistas es natural la autocrítica.",
+     "preguntas": [
+      "2025-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La emotividad negativa, con inhibición y huida altas, se asocia a la depresión.",
+     "preguntas": [
+      "2021-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inhibición ante lo no familiar equivale al neuroticismo en la infancia.",
+     "preguntas": [
+      "2010-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fredrickson: las emociones positivas amplían recursos y ayudan a adaptarse.",
+     "preguntas": [
+      "2025-042"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de estabilidad",
+     "puntos": [
+      "Absoluta: cambio de la media. Relativa o de orden: posición en el grupo. Estructural: mismos factores."
+     ]
+    },
+    {
+     "titulo": "Tendencia con la edad",
+     "puntos": [
+      "Suben amabilidad y responsabilidad; bajan neuroticismo, extraversión y apertura."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Heredabilidad de los cinco grandes",
+     "r": "Del 40 al 60 %"
+    },
+    {
+     "p": "Ambiente que más pesa",
+     "r": "El no compartido"
+    },
+    {
+     "p": "Rasgos de las personas más felices",
+     "r": "Extraversión alta y neuroticismo bajo"
+    },
+    {
+     "p": "Autora de la ampliación y construcción",
+     "r": "Fredrickson"
+    },
+    {
+     "p": "Autor de la inhibición conductual infantil",
+     "r": "Kagan"
+    }
+   ]
+  },
+  {
+   "id": "personalidad-05",
+   "nombre": "Aprendizaje social y cognición",
+   "resumen": "Rotter, Bandura, Mischel, Kelly y metas.",
+   "hechos": [
+    {
+     "texto": "Rotter: el potencial de conducta depende de la expectativa y del valor del refuerzo.",
+     "preguntas": [
+      "2012-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las expectativas de Rotter son creencias.",
+     "preguntas": [
+      "2014-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El lugar de control es dónde sitúa la persona la causa de su conducta.",
+     "preguntas": [
+      "2012-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El control interno lleva a esforzarse más.",
+     "preguntas": [
+      "2012-237"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El control interno aumenta con la edad.",
+     "preguntas": [
+      "2010-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El lugar de control se usa para evaluar expectativas.",
+     "preguntas": [
+      "2012-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La autoeficacia no es de Rotter, sino de Bandura.",
+     "preguntas": [
+      "2012-252"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La activación emocional es una fuente de autoeficacia.",
+     "preguntas": [
+      "2017-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una baja autoeficacia favorece la rumiación y la depresión.",
+     "preguntas": [
+      "2026-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mischel y Shoda: sistema cognitivo-afectivo y perfiles «si A, entonces X».",
+     "preguntas": [
+      "2023-103",
+      "2025-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los enfoques sociocognitivos estudian cómo maneja la persona cada situación.",
+     "preguntas": [
+      "2024-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Kelly: conocer es organizar la información de forma activa e individual.",
+     "preguntas": [
+      "2024-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cantor llama tareas vitales a las metas de un período de la vida.",
+     "preguntas": [
+      "2017-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cantor y Norem: optimismo y pesimismo defensivo son estrategias cognitivas.",
+     "preguntas": [
+      "2016-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "McAdams: rasgos, preocupaciones personales e historia de vida.",
+     "preguntas": [
+      "2014-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La coherencia de la historia de vida: orientación, estructura, afecto e integración.",
+     "preguntas": [
+      "2022-064"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fuentes de autoeficacia de Bandura",
+     "puntos": [
+      "Logros propios, experiencia vicaria, persuasión verbal y estado emocional. La más fuerte: los logros propios."
+     ]
+    },
+    {
+     "titulo": "Determinismo recíproco",
+     "puntos": [
+      "Persona, conducta y ambiente se influyen entre sí."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autor del lugar de control",
+     "r": "Rotter"
+    },
+    {
+     "p": "Autor de la autoeficacia",
+     "r": "Bandura"
+    },
+    {
+     "p": "Fuente más fuerte de autoeficacia",
+     "r": "Los logros propios"
+    },
+    {
+     "p": "Perfil «si… entonces»",
+     "r": "Mischel y Shoda"
+    },
+    {
+     "p": "Tres niveles de McAdams",
+     "r": "Rasgos, preocupaciones personales e historia de vida"
+    },
+    {
+     "p": "Autora de las tareas vitales",
+     "r": "Cantor"
+    }
+   ]
+  },
+  {
+   "id": "personalidad-06",
+   "nombre": "Yo, motivos y otros constructos",
+   "resumen": "Autodiscrepancia, logro, autodeterminación y tipo D.",
+   "hechos": [
+    {
+     "texto": "Higgins: el yo ideal reúne aspiraciones y metas.",
+     "preguntas": [
+      "2014-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distancia entre el yo real y el ideal se asocia a depresión.",
+     "preguntas": [
+      "2024-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distancia entre el yo real y el que debería ser se asocia a ansiedad.",
+     "preguntas": [
+      "2022-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una alta complejidad del autoconcepto protege el ánimo ante el estrés.",
+     "preguntas": [
+      "2017-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alta necesidad de logro prefiere tareas de dificultad media.",
+     "preguntas": [
+      "2022-038",
+      "2026-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La motivación de logro busca hacer las cosas lo mejor posible.",
+     "preguntas": [
+      "2009-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La regulación introyectada actúa para evitar la culpa.",
+     "preguntas": [
+      "2025-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la regulación identificada se valora la actividad, pero aún no está integrada.",
+     "preguntas": [
+      "2026-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "McAdams estudió el motivo de intimidad.",
+     "preguntas": [
+      "2023-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rogers: el motor de la conducta es la tendencia a la actualización.",
+     "preguntas": [
+      "2017-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La personalidad resistente une compromiso, control y desafío.",
+     "preguntas": [
+      "2014-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tipo D suma emociones negativas e inhibición social.",
+     "preguntas": [
+      "2014-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alexitimia es la dificultad para expresar emociones.",
+     "preguntas": [
+      "2012-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El LOT mide expectativas de optimismo.",
+     "preguntas": [
+      "2014-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una teoría implícita de entidad cree que los atributos no cambian.",
+     "preguntas": [
+      "2023-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Regular las emociones es una capacidad de la inteligencia emocional.",
+     "preguntas": [
+      "2013-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El liderazgo no forma parte del autoritarismo de derechas de Altemeyer.",
+     "preguntas": [
+      "2023-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La compra compulsiva se asocia a impulsividad emocional y cognitiva.",
+     "preguntas": [
+      "2026-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El superyó empieza a formarse hacia los 4 o 5 años, según Freud.",
+     "preguntas": [
+      "2012-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En Jung, la función sensación describe a personas realistas y prácticas.",
+     "preguntas": [
+      "2012-018"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Continuo de Deci y Ryan",
+     "puntos": [
+      "Desmotivación; regulación externa, introyectada, identificada e integrada; motivación intrínseca."
+     ]
+    },
+    {
+     "titulo": "Funciones de Jung",
+     "puntos": [
+      "Racionales: pensamiento y sentimiento. Irracionales: sensación e intuición."
+     ]
+    },
+    {
+     "titulo": "Dweck",
+     "puntos": [
+      "Entidad: metas de rendimiento. Incremental: metas de aprendizaje."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Yo real frente a yo ideal",
+     "r": "Depresión"
+    },
+    {
+     "p": "Yo real frente a yo debería",
+     "r": "Ansiedad"
+    },
+    {
+     "p": "Estudiar para no sentir culpa",
+     "r": "Regulación introyectada"
+    },
+    {
+     "p": "Tres componentes de la personalidad resistente",
+     "r": "Compromiso, control y desafío"
+    },
+    {
+     "p": "Autora de la personalidad resistente",
+     "r": "Kobasa"
+    },
+    {
+     "p": "Autora de las teorías implícitas",
+     "r": "Dweck"
+    }
+   ]
+  },
+  {
+   "id": "personalidad-07",
+   "nombre": "Trastornos de la personalidad",
+   "resumen": "Grupos A, B y C, modelo alternativo y diagnóstico.",
+   "hechos": [
+    {
+     "texto": "Paranoide: desconfía de amigos y de la fidelidad de la pareja sin motivo.",
+     "preguntas": [
+      "2015-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Esquizoide: desapego social y poca expresión emocional.",
+     "preguntas": [
+      "2015-104",
+      "2016-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una creencia esquizoide es «los otros no me compensan».",
+     "preguntas": [
+      "2014-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Esquizotípico: déficits sociales, distorsiones y conducta excéntrica; predispone a la esquizofrenia.",
+     "preguntas": [
+      "2012-085",
+      "2015-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La CIE-10 no incluye el esquizotípico entre los de personalidad.",
+     "preguntas": [
+      "2017-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Antisocial: transgrede las normas aunque conoce su sentido.",
+     "preguntas": [
+      "2015-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Histriónico: emoción superficial y cambiante.",
+     "preguntas": [
+      "2017-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ira y la autodestrucción distinguen al límite del histriónico.",
+     "preguntas": [
+      "2026-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el trastorno límite, la rumiación aumenta la desregulación, según el modelo de cascadas.",
+     "preguntas": [
+      "2025-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Evitativo: hipersensible al rechazo.",
+     "preguntas": [
+      "2012-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dependiente: sumisión, miedo a separarse y dejar que otros decidan.",
+     "preguntas": [
+      "2012-080",
+      "2016-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los esfuerzos desesperados por evitar el abandono son del límite, no del dependiente.",
+     "preguntas": [
+      "2025-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cinco ámbitos del DSM-5: afecto negativo, desapego, antagonismo, desinhibición y psicoticismo.",
+     "preguntas": [
+      "2021-060",
+      "2026-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo alternativo excluye, entre otros, el esquizoide.",
+     "preguntas": [
+      "2021-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El funcionamiento interpersonal se valora con empatía e intimidad.",
+     "preguntas": [
+      "2023-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La suspicacia es una faceta del desapego.",
+     "preguntas": [
+      "2025-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La grandiosidad y el desprecio por los límites ajenos apuntan al narcisista.",
+     "preguntas": [
+      "2026-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la infancia se puede diagnosticar si los rasgos son generalizados y duran un año.",
+     "preguntas": [
+      "2025-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DSM y la CIE-10 difieren sobre todo en la clasificación de estos trastornos.",
+     "preguntas": [
+      "2017-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Kernberg: el egocentrismo no define la organización límite.",
+     "preguntas": [
+      "2025-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de Livesley no incluye la extraversión.",
+     "preguntas": [
+      "2025-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El MCMI-IV es el test teórico más próximo al DSM.",
+     "preguntas": [
+      "2025-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El PAI-A evalúa personalidad normal y patológica.",
+     "preguntas": [
+      "2024-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El maquiavelismo no forma parte de los factores de la PCL-R de Hare.",
+     "preguntas": [
+      "2024-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La depresión introyectiva se caracteriza por autocrítica y altas metas de logro.",
+     "preguntas": [
+      "2021-071"
+     ],
+     "nota": "El examen la atribuye a Bowlby; los términos anaclítica e introyectiva son de Blatt."
+    },
+    {
+     "texto": "El apego preocupado une mucha ansiedad y gusto por la cercanía.",
+     "preguntas": [
+      "2026-176"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Grupos del DSM-5",
+     "puntos": [
+      "A, extraños: paranoide, esquizoide y esquizotípico. B, dramáticos: antisocial, límite, histriónico y narcisista. C, ansiosos: evitativo, dependiente y obsesivo-compulsivo."
+     ]
+    },
+    {
+     "titulo": "Modelo alternativo",
+     "puntos": [
+      "Criterio A: funcionamiento. Criterio B: rasgos. Conserva seis: antisocial, evitativo, límite, narcisista, obsesivo-compulsivo y esquizotípico."
+     ]
+    },
+    {
+     "titulo": "CIE-11",
+     "puntos": [
+      "Gravedad leve, moderada o grave, con rasgos dominantes y patrón límite opcional."
+     ]
+    },
+    {
+     "titulo": "Esquizoide y evitativo",
+     "puntos": [
+      "El esquizoide no desea relaciones; el evitativo las desea y las teme."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La CIE-11 abandona los tipos de trastorno de la personalidad y los describe por gravedad (leve, moderado o grave) y por rasgos dominantes, con un especificador de patrón límite.",
+     "fuente": "OMS, CIE-11",
+     "url": "https://icd.who.int/browse/2024-01/mms/en",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Trastornos del grupo A",
+     "r": "Paranoide, esquizoide y esquizotípico"
+    },
+    {
+     "p": "Trastornos del grupo C",
+     "r": "Evitativo, dependiente y obsesivo-compulsivo"
+    },
+    {
+     "p": "Desea relacionarse, pero teme el rechazo",
+     "r": "Evitativo"
+    },
+    {
+     "p": "No desea relacionarse",
+     "r": "Esquizoide"
+    },
+    {
+     "p": "Cinco ámbitos patológicos del DSM-5",
+     "r": "Afecto negativo, desapego, antagonismo, desinhibición y psicoticismo"
+    },
+    {
+     "p": "Trastornos del modelo alternativo",
+     "r": "Seis"
+    },
+    {
+     "p": "Enfoque de la CIE-11",
+     "r": "Dimensional por gravedad"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-154": "personalidad-01",
+  "2009-156": "personalidad-06",
+  "2009-157": "personalidad-01",
+  "2009-158": "personalidad-04",
+  "2009-161": "personalidad-02",
+  "2009-163": "personalidad-02",
+  "2009-168": "personalidad-04",
+  "2009-176": "personalidad-01",
+  "2009-195": "personalidad-02",
+  "2009-196": "personalidad-03",
+  "2010-003": "personalidad-02",
+  "2010-004": "personalidad-01",
+  "2010-005": "personalidad-03",
+  "2010-006": "personalidad-02",
+  "2010-007": "personalidad-05",
+  "2010-008": "personalidad-04",
+  "2010-011": "personalidad-01",
+  "2010-015": "personalidad-04",
+  "2010-019": "personalidad-04",
+  "2010-091": "personalidad-04",
+  "2011-001": "personalidad-01",
+  "2011-002": "personalidad-01",
+  "2011-003": "personalidad-04",
+  "2011-004": "personalidad-01",
+  "2011-005": "personalidad-04",
+  "2011-008": "personalidad-01",
+  "2011-009": "personalidad-03",
+  "2011-010": "personalidad-03",
+  "2011-012": "personalidad-01",
+  "2011-018": "personalidad-02",
+  "2011-020": "personalidad-01",
+  "2011-112": "personalidad-03",
+  "2012-001": "personalidad-04",
+  "2012-002": "personalidad-06",
+  "2012-004": "personalidad-02",
+  "2012-006": "personalidad-01",
+  "2012-010": "personalidad-03",
+  "2012-013": "personalidad-03",
+  "2012-015": "personalidad-05",
+  "2012-016": "personalidad-02",
+  "2012-017": "personalidad-05",
+  "2012-018": "personalidad-06",
+  "2012-019": "personalidad-01",
+  "2012-080": "personalidad-07",
+  "2012-081": "personalidad-07",
+  "2012-085": "personalidad-07",
+  "2012-207": "personalidad-05",
+  "2012-225": "personalidad-06",
+  "2012-237": "personalidad-05",
+  "2012-252": "personalidad-05",
+  "2013-027": "personalidad-06",
+  "2013-028": "personalidad-04",
+  "2013-233": "personalidad-03",
+  "2014-033": "personalidad-05",
+  "2014-034": "personalidad-06",
+  "2014-035": "personalidad-05",
+  "2014-036": "personalidad-03",
+  "2014-037": "personalidad-06",
+  "2014-039": "personalidad-02",
+  "2014-041": "personalidad-06",
+  "2014-042": "personalidad-06",
+  "2014-044": "personalidad-03",
+  "2014-045": "personalidad-03",
+  "2014-046": "personalidad-02",
+  "2014-193": "personalidad-07",
+  "2015-036": "personalidad-03",
+  "2015-038": "personalidad-03",
+  "2015-041": "personalidad-01",
+  "2015-042": "personalidad-04",
+  "2015-043": "personalidad-01",
+  "2015-104": "personalidad-07",
+  "2015-105": "personalidad-07",
+  "2015-107": "personalidad-07",
+  "2015-111": "personalidad-07",
+  "2016-017": "personalidad-03",
+  "2016-018": "personalidad-05",
+  "2016-022": "personalidad-03",
+  "2016-023": "personalidad-04",
+  "2016-049": "personalidad-02",
+  "2016-204": "personalidad-07",
+  "2016-205": "personalidad-07",
+  "2016-235": "personalidad-03",
+  "2017-038": "personalidad-03",
+  "2017-083": "personalidad-07",
+  "2017-087": "personalidad-07",
+  "2017-119": "personalidad-07",
+  "2017-190": "personalidad-06",
+  "2017-215": "personalidad-06",
+  "2017-216": "personalidad-02",
+  "2017-217": "personalidad-03",
+  "2017-218": "personalidad-03",
+  "2017-219": "personalidad-05",
+  "2017-220": "personalidad-04",
+  "2017-221": "personalidad-05",
+  "2021-046": "personalidad-04",
+  "2021-060": "personalidad-07",
+  "2021-062": "personalidad-07",
+  "2021-071": "personalidad-07",
+  "2021-099": "personalidad-04",
+  "2021-102": "personalidad-02",
+  "2021-104": "personalidad-03",
+  "2021-119": "personalidad-02",
+  "2022-035": "personalidad-03",
+  "2022-036": "personalidad-03",
+  "2022-038": "personalidad-06",
+  "2022-045": "personalidad-02",
+  "2022-048": "personalidad-03",
+  "2022-064": "personalidad-05",
+  "2022-209": "personalidad-06",
+  "2023-013": "personalidad-06",
+  "2023-058": "personalidad-07",
+  "2023-098": "personalidad-03",
+  "2023-102": "personalidad-06",
+  "2023-103": "personalidad-05",
+  "2023-106": "personalidad-03",
+  "2023-108": "personalidad-02",
+  "2023-109": "personalidad-03",
+  "2023-202": "personalidad-06",
+  "2024-023": "personalidad-02",
+  "2024-025": "personalidad-07",
+  "2024-040": "personalidad-01",
+  "2024-041": "personalidad-05",
+  "2024-042": "personalidad-06",
+  "2024-045": "personalidad-04",
+  "2024-046": "personalidad-05",
+  "2024-049": "personalidad-03",
+  "2024-051": "personalidad-01",
+  "2024-053": "personalidad-07",
+  "2025-042": "personalidad-04",
+  "2025-043": "personalidad-04",
+  "2025-044": "personalidad-05",
+  "2025-049": "personalidad-04",
+  "2025-050": "personalidad-06",
+  "2025-053": "personalidad-07",
+  "2025-128": "personalidad-07",
+  "2025-153": "personalidad-07",
+  "2025-154": "personalidad-07",
+  "2025-155": "personalidad-07",
+  "2025-180": "personalidad-07",
+  "2025-205": "personalidad-07",
+  "2026-053": "personalidad-06",
+  "2026-054": "personalidad-01",
+  "2026-058": "personalidad-05",
+  "2026-059": "personalidad-06",
+  "2026-060": "personalidad-04",
+  "2026-152": "personalidad-06",
+  "2026-159": "personalidad-07",
+  "2026-160": "personalidad-07",
+  "2026-164": "personalidad-07",
+  "2026-176": "personalidad-07"
+ }
+}

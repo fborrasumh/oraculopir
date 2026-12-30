@@ -1,0 +1,57 @@
+@personalidad-01|Eje|Concepto|Rasgo
+a1=Estabilidad; a2=Estudio; a3=Componentes
+b1=Rasgo; b2=Estado; b3=Consistencia transituacional; b4=Método clínico; b5=Método correlacional; b6=Carácter; b7=Rasgos motivacionales
+c1=Predisposición; c2=Manifestación actual; c3=Situaciones distintas; c4=Fenómenos excepcionales; c5=Análisis factorial; c6=Costumbres e ideales; c7=Actitudes y valores
+a1>b1 distingue el 1; a1>b2 distingue el 2; a1>b3 incluye la 4; a2>b4 usa el 12; a2>b5 usa el 11; a3>b6 incluyen el 8; a3>b7 incluyen los 9; b1>c1 es una 1; b2>c2 es la 2; b3>c3 actúa igual en 4; b4>c4 estudia 12; b5>c5 usa el 11; b6>c6 reúne 8; b7>c7 incluyen 9
+T Enfoque|Prioridad
+r Internalista|La persona|19
+r Situacionista|La situación|19
+@personalidad-02|Autor|Dimensión|Base o rasgo
+a1=Eysenck; a2=Gray; a3=Cloninger
+b1=Extraversión; b2=Neuroticismo; b3=Psicoticismo; b4=Impulsividad; b5=Ansiedad; b6=Búsqueda de novedad; b7=Persistencia
+c1=Activación cortical baja; c2=Predisposición; c3=Frío y egocéntrico; c4=Sensible a la recompensa; c5=Sistema de inhibición; c6=Dopamina; c7=Temperamento, no carácter
+a1>b1 propone la 1; a1>b2 propone el 1; a1>b3 propone el 1; a2>b4 propone la 9; a2>b5 propone la 10; a3>b6 propone la 12; a3>b7 incluye la 13; b1>c1 tiene una 2; b2>c2 es una 3; b3>c3 es 5; b4>c4 es 18; b5>c5 depende del 10; b6>c6 se asocia a la 12; b7>c7 es 13
+T Temperamento|Eysenck
+r Sanguíneo|Extravertido estable|15
+r Colérico|Extravertido inestable|6,15
+@personalidad-03|Modelo|Factor|Faceta o dato
+a1=Cinco grandes; a2=Cattell
+b1=Neuroticismo; b2=Extraversión; b3=Apertura; b4=Amabilidad; b5=Responsabilidad; b6=Datos T; b7=Rasgos dinámicos
+c1=Impulsividad; c2=Búsqueda de emociones; c3=Ideas y valores; c4=Calidad de la interacción; c5=Formalidad; c6=Tests objetivos; c7=Ergios y sentimientos
+a1>b1 incluye el 3; a1>b2 incluye la 3; a1>b3 incluye la 3; a1>b4 incluye la 3; a1>b5 incluye la 3; a2>b6 usa los 16; a2>b7 propone los 17; b1>c1 incluye la 6; b2>c2 incluye la 5; b3>c3 incluye 4; b4>c4 refleja la 8; b5>c5 distingue la 7; b6>c6 vienen de 16; b7>c7 son 17
+T Dato de Cattell|Fuente
+r L|Vida y observadores|21
+r Q|Cuestionarios|21
+r T|Tests objetivos|16,21
+@personalidad-04|Influencia|Dato|Efecto
+a1=Genética; a2=Edad; a3=Emoción; a4=Cultura
+b1=Del 40 al 60 %; b2=Ambiente no compartido; b3=Menos extraversión; b4=Más responsabilidad; b5=Extraversión y poco neuroticismo; b6=Neuroticismo; b7=Colectivismo
+c1=Diferencias entre personas; c2=Orden estable; c3=Más felicidad; c4=Afrontar con la emoción; c5=Autocrítica
+a1>b1 explica 1; a1>b2 se completa con el 2; a2>b3 trae 4; a2>b4 trae 5; a3>b5 depende de 10; a3>b6 depende del 11; a4>b7 incluye el 13; b1>c1 explican las 1; b2>c1 explica 2; b3>c2 aun así 6; b5>c3 dan 10; b6>c4 lleva a 11; b7>c5 favorece la 13
+T Estabilidad|Qué mide
+r Absoluta|La media|17
+r Relativa|El orden en el grupo|6,17
+@personalidad-05|Autor|Concepto|Detalle
+a1=Rotter; a2=Bandura; a3=Mischel y Shoda; a4=Kelly; a5=Cantor; a6=McAdams
+b1=Potencial de conducta; b2=Lugar de control; b3=Autoeficacia; b4=Sistema cognitivo-afectivo; b5=Constructos personales; b6=Tareas vitales; b7=Historia de vida
+c1=Expectativa y valor; c2=Interno: más esfuerzo; c3=Activación emocional; c4=Si A, entonces X; c5=Organización individual; c6=Metas de una etapa; c7=Tercer nivel
+a1>b1 define el 1; a1>b2 define el 3; a2>b3 define la 7; a3>b4 proponen el 10; a4>b5 propone los 12; a5>b6 propone las 13; a6>b7 incluye la 15; b1>c1 depende de 1; b2>c2 si es 4; b3>c3 una fuente es la 8; b4>c4 sigue la regla 10; b5>c5 suponen una 12; b6>c6 son 13; b7>c7 es el 15
+T Fuente de autoeficacia|Ejemplo
+r Logros propios|Haberlo hecho antes|17
+r Experiencia vicaria|Ver a otro lograrlo|17
+@personalidad-06|Tema|Concepto|Consecuencia
+a1=Autodiscrepancia; a2=Autodeterminación; a3=Logro; a4=Salud
+b1=Real e ideal; b2=Real y debería; b3=Regulación introyectada; b4=Regulación identificada; b5=Necesidad de logro alta; b6=Personalidad resistente; b7=Tipo D
+c1=Depresión; c2=Ansiedad; c3=Evitar la culpa; c4=Valora la actividad; c5=Dificultad media; c6=Compromiso, control y desafío; c7=Inhibición social
+a1>b1 compara 2; a1>b2 compara 3; a2>b3 incluye la 7; a2>b4 incluye la 8; a3>b5 estudia la 5; a4>b6 estudia la 11; a4>b7 estudia el 12; b1>c1 la distancia da 2; b2>c2 la distancia da 3; b3>c3 busca 7; b4>c4 ya se 8; b5>c5 prefiere 5; b6>c6 suma 11; b7>c7 incluye 12
+T Teoría implícita|Creencia
+r De entidad|No se puede cambiar|15
+r Incremental|Se puede mejorar|23
+@personalidad-07|Grupo|Trastorno|Clave
+a1=Grupo A; a2=Grupo B; a3=Grupo C
+b1=Paranoide; b2=Esquizoide; b3=Esquizotípico; b4=Antisocial; b5=Límite; b6=Histriónico; b7=Narcisista; b8=Evitativo; b9=Dependiente
+c1=Desconfianza; c2=Desapego; c3=Excentricidad; c4=Transgrede normas; c5=Autodestrucción e ira; c6=Emoción superficial; c7=Grandiosidad; c8=Temor al rechazo; c9=Sumisión
+a1>b1 incluye el 27; a1>b2 incluye el 27; a1>b3 incluye el 27; a2>b4 incluye el 27; a2>b5 incluye el 27; a2>b6 incluye el 27; a2>b7 incluye el 27; a3>b8 incluye el 27; a3>b9 incluye el 27; b1>c1 muestra 1; b2>c2 muestra 2; b3>c3 muestra 4; b4>c4 porque 6; b5>c5 muestra 8; b6>c6 muestra 7; b7>c7 muestra 17; b8>c8 muestra 10; b9>c9 muestra 11
+T Sistema|Enfoque
+r DSM-5, sección II|Categorías|27
+r CIE-11|Gravedad y rasgos|29
