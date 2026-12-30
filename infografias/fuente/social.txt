@@ -1,0 +1,56 @@
+@social-01|Teoría|Elemento|Resultado
+a1=Kelley; a2=Weiner; a3=Sesgos
+b1=Consenso; b2=Distintividad; b3=Consistencia; b4=Controlabilidad; b5=Error fundamental; b6=Actor-observador; b7=Falso consenso
+c1=Causa: el estímulo; c2=Tres dimensiones; c3=Disposición de la persona; c4=Lo mío, por la situación; c5=Los demás son como yo
+a1>b1 usa el 1; a1>b2 usa la 1; a1>b3 usa la 1; a2>b4 incluye la 3; a3>b5 incluyen el 4; a3>b6 incluyen el 5; a3>b7 incluyen el 6; b1>c1 si es alto, 2; b2>c1 si es alta, 2; b3>c1 si es alta, 2; b4>c2 es una de 3; b5>c3 abusa de la 4; b6>c4 dice que 5; b7>c5 cree que 6
+T Patrón de Kelley|Causa
+r Todo alto|Estímulo|2
+r Solo alta la consistencia|Persona|8
+@social-02|Proceso|Concepto|Efecto
+a1=Impresiones; a2=Juicio; a3=Cerebro
+b1=Rasgos centrales; b2=Primacía; b3=Teorías implícitas; b4=Disponibilidad; b5=Correlación ilusoria; b6=Amígdala
+c1=Pesan en la impresión; c2=Dependen del contexto; c3=Lo primero manda; c4=Rasgos unidos; c5=Ejemplos fáciles de recordar; c6=Estereotipos; c7=Primera impresión
+a1>b1 se basan en 1; a1>b2 sufren la 3; a1>b3 usan las 4; a2>b4 usa la 6; a2>b5 sufre la 7; a3>b6 activa la 8; b1>c1 porque 1; b1>c2 porque 2; b2>c3 porque 3; b3>c4 suponen 4; b4>c5 usa 6; b5>c6 explica los 7; b6>c7 participa en la 8
+T Rasgo en Asch|Tipo
+r Cálido o frío|Central|9
+r Educado o grosero|Periférico|9
+@social-03|Autor|Teoría|Elemento
+a1=Fishbein y Ajzen; a2=Festinger; a3=Fazio; a4=Steele; a5=Thurstone
+b1=Acción razonada; b2=Acción planificada; b3=Disonancia; b4=MODE; b5=Autoafirmación; b6=Modelo unitario
+c1=Norma subjetiva; c2=Control percibido; c3=Intención; c4=Complacencia inducida; c5=Espontáneo y elaborado; c6=Otra área valiosa; c7=Solo afecto
+a1>b1 proponen la 4; a1>b2 la amplían en la 6; a2>b3 propuso la 10; a3>b4 propuso el 9; a4>b5 propuso la de 15; a5>b6 propuso el 2; b1>c1 incluye la 4; b1>c3 pasa por la 7; b2>c2 añade el 6; b3>c4 incluye la 13; b4>c5 une 9; b5>c6 refuerza 15; b6>c7 mide 2
+T Teoría|Factores de la intención
+r Acción razonada|Actitud y norma subjetiva|4
+r Acción planificada|Los anteriores y el control percibido|6
+@social-04|Técnica o teoría|Mecanismo|Resultado
+a1=Pie en la puerta; a2=Portazo en la cara; a3=Bola baja; a4=Reactancia; a5=Elaboración; a6=Tiempo
+b1=Petición pequeña antes; b2=Petición grande antes; b3=Costes ocultos; b4=Libertad amenazada; b5=Motivación y capacidad; b6=Fuente olvidada
+c1=Coherencia con lo hecho; c2=Concesión recíproca; c3=Se hace lo contrario; c4=Ruta central; c5=Efecto de adormecimiento
+a1>b1 empieza con 1; a2>b2 empieza con 2; a3>b3 revela 3; a4>b4 surge por la 4; a5>b5 depende de 7; a6>b6 separa la 8; b1>c1 crea 12; b2>c2 parece una 12; b3>c1 usa la 12; b4>c3 y 5; b5>c4 abren la 11; b6>c5 produce el 8
+T Ruta|Cambio
+r Central|Duradero|11
+r Periférica|Débil|11
+@social-05|Proceso|Fenómeno|Condición
+a1=Conformidad; a2=Obediencia; a3=Minoría; a4=Decisión; a5=Rendimiento; a6=Liderazgo
+b1=Influencia normativa; b2=Milgram; b3=Conversión; b4=Pensamiento grupal; b5=Polarización; b6=Facilitación social; b7=Holgazanería; b8=Transaccional
+c1=Baja sin unanimidad; c2=Baja si la víctima está cerca; c3=Paradigma azul-verde; c4=Líder directivo; c5=Más extrema; c6=Tarea fácil; c7=Meta común; c8=Recompensas
+a1>b1 nace de la 1; a2>b2 la estudió 3; a3>b3 logra la 5; a4>b4 sufre el 6; a4>b5 sufre la 8; a5>b6 cambia por la 9; a5>b7 cambia por la 11; a6>b8 puede ser 13; b1>c1 porque 2; b2>c2 porque 3; b3>c3 se vio con el 5; b4>c4 lo favorece un 7; b5>c5 porque 8; b6>c6 mejora la 9; b7>c7 aparece en una 11; b8>c8 cambia 13
+T Influencia|Meta
+r Normativa|Gustar|1,22
+r Informativa|Acertar|22
+@social-06|Teoría|Mecanismo|Efecto o salida
+a1=Identidad social; a2=Conflicto realista; a3=Fiske; a4=Sexismo; a5=Reducir el prejuicio; a6=Cultura
+b1=Grupo mínimo; b2=Movilidad individual; b3=Recursos limitados; b4=Calidez y competencia; b5=Hostil y benevolente; b6=Recategorización; b7=Contacto extendido; b8=Individualismo
+c1=Favorecer al endogrupo; c2=Cambiar de grupo; c3=Conflicto; c4=Envidia o lástima; c5=Ambivalencia; c6=Endogrupo común; c7=Mejor actitud; c8=Yo independiente
+a1>b1 nace del 2; a1>b2 incluye la 3; a2>b3 nace de 5; a3>b4 cruza 7; a4>b5 puede ser 9; a5>b6 se logra con la 11; a5>b7 se logra con el 12; a6>b8 varía en 16; b1>c1 basta para 2; b2>c2 es 3; b3>c3 crean el 5; b4>c4 producen 7,18; b5>c5 forman la 9; b6>c6 crea un 11; b7>c7 logra una 12; b8>c8 da un 13
+T Percepción de Fiske|Emoción
+r Fría y competente|Envidia|7
+r Cálida e incompetente|Lástima|18
+@social-07|Área|Concepto|Explicación
+a1=Ayuda; a2=Agresión; a3=Relaciones; a4=Trabajo; a5=Bienestar
+b1=Efecto espectador; b2=Aprendizaje vicario; b3=Transferencia de excitación; b4=Triángulo del amor; b5=Convoy social; b6=Engagement; b7=Relaciones humanas; b8=Paradoja de Easterlin
+c1=Difusión de responsabilidad; c2=Violencia recompensada; c3=Activación previa; c4=Intimidad, pasión y compromiso; c5=Apoyo en círculos; c6=Vigor y dedicación; c7=Elton Mayo; c8=Posición relativa
+a1>b1 baja por el 1; a2>b2 se aprende por 6; a2>b3 crece por la 7; a3>b4 incluyen el 9; a3>b5 incluyen el 10; a4>b6 incluye el 12; a4>b7 incluye las 15; a5>b8 incluye la 11; b1>c1 se debe a la 2; b2>c2 basta ver 6; b3>c3 usa la 7; b4>c4 une 9; b5>c5 da 10; b6>c6 es 12; b7>c7 las destacó 15; b8>c8 importa la 11
+T Necesidad de Maslow|Lugar
+r Fisiológicas|Base|16
+r Autorrealización|Cima|16

@@ -1,0 +1,1175 @@
+{
+ "asig": "social",
+ "temas": [
+  {
+   "id": "social-01",
+   "nombre": "Atribución causal",
+   "resumen": "Kelley, Weiner y los sesgos.",
+   "hechos": [
+    {
+     "texto": "Kelley: se atiende a la distintividad, el consenso y la consistencia.",
+     "preguntas": [
+      "2025-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si las tres son altas, la causa se atribuye al estímulo.",
+     "preguntas": [
+      "2023-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Weiner: lugar de causalidad, estabilidad y controlabilidad.",
+     "preguntas": [
+      "2021-016",
+      "2022-039",
+      "2023-100",
+      "2024-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El error fundamental o sesgo de correspondencia explica la conducta ajena por la disposición de la persona.",
+     "preguntas": [
+      "2011-260",
+      "2015-229",
+      "2017-051",
+      "2021-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Actor-observador: lo mío, por la situación; lo ajeno, por la persona.",
+     "preguntas": [
+      "2026-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El falso consenso es creer que los demás actúan como uno mismo.",
+     "preguntas": [
+      "2011-248",
+      "2014-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conducta indeseable se atribuye más a rasgos internos.",
+     "preguntas": [
+      "2011-245"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Kelley: combinaciones",
+     "puntos": [
+      "Consenso bajo, distintividad baja y consistencia alta: la causa es la persona.",
+      "Consistencia baja: la causa son las circunstancias."
+     ]
+    },
+    {
+     "titulo": "Otros sesgos",
+     "puntos": [
+      "Autoservicio: el éxito, por mí; el fracaso, por fuera. Falsa singularidad: creerse único en lo bueno."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tres dimensiones de Weiner",
+     "r": "Lugar, estabilidad y controlabilidad"
+    },
+    {
+     "p": "Tres factores de Kelley",
+     "r": "Consenso, distintividad y consistencia"
+    },
+    {
+     "p": "Todos altos en Kelley: ¿causa?",
+     "r": "El estímulo"
+    },
+    {
+     "p": "«Todos harían lo mismo que yo»",
+     "r": "Falso consenso"
+    },
+    {
+     "p": "Atribuirse el éxito y culpar al azar del fracaso",
+     "r": "Sesgo de autoservicio"
+    }
+   ]
+  },
+  {
+   "id": "social-02",
+   "nombre": "Percepción social y heurísticos",
+   "resumen": "Asch, primeras impresiones y juicios.",
+   "hechos": [
+    {
+     "texto": "Los rasgos centrales pesan mucho en la impresión final.",
+     "preguntas": [
+      "2012-240"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un rasgo puede ser central en un contexto y periférico en otro, según Asch.",
+     "preguntas": [
+      "2014-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto de primacía ajusta la información nueva a la primera impresión.",
+     "preguntas": [
+      "2026-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las teorías implícitas de la personalidad suponen que unos rasgos van unidos a otros.",
+     "preguntas": [
+      "2014-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La defensa perceptiva sube el umbral para percibir lo amenazante.",
+     "preguntas": [
+      "2014-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disponibilidad juzga la frecuencia por los ejemplos que se recuerdan antes.",
+     "preguntas": [
+      "2014-090",
+      "2016-146",
+      "2024-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La correlación ilusoria exagera la relación entre dos variables y explica estereotipos sobre minorías.",
+     "preguntas": [
+      "2011-247",
+      "2021-018",
+      "2024-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la primera impresión participan la cingulada posterior y la amígdala.",
+     "preguntas": [
+      "2021-027"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Asch",
+     "puntos": [
+      "«Cálido» y «frío» son rasgos centrales; «educado» y «grosero» son periféricos."
+     ]
+    },
+    {
+     "titulo": "Efecto halo",
+     "puntos": [
+      "Un rasgo destacado tiñe el resto."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Rasgos centrales de Asch",
+     "r": "Cálido y frío"
+    },
+    {
+     "p": "Asociar minoría y delito sin base",
+     "r": "Correlación ilusoria"
+    },
+    {
+     "p": "Peso de la primera información",
+     "r": "Efecto de primacía"
+    },
+    {
+     "p": "«Si es simpático, será generoso»",
+     "r": "Teoría implícita de la personalidad"
+    }
+   ]
+  },
+  {
+   "id": "social-03",
+   "nombre": "Actitudes, disonancia y conducta",
+   "resumen": "Tres componentes, acción razonada y MODE.",
+   "hechos": [
+    {
+     "texto": "El modelo de tres componentes incluye creencias, sentimientos y tendencias de conducta.",
+     "preguntas": [
+      "2013-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo unitario de Thurstone solo considera el afecto.",
+     "preguntas": [
+      "2024-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El continuo de la actitud combina intensidad y valencia.",
+     "preguntas": [
+      "2009-248"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acción razonada explica cómo influyen las actitudes: la intención depende de la actitud y de la norma subjetiva.",
+     "preguntas": [
+      "2013-231",
+      "2025-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sin motivación para acomodarse, la norma subjetiva no influye.",
+     "preguntas": [
+      "2009-254"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acción planificada añade el control conductual percibido.",
+     "preguntas": [
+      "2022-019",
+      "2023-097",
+      "2026-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El determinante directo de la conducta es la intención.",
+     "preguntas": [
+      "2014-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La autopercepción no forma parte del modelo de Fishbein y Ajzen.",
+     "preguntas": [
+      "2016-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo MODE une procesamiento espontáneo y elaborado.",
+     "preguntas": [
+      "2023-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disonancia es el malestar por la falta de coherencia; motiva a justificarse.",
+     "preguntas": [
+      "2010-206",
+      "2016-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "También aparece tras elegir entre dos opciones igual de atractivas.",
+     "preguntas": [
+      "2014-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la actitud es importante, se tiende a trivializar la conducta contraria.",
+     "preguntas": [
+      "2010-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La complacencia inducida es un tipo de disonancia.",
+     "preguntas": [
+      "2024-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el equilibrio de Heider, a veces se aísla lo disonante en vez de resolverlo.",
+     "preguntas": [
+      "2012-259"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Steele: autoafirmarse en otra área protege el yo amenazado.",
+     "preguntas": [
+      "2025-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el diferencial semántico sí se responde rápido, con la primera impresión.",
+     "preguntas": [
+      "2022-046"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Festinger y Carlsmith",
+     "puntos": [
+      "Quien cobró 1 dólar por mentir cambió más de actitud que quien cobró 20."
+     ]
+    },
+    {
+     "titulo": "Bem",
+     "puntos": [
+      "Autopercepción: inferimos la actitud viendo nuestra conducta."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autor de la disonancia",
+     "r": "Festinger"
+    },
+    {
+     "p": "Lo que añade la acción planificada",
+     "r": "El control conductual percibido"
+    },
+    {
+     "p": "Tres componentes de la actitud",
+     "r": "Cognitivo, afectivo y conductual"
+    },
+    {
+     "p": "Autor de la autopercepción",
+     "r": "Bem"
+    },
+    {
+     "p": "Determinante directo de la conducta en Ajzen",
+     "r": "La intención"
+    },
+    {
+     "p": "Autor del modelo MODE",
+     "r": "Fazio"
+    }
+   ]
+  },
+  {
+   "id": "social-04",
+   "nombre": "Persuasión y reactancia",
+   "resumen": "Técnicas de venta, elaboración y rumor.",
+   "hechos": [
+    {
+     "texto": "Pie en la puerta: primero una petición pequeña y luego la grande.",
+     "preguntas": [
+      "2017-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Portazo en la cara: primero una petición grande y luego la real.",
+     "preguntas": [
+      "2009-249",
+      "2025-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bola baja: se acepta y después aparecen costes ocultos.",
+     "preguntas": [
+      "2021-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reactancia es la reacción ante una amenaza a la propia libertad.",
+     "preguntas": [
+      "2011-249",
+      "2016-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por la reactancia se valora más lo censurado o se hace lo contrario.",
+     "preguntas": [
+      "2009-250",
+      "2024-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reactancia no resta atractivo a la conducta amenazada.",
+     "preguntas": [
+      "2022-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de probabilidad de elaboración depende de motivación y capacidad.",
+     "preguntas": [
+      "2017-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Efecto de adormecimiento: con el tiempo se separan el mensaje y la fuente poco fiable.",
+     "preguntas": [
+      "2012-258"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto de mera exposición aumenta la atracción.",
+     "preguntas": [
+      "2009-258",
+      "2015-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rumor se acorta y simplifica: nivelación.",
+     "preguntas": [
+      "2011-246"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Modelo de Petty y Cacioppo",
+     "puntos": [
+      "Ruta central: argumentos, cambio duradero. Ruta periférica: señales, cambio débil."
+     ]
+    },
+    {
+     "titulo": "Principios de Cialdini",
+     "puntos": [
+      "Reciprocidad, compromiso, prueba social, simpatía, autoridad y escasez."
+     ]
+    },
+    {
+     "titulo": "Rumor",
+     "puntos": [
+      "Nivelación, agudización y asimilación, según Allport y Postman."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Empezar por poco para pedir mucho",
+     "r": "Pie en la puerta"
+    },
+    {
+     "p": "Empezar por mucho para pedir poco",
+     "r": "Portazo en la cara"
+    },
+    {
+     "p": "Costes ocultos tras aceptar",
+     "r": "Bola baja"
+    },
+    {
+     "p": "Ruta con cambio más duradero",
+     "r": "La central"
+    },
+    {
+     "p": "Autor de la reactancia",
+     "r": "Brehm"
+    },
+    {
+     "p": "Un mensaje gana fuerza con el tiempo",
+     "r": "Efecto de adormecimiento"
+    }
+   ]
+  },
+  {
+   "id": "social-05",
+   "nombre": "Influencia social y procesos de grupo",
+   "resumen": "Conformidad, obediencia, pensamiento grupal y liderazgo.",
+   "hechos": [
+    {
+     "texto": "La influencia normativa es conformarse para lograr aprobación y evitar el rechazo.",
+     "preguntas": [
+      "2011-250",
+      "2017-052",
+      "2024-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Romper la unanimidad reduce la conformidad.",
+     "preguntas": [
+      "2016-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En Milgram, la obediencia bajaba cuanto más cerca estaba la víctima.",
+     "preguntas": [
+      "2011-254"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Impacto social: influye más una fuente intensa, como un experto.",
+     "preguntas": [
+      "2012-236"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El paradigma azul-verde de Moscovici mostró la conversión.",
+     "preguntas": [
+      "2023-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pensamiento grupal incluye ilusión de unanimidad y de invulnerabilidad, y presión sobre los disidentes.",
+     "preguntas": [
+      "2009-246",
+      "2011-244",
+      "2015-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un liderazgo directivo lo favorece, según Janis.",
+     "preguntas": [
+      "2017-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La polarización lleva a decisiones más extremas que la media inicial.",
+     "preguntas": [
+      "2012-241"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Facilitación social: con público mejoran las tareas fáciles y empeoran las mal aprendidas.",
+     "preguntas": [
+      "2012-239",
+      "2015-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aprehensión por la evaluación, el impulso y la distracción explican la facilitación; la reactancia, no.",
+     "preguntas": [
+      "2022-017",
+      "2026-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Holgazanería social: menos esfuerzo en una meta común.",
+     "preguntas": [
+      "2025-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El líder autocrático consigue productividad solo cuando está presente.",
+     "preguntas": [
+      "2012-238"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El liderazgo transaccional intercambia recompensas.",
+     "preguntas": [
+      "2017-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cohesión previa no es una dimensión de Fiedler.",
+     "preguntas": [
+      "2021-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estados de expectativas de Berger explican cómo surge el estatus.",
+     "preguntas": [
+      "2022-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fase de identificación crea barreras frente a otros grupos.",
+     "preguntas": [
+      "2009-245"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fase de investigación de Levine y Moreland incluye reclutamiento y reconocimiento.",
+     "preguntas": [
+      "2023-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cuestionario de Carron incluye la atracción individual hacia la tarea.",
+     "preguntas": [
+      "2023-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La nominación por los iguales cuenta elecciones y rechazos.",
+     "preguntas": [
+      "2017-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lewin: el espacio vital es todo lo que influye en la conducta en un momento.",
+     "preguntas": [
+      "2015-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En Lewin, la distancia psicológica es inversa a la intensidad de la fuerza.",
+     "preguntas": [
+      "2017-191"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Deutsch y Gerard",
+     "puntos": [
+      "Influencia normativa: gustar. Informativa: acertar."
+     ]
+    },
+    {
+     "titulo": "Fiedler",
+     "puntos": [
+      "Relaciones líder-miembros, estructura de la tarea y poder del líder."
+     ]
+    },
+    {
+     "titulo": "Tuckman",
+     "puntos": [
+      "Formación, conflicto, normalización, rendimiento y disolución."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Conformarse para gustar",
+     "r": "Influencia normativa"
+    },
+    {
+     "p": "Conformarse para acertar",
+     "r": "Influencia informativa"
+    },
+    {
+     "p": "Autor del pensamiento grupal",
+     "r": "Janis"
+    },
+    {
+     "p": "Autor de la influencia minoritaria",
+     "r": "Moscovici"
+    },
+    {
+     "p": "Mejorar con público en tareas fáciles",
+     "r": "Facilitación social"
+    },
+    {
+     "p": "Esforzarse menos en grupo",
+     "r": "Holgazanería social"
+    },
+    {
+     "p": "Tres factores de Fiedler",
+     "r": "Relaciones, estructura de la tarea y poder"
+    }
+   ]
+  },
+  {
+   "id": "social-06",
+   "nombre": "Prejuicio, identidad social y cultura",
+   "resumen": "Tajfel, Fiske, sexismo ambivalente y Hofstede.",
+   "hechos": [
+    {
+     "texto": "La identidad social es la parte del autoconcepto que viene de los grupos.",
+     "preguntas": [
+      "2017-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El paradigma del grupo mínimo dio origen a la teoría de la identidad social.",
+     "preguntas": [
+      "2022-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La movilidad individual es dejar el grupo por otro de mayor estatus.",
+     "preguntas": [
+      "2010-253"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una persona despersonalizada sigue al líder sin cuestionarlo.",
+     "preguntas": [
+      "2024-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El conflicto realista nace de competir por recursos limitados.",
+     "preguntas": [
+      "2016-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La homogeneidad del exogrupo es verlos a todos iguales.",
+     "preguntas": [
+      "2025-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiske: baja calidez con alta competencia produce envidia.",
+     "preguntas": [
+      "2022-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Devine: en personas poco prejuiciosas chocan la respuesta automática y las creencias personales.",
+     "preguntas": [
+      "2022-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sexismo ambivalente es hostil y benevolente.",
+     "preguntas": [
+      "2023-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El racismo simbólico une afecto negativo y ética protestante.",
+     "preguntas": [
+      "2023-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La recategorización en un endogrupo común reduce el prejuicio.",
+     "preguntas": [
+      "2012-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Contacto extendido: saber que un amigo del grupo tiene un amigo del exogrupo mejora la actitud.",
+     "preguntas": [
+      "2026-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las culturas individualistas tienen un yo independiente.",
+     "preguntas": [
+      "2012-234",
+      "2013-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La persona alocéntrica antepone las metas del grupo.",
+     "preguntas": [
+      "2009-251"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las culturas colectivistas se ayuda más al parecido, porque el endogrupo se distingue más.",
+     "preguntas": [
+      "2009-243"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hofstede: distancia de poder, evitación de la incertidumbre, individualismo y masculinidad.",
+     "preguntas": [
+      "2024-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cultura del honor justifica la violencia ante ataques a la reputación.",
+     "preguntas": [
+      "2015-018"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Modelo de Fiske",
+     "puntos": [
+      "Calidez alta y competencia baja: lástima. Las dos bajas: desprecio. Las dos altas: admiración."
+     ]
+    },
+    {
+     "titulo": "Condiciones de contacto de Allport",
+     "puntos": [
+      "Igual estatus, metas comunes, cooperación y apoyo institucional."
+     ]
+    },
+    {
+     "titulo": "Sherif",
+     "puntos": [
+      "Robbers Cave: la competencia creó el conflicto; las metas supraordenadas lo redujeron."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autor de la identidad social",
+     "r": "Tajfel"
+    },
+    {
+     "p": "Autor del conflicto realista",
+     "r": "Sherif"
+    },
+    {
+     "p": "Emoción ante calidez alta y competencia baja",
+     "r": "Lástima"
+    },
+    {
+     "p": "Dos sexismos de Glick y Fiske",
+     "r": "Hostil y benevolente"
+    },
+    {
+     "p": "Cuatro condiciones de Allport",
+     "r": "Igual estatus, metas comunes, cooperación y apoyo"
+    },
+    {
+     "p": "«Todos ellos son iguales»",
+     "r": "Homogeneidad del exogrupo"
+    }
+   ]
+  },
+  {
+   "id": "social-07",
+   "nombre": "Ayuda, agresión, relaciones y trabajo",
+   "resumen": "Espectadores, amor, bienestar y organizaciones.",
+   "hechos": [
+    {
+     "texto": "Efecto espectador: cuantas más personas presentes, menos ayuda.",
+     "preguntas": [
+      "2010-207",
+      "2016-147",
+      "2026-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lo explican la difusión de responsabilidad, la mala interpretación y el miedo a la crítica.",
+     "preguntas": [
+      "2013-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Latané y Darley: atender, interpretar como emergencia, asumir la responsabilidad, decidir cómo y ayudar.",
+     "preguntas": [
+      "2025-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conducta prosocial puede ser altruista o no.",
+     "preguntas": [
+      "2024-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los hombres con alta autoestima son quienes más dificultades tienen para pedir ayuda.",
+     "preguntas": [
+      "2009-247"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bandura: basta observar violencia recompensada para aprenderla.",
+     "preguntas": [
+      "2013-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Zillmann: la activación de una situación intensifica la emoción en la siguiente.",
+     "preguntas": [
+      "2026-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La afiliación es la tendencia a buscar compañía.",
+     "preguntas": [
+      "2010-257"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sternberg: el amor tiene intimidad, pasión y compromiso.",
+     "preguntas": [
+      "2022-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El convoy social son círculos de relaciones que dan apoyo a lo largo de la vida.",
+     "preguntas": [
+      "2023-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Easterlin: con lo básico cubierto, influye la posición económica relativa.",
+     "preguntas": [
+      "2025-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El engagement es vigor, dedicación y absorción.",
+     "preguntas": [
+      "2010-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La psicología organizacional positiva estudia el funcionamiento óptimo en las organizaciones.",
+     "preguntas": [
+      "2010-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Existencia» no es una necesidad de Maslow.",
+     "preguntas": [
+      "2010-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Elton Mayo destacó los fenómenos de grupo en el trabajo.",
+     "preguntas": [
+      "2010-212"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Maslow",
+     "puntos": [
+      "Fisiológicas, seguridad, afiliación, estima y autorrealización."
+     ]
+    },
+    {
+     "titulo": "Amor de Sternberg",
+     "puntos": [
+      "Solo pasión: encaprichamiento. Intimidad y pasión: romántico. Intimidad y compromiso: compañero. Los tres: consumado."
+     ]
+    },
+    {
+     "titulo": "Alderfer",
+     "puntos": [
+      "Existencia, relación y crecimiento."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Cinco pasos para ayudar",
+     "r": "Atender, interpretar, asumir, decidir y ayudar"
+    },
+    {
+     "p": "Tres componentes del amor",
+     "r": "Intimidad, pasión y compromiso"
+    },
+    {
+     "p": "Más testigos, menos ayuda",
+     "r": "Efecto espectador"
+    },
+    {
+     "p": "Tres rasgos del engagement",
+     "r": "Vigor, dedicación y absorción"
+    },
+    {
+     "p": "Autor de «existencia, relación y crecimiento»",
+     "r": "Alderfer"
+    },
+    {
+     "p": "Autor de la transferencia de excitación",
+     "r": "Zillmann"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-243": "social-06",
+  "2009-245": "social-05",
+  "2009-246": "social-05",
+  "2009-247": "social-07",
+  "2009-248": "social-03",
+  "2009-249": "social-04",
+  "2009-250": "social-04",
+  "2009-251": "social-06",
+  "2009-254": "social-03",
+  "2009-258": "social-04",
+  "2010-205": "social-03",
+  "2010-206": "social-03",
+  "2010-207": "social-07",
+  "2010-208": "social-07",
+  "2010-210": "social-07",
+  "2010-211": "social-07",
+  "2010-212": "social-07",
+  "2010-253": "social-06",
+  "2010-257": "social-07",
+  "2011-244": "social-05",
+  "2011-245": "social-01",
+  "2011-246": "social-04",
+  "2011-247": "social-02",
+  "2011-248": "social-01",
+  "2011-249": "social-04",
+  "2011-250": "social-05",
+  "2011-254": "social-05",
+  "2011-260": "social-01",
+  "2012-234": "social-06",
+  "2012-235": "social-06",
+  "2012-236": "social-05",
+  "2012-238": "social-05",
+  "2012-239": "social-05",
+  "2012-240": "social-02",
+  "2012-241": "social-05",
+  "2012-258": "social-04",
+  "2012-259": "social-03",
+  "2013-001": "social-03",
+  "2013-002": "social-06",
+  "2013-003": "social-07",
+  "2013-004": "social-07",
+  "2013-231": "social-03",
+  "2014-087": "social-02",
+  "2014-088": "social-02",
+  "2014-089": "social-01",
+  "2014-090": "social-02",
+  "2014-091": "social-03",
+  "2014-092": "social-03",
+  "2014-093": "social-02",
+  "2015-007": "social-05",
+  "2015-017": "social-04",
+  "2015-018": "social-06",
+  "2015-019": "social-05",
+  "2015-229": "social-01",
+  "2015-234": "social-05",
+  "2016-136": "social-03",
+  "2016-144": "social-06",
+  "2016-145": "social-03",
+  "2016-146": "social-02",
+  "2016-147": "social-07",
+  "2016-148": "social-05",
+  "2016-234": "social-04",
+  "2017-033": "social-05",
+  "2017-050": "social-06",
+  "2017-051": "social-01",
+  "2017-052": "social-05",
+  "2017-053": "social-04",
+  "2017-054": "social-05",
+  "2017-055": "social-05",
+  "2017-191": "social-05",
+  "2017-231": "social-04",
+  "2021-015": "social-01",
+  "2021-016": "social-01",
+  "2021-017": "social-05",
+  "2021-018": "social-02",
+  "2021-019": "social-04",
+  "2021-027": "social-02",
+  "2022-003": "social-07",
+  "2022-017": "social-05",
+  "2022-018": "social-05",
+  "2022-019": "social-03",
+  "2022-020": "social-06",
+  "2022-021": "social-06",
+  "2022-022": "social-06",
+  "2022-037": "social-04",
+  "2022-039": "social-01",
+  "2022-046": "social-03",
+  "2023-019": "social-07",
+  "2023-089": "social-06",
+  "2023-090": "social-06",
+  "2023-091": "social-01",
+  "2023-092": "social-03",
+  "2023-093": "social-05",
+  "2023-094": "social-05",
+  "2023-095": "social-05",
+  "2023-097": "social-03",
+  "2023-100": "social-01",
+  "2024-003": "social-04",
+  "2024-192": "social-03",
+  "2024-193": "social-06",
+  "2024-194": "social-05",
+  "2024-195": "social-03",
+  "2024-196": "social-02",
+  "2024-197": "social-06",
+  "2024-198": "social-01",
+  "2024-199": "social-07",
+  "2024-200": "social-02",
+  "2025-051": "social-07",
+  "2025-066": "social-01",
+  "2025-067": "social-04",
+  "2025-068": "social-03",
+  "2025-069": "social-05",
+  "2025-070": "social-03",
+  "2025-071": "social-07",
+  "2025-072": "social-06",
+  "2026-193": "social-02",
+  "2026-194": "social-05",
+  "2026-195": "social-03",
+  "2026-197": "social-07",
+  "2026-198": "social-07",
+  "2026-199": "social-01",
+  "2026-200": "social-06"
+ }
+}
