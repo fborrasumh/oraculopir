@@ -1,0 +1,171 @@
+@psicopatologia-01|Criterio|Tipo|Rasgo
+a1=Relación con el estímulo; a2=Modalidad; a3=Cuadros asociados
+b1=Funcional; b2=Refleja; b3=Extracampina; b4=Negativa; b5=Cenestésica; b6=Cinestésica; b7=Epilepsia temporal; b8=Charles Bonnet
+c1=Misma modalidad; c2=Otra modalidad; c3=Fuera del campo sensorial; c4=No percibe lo que existe; c5=Sensaciones internas; c6=Movimiento inexistente; c7=Olfativas y gustativas; c8=Liliputienses
+a1>b1 distingue la 2; a1>b2 distingue la 3; a1>b3 distingue la 4; a1>b4 distingue la 5; a2>b5 incluye la 8; a2>b6 incluye la 9; a3>b7 incluyen la 14; a3>b8 incluyen el 15; b1>c1 es de la 2,19; b2>c2 pasa a 3,19; b3>c3 ocurre 4; b4>c4 porque 5; b5>c5 altera las 8; b6>c6 siente un 9; b7>c7 da alucinaciones 14; b8>c8 da alucinaciones 15
+T Nombre|Contenido
+r Acoasmas|Ruidos simples|12
+r Fantosmias|Olores|13
+r Autoscopia|Uno mismo|7
+@psicopatologia-02|¿Hay estímulo?|Fenómeno|Rasgo
+a1=Estímulo real; a2=Sin estímulo; a3=Imagen mental anómala
+b1=Ilusión; b2=Pareidolia; b3=Alucinación; b4=Pseudoalucinación; b5=Hipnagógica; b6=Eidética; b7=Parásita
+c1=Se deforma lo real; c2=Da sentido a lo ambiguo; c3=Convicción escasa; c4=Al dormirse; c5=Imagen mnésica; c6=Desaparece al atenderla; c7=Alucinación pálida
+a1>b1 da la 3; a1>b2 da la 4; a2>b3 da la 9; a2>b4 da la 9; a3>b5 incluye la 5; a3>b6 incluye la 6; a3>b7 incluye la 7; b1>c1 porque 9; b2>c2 y 4; b4>c3 con una 1; b4>c7 es la 2; b5>c4 aparece 5; b6>c5 es una 6; b7>c6 y 7
+T Imagen|Momento
+r Hipnagógica|Al dormirse|5
+r Hipnopómpica|Al despertar|5
+@psicopatologia-03|Ámbito|Alteración|Qué ocurre
+a1=Metamorfopsias; a2=Integración; a3=Reconocimiento; a4=Yo corporal
+b1=Dismegalopsia; b2=Dismorfopsia; b3=Micropsia; b4=Sinestesia; b5=Escisión; b6=Agnosia; b7=Prosopagnosia; b8=Límites del yo
+c1=Cambia el tamaño; c2=Cambia la forma; c3=Todo se ve menor; c4=Se funden modalidades; c5=Voz e imagen separadas; c6=No se reconoce lo percibido; c7=No se reconocen caras; c8=Fusión con el entorno
+a1>b1 incluyen la 2; a1>b2 incluyen la 11; a1>b3 incluyen la 3; a2>b4 falla en la 5; a2>b5 falla en la 6,12; a3>b6 falla en la 7; a3>b7 falla en la 8; a4>b8 confunde los 10; b1>c1 porque 2; b2>c2 porque 11; b3>c3 y 11; b4>c4 cuando 4; b5>c5 deja 6; b6>c6 porque 7; b7>c7 porque 8; b8>c8 hay 10
+T Término|Significado
+r Macropsia|Más grande|11
+r Anosognosia|No reconoce su enfermedad|13
+@psicopatologia-04|Origen|Forma o factor|Rasgo
+a1=Delirio primario; a2=Factores cognitivos; a3=Dimensiones
+b1=Intuición delirante; b2=Atmósfera delirante; b3=Recuerdo delirante; b4=Percepción delirante; b5=Salto a las conclusiones; b6=Fijeza
+c1=Sin causa previa; c2=Mundo cambiado y siniestro; c3=Significado nuevo de un hecho pasado; c4=Incomprensible; c5=Sobrecarga cognitiva; c6=Resiste la evidencia
+a1>b1 incluye la 3,11; a1>b2 incluye la 4,11; a1>b3 incluye el 5,11; a1>b4 incluye la 11; a1>c1 aparece 1; a1>c4 resulta 2; b2>c2 se siente un 4; b3>c3 da un 5; a2>b5 incluyen el 8; a2>c5 incluyen la 7; a3>b6 incluyen la 6; b6>c6 porque 6
+T Fase de Conrad|Orden
+r Trema|Primera|13
+r Apofanía|Segunda|13
+@psicopatologia-05|Grupo|Síndrome o delirio|Creencia
+a1=Falsos reconocimientos; a2=Cuerpo; a3=Control y referencia; a4=Afecto
+b1=Capgras; b2=Frégoli; b3=Cotard; b4=Ekbom; b5=Delirio de control; b6=Idea de referencia; b7=Clérambault; b8=Otelo
+c1=Un doble sustituye al conocido; c2=Cree conocer a desconocidos; c3=Está muerta o vacía; c4=Tiene parásitos; c5=Le introducen pensamientos; c6=Las risas van por él; c7=Otro la ama; c8=Celos
+a1>b1 incluyen el 1,14; a1>b2 incluyen el 3,15; a2>b3 incluye el 4; a2>b4 incluye el 5; a3>b5 incluye el 8; a3>b6 incluye la 9; a4>b7 incluye el 17; a4>b8 incluye el 17; b1>c1 cree que 1; b2>c2 la persona 3; b3>c3 cree que 4; b4>c4 cree que 5; b5>c5 cree que 8; b6>c6 cree que 9; b7>c7 cree que 10,17; b8>c8 trata de 17
+T Síndrome|Familiaridad
+r Capgras|Reducida|2,14
+r Frégoli|Aumentada|3,15
+@psicopatologia-06|Problema|Trastorno|Clave
+a1=Pérdida de la meta; a2=Exceso o velocidad; a3=Pobreza; a4=Influencia externa o sonora
+b1=Circunstancialidad; b2=Descarrilamiento; b3=Tangencialidad; b4=Fuga de ideas; b5=Presión del habla; b6=Alogia; b7=Bloqueo; b8=Habla distraída; b9=Resonancia
+c1=Alcanza la meta; c2=Habla espontánea sin conexión; c3=En respuesta a preguntas; c4=Cambios comprensibles; c5=Velocidad y cantidad; c6=Tipo negativo; c7=Interrumpe la idea; c8=Estímulo externo; c9=Sonido de las palabras
+a1>b1 distingue la 1; a1>b2 distingue el 3; a1>b3 distingue la 4; a2>b4 incluye la 6; a2>b5 incluye la 7; a3>b6 incluye la 12; a3>b7 incluye el 9; a4>b8 incluye el 5; a4>b9 incluye la 8; b1>c1 al final 1; b2>c2 en el 3; b3>c3 aparece 4; b4>c4 con 6; b5>c5 se mide en 7; b6>c6 es de 13; b7>c7 porque 9; b8>c8 cambia por un 5; b9>c9 sigue el 8
+T Cuadro|Trastorno típico
+r Manía|Fuga de ideas y presión del habla|21
+r Depresión|Bradipsiquia|21
+@psicopatologia-07|Pensamiento|Rasgo|Detalle
+a1=Obsesión; a2=Compulsión; a3=Preocupación; a4=Rumiación
+b1=Intrusiva y egodistónica; b2=Reduce la ansiedad; b3=Problemas futuros; b4=Malestar y sus causas; b5=Comprobación; b6=Polución mental
+c1=Reconocida como propia; c2=También actos mentales; c3=Incontrolable e improductiva; c4=Repetitiva; c5=Poca confianza en la memoria; c6=Imágenes inaceptables; c7=Autocastigo
+a1>b1 es 1; a1>b6 puede dar 9; a2>b2 porque 4; a2>b5 por ejemplo la 8; a3>b3 trata de 13; a4>b4 repasa el 14; b1>c1 pero 2; b2>c2 valen 4; b3>c3 de forma 13; b4>c4 de forma 14; b5>c5 se explica por la 8; b6>c6 nace de 9; a1>c7 se suprime con el 7
+T Frente al delirio|Obsesión
+r Origen|Propio|2
+r Autorreferencia|Ausente|3
+@psicopatologia-08|Función|Alteración|Rasgo
+a1=Concentración; a2=Selección; a3=Activación; a4=Clasificación clásica; a5=Ansiedad
+b1=Ausencia mental; b2=Laguna temporal; b3=Afinar en; b4=Visión en túnel; b5=Aprosexia; b6=Hiperprosexia; b7=Sesgo hacia la amenaza
+c1=Concentración interna; c2=Tarea automática; c3=Seguir un instrumento; c4=Estrechamiento atencional; c5=Ausencia completa; c6=Típica de la manía; c7=Automático y preconsciente
+a1>b1 incluye la 4,13; a1>b2 incluye la 5,13; a2>b3 incluye 13; a3>b4 incluye la 7,13; a4>b5 incluye la 1; a4>b6 incluye la 2; a5>b7 muestra un 10; b1>c1 por una gran 4; b2>c2 durante una 5; b3>c3 permite 6; b4>c4 es un 7; b5>c5 es la 1; b6>c6 es 3; b7>c7 es 10
+T Término|Significado
+r Hipoprosexia|Menos atención|14
+r Paraprosexia|Atención mal dirigida|14
+@psicopatologia-09|Dimensión|Estado|Rasgo
+a1=Déficit de alerta; a2=Estrechamiento; a3=Alteración global
+b1=Obnubilación; b2=Estupor; b3=Coma; b4=Estado crepuscular; b5=Delirium; b6=Confusión
+c1=Entiende indicaciones; c2=Inmovilidad y mutismo; c3=Sin respuesta al dolor; c4=Vivencias internas; c5=Automatismos; c6=Curso fluctuante; c7=Desorientación
+a1>b1 empieza por 9; a1>b2 sigue el 9; a1>b3 acaba en 9; a2>b4 define el 6; a3>b5 define el 7; a3>b6 define la 4; b1>c1 aún 1; b2>c2 cursa con 2; b3>c3 queda 3; b4>c4 se dirige a 6; b4>c5 con 6; b5>c6 tiene 10; b6>c7 con 4
+T Cuadro|Inicio
+r Delirium|Agudo|10,11
+r Demencia|Insidioso|11
+@psicopatologia-10|Grupo|Alteración|Rasgo
+a1=Reconocimiento; a2=Recuerdo; a3=Amnesias; a4=Cuadros
+b1=Criptomnesia; b2=Déjà vu; b3=Confabulación; b4=Ecmnesia; b5=Anterógrada; b6=Retrógrada; b7=Disociativa; b8=Síndrome amnésico
+c1=Recuerdo vivido como original; c2=Ya visto; c3=Rellena lagunas; c4=Pasado vivido como presente; c5=No fija lo nuevo; c6=Pierde lo previo; c7=Información autobiográfica
+a1>b1 incluye la 16; a1>b2 incluye el 5,16; a2>b3 incluye la 2; a2>b4 incluye la 7; a3>b5 incluyen la 9; a3>b6 incluyen la 10; a3>b7 incluyen la 11; b1>c1 es un 1; b2>c2 es lo 16; b3>c3 porque 2; b4>c4 es el 7; b5>c5 porque 9; b6>c6 porque 10; b7>c7 afecta a la 11; a4>b8 incluyen el 3,17
+T Fase del alcoholismo|Rasgo
+r Wernicke|Aguda, con confusión|13,18
+r Korsakoff|Crónica, con confabulación|18
+@psicopatologia-11|Alteración|Término|Rasgo o cuadro
+a1=Adecuación; a2=Control; a3=Expresión; a4=Exaltación
+b1=Paratimia; b2=Labilidad; b3=Incontinencia; b4=Alexitimia; b5=Indiferencia; b6=Elación; b7=Moria; b8=Rigidez
+c1=No encaja con la situación; c2=Cambios rápidos; c3=Demencia e ictus; c4=No identifica sentimientos; c5=Frialdad; c6=Manía; c7=Lesión frontal; c8=No modula
+a1>b1 falla en la 1; a2>b2 falla en la 2; a2>b3 falla en la 3; a2>b8 falla en la 4; a3>b4 falla en la 5; a3>b5 falla en la 7; a4>b6 aparece la 8; a4>b7 aparece la 9; b1>c1 porque 1; b2>c2 con 2; b3>c3 típica de 3; b4>c4 porque 5; b5>c5 hay 7; b6>c6 propia de la 8; b7>c7 se une a 18; b8>c8 porque 4
+T Término|Significado
+r Disforia|Malestar con irritabilidad|17
+r Neotimia|Sentimiento nuevo y extraño|16
+@psicopatologia-12|Grupo|Alteración|Rasgo
+a1=Catatonía; a2=Movimiento involuntario; a3=Habla
+b1=Catalepsia; b2=Flexibilidad cérea; b3=Ecosíntomas; b4=Atetosis; b5=Convulsión; b6=Sincinesia; b7=Disartria; b8=Dislalia; b9=Disfemia
+c1=Postura forzada inmóvil; c2=Mantiene la postura impuesta; c3=Repite lo ajeno; c4=Lento y sinuoso; c5=Contracción violenta; c6=Acompaña a otro voluntario; c7=Déficit neurológico; c8=Cambia fonemas; c9=Repite o bloquea
+a1>b1 incluye la 1; a1>b2 incluye la 2; a1>b3 incluye 3; a2>b4 incluye la 8; a2>b5 incluye la 5; a2>b6 incluye la 7; a3>b7 incluye la 13; a3>b8 incluye la 14; a3>b9 incluye la 15; b1>c1 es una 1; b2>c2 porque 2; b3>c3 porque 18; b4>c4 es 8; b5>c5 es una 5; b6>c6 porque 7; b7>c7 se debe a un 13; b8>c8 porque 14; b9>c9 porque 15
+T Movimiento|Forma
+r Corea|Brusco e irregular|17
+r Tic|Rápido y repetitivo|17
+@psicopatologia-13|Origen o modelo|Fenómeno|Rasgo
+a1=Clínica; a2=Trauma infantil; a3=Van der Hart; a4=Kihlstrom
+b1=Despersonalización; b2=Desrealización; b3=Fuga; b4=Identidad disociativa; b5=Parte aparentemente normal; b6=Parte emocional; b7=Trastorno de la memoria
+c1=Realidad intacta; c2=Entorno extraño; c3=Viaje con amnesia; c4=Dos o más identidades; c5=Funciona a diario; c6=Fijada en el trauma; c7=Fase prodrómica de la esquizofrenia
+a1>b1 incluye la 1; a1>b2 incluye la 3; a1>b3 incluye la 4; a1>b4 incluye la 5; a2>b4 se asocia a la 6; a3>b5 describe una 13; a3>b6 describe una 13; a4>b7 la ve como un 11; b1>c1 con la 1,2; b1>c7 común en la 15; b2>c2 siente el 3; b3>c3 es un 4; b4>c4 tiene 5; b6>c6 queda 13; b5>c5 en apariencia 13
+T Disociación estructural|Partes
+r Primaria|Una normal y una emocional|19
+r Secundaria|Varias emocionales|19
+r Terciaria|Varias de ambas|19
+@psicopatologia-14|Grupo|Cuadro|Rasgo
+a1=Conversión; a2=Preocupación corporal; a3=Conducta alimentaria
+b1=Anestesia en guante; b2=Hipocondría; b3=Dismorfia corporal; b4=Anorexia; b5=Bulimia; b6=Atracón
+c1=No sigue la anatomía; c2=Interpreta mal los síntomas; c3=Defecto leve o inexistente; c4=Miedo a engordar; c5=Preocupación por el peso; c6=Uno por semana, tres meses; c7=Sin atribución psicológica
+a1>b1 es típica la 1; a2>b2 incluye la 3; a2>b3 incluye la 8; a3>b4 incluye la 10; a3>b5 incluye la 10; a3>b6 incluye el 13; b1>c1 porque 18; b2>c2 porque 3; b2>c7 suele ir 4; b3>c3 le preocupa un 8; b4>c4 se distingue por el 11; b4>c5 comparte la 10; b5>c5 comparte la 10; b6>c6 ocurre 13
+T Factor de Salkovskis|Sentido
+r Probabilidad y gravedad|Aumentan la ansiedad|17
+r Afrontamiento y ayuda|La reducen|17
+@psicopatologia-15|Concepto|Elemento|Detalle
+a1=Modelo de Barlow; a2=Triple sistema; a3=Fobias; a4=Ansiedad generalizada
+b1=Aprensión ansiosa; b2=Incontrolabilidad; b3=Respuestas disociadas; b4=Fobia a la sangre; b5=Fobia social; b6=Fobia situacional; b7=Sucesos cotidianos
+c1=Orientada al futuro; c2=Vulnerabilidad general; c3=Cognitivo, fisiológico y motor; c4=Bifásica y con asco; c5=Temor al escrutinio; c6=Una sola situación agorafóbica; c7=Evitación cognitiva
+a1>b1 propone la 1; a1>b2 destaca la 3; a2>b3 admite 5; a3>b4 incluyen la 9; a3>b5 se distingue la 14; a3>b6 incluyen la 9,11; a4>b7 se centra en 18; b1>c1 está 1; b2>c2 es la 3; b3>c3 son los sistemas 25; b4>c4 es 12,13; b5>c5 por el 14; b6>c6 si se teme 11; a4>c7 usa la 20
+T Emoción|Tiempo
+r Miedo|Peligro presente|24
+r Ansiedad|Peligro futuro|24
+@psicopatologia-16|Autor|Teoría|Idea
+a1=Mowrer; a2=Eysenck; a3=Seligman; a4=Watson y Rayner; a5=Öst
+b1=Bifactorial; b2=Incubación; b3=Preparación; b4=Equipotencialidad; b5=Experiencia directa
+c1=Adquisición clásica; c2=Mantenimiento por evitación; c3=El miedo crece sin castigo nuevo; c4=Condicionamiento tipo B; c5=Solo ciertos estímulos; c6=Resistencia a la extinción; c7=Vale cualquier estímulo
+a1>b1 propuso la 1; a2>b2 propuso la 4; a3>b3 propuso la 8; a4>b4 defendían la 11; a5>b5 destaca la 12; b1>c1 fase primera: 1; b1>c2 fase segunda: 2; b2>c3 explica que 4; b2>c4 se apoya en el 5; b3>c5 valen 8; b3>c6 lo mejor probado: 10; b4>c7 afirma que 11
+T Vía de Rachman|Cómo
+r Directa|Condicionamiento|15
+r Vicaria|Observación|15
+r Informativa|Transmisión verbal|15
+@psicopatologia-17|Autor|Mecanismo|Consecuencia
+a1=Seligman y Abramson; a2=Beck; a3=Nolen-Hoeksema; a4=Lewinsohn; a5=Rehm
+b1=Atribución interna, estable y global; b2=Desesperanza; b3=Esquemas; b4=Rumiación; b5=Poco refuerzo; b6=Déficit de autocontrol
+c1=Expectativa de incontrolabilidad; c2=Sin suponer distorsión; c3=Errores de procesamiento; c4=Tríada negativa; c5=Depresión más grave y larga; c6=Peor solución de problemas; c7=Falla el autorrefuerzo
+a1>b1 proponen una 1; a1>b2 proponen la 3,21; a2>b3 propone los 5; a3>b4 propone la 11; a4>b5 propone 13; a5>b6 propone un 14; b1>c1 lleva a la 2; b2>c2 funciona 4; b3>c3 producen 6,8; b3>c4 producen la 22; b4>c5 hace la 11; b4>c6 causa 12; b6>c7 porque 14
+T Error de Beck|Definición
+r Personalización|Se atribuye lo externo|7
+r Abstracción selectiva|Solo ve lo que encaja|8
+@psicopatologia-18|Tema|Elemento|Detalle
+a1=Etiología; a2=Alucinaciones; a3=Psicótico breve; a4=Factor p
+b1=Infección materna; b2=Complicaciones del parto; b3=Modelo de Jackson; b4=Creencias sobre las voces; b5=Primeros episodios; b6=Propensión general
+c1=Mayor riesgo de esquizofrenia; c2=Pérdida de inhibición; c3=Menos malestar si son benevolentes; c4=Un 9 %; c5=Catatonía posible; c6=Pensamiento desordenado
+a1>b1 incluye la 9; a1>b2 incluye las 9; b1>c1 supone 9; b2>c1 suponen 9; a2>b3 se explican con el 4; a2>b4 dependen de las 3; b3>c2 señala la 4; b4>c3 dan 3; a3>b5 aparece en 6; b5>c4 son 6; a3>c5 admite 7; a4>b6 resume la 10; b6>c6 incluye el 8
+T Relación|Sentido
+r Síntomas negativos y depresivos|Inversa|2
+r Emoción expresada ausente|No es causa|1
+@psicopatologia-19|Grupo|Trastorno|Rasgo
+a1=Parasomnias; a2=Disomnias; a3=Respiratorios
+b1=Pesadillas; b2=Terrores nocturnos; b3=Conducta del sueño REM; b4=Narcolepsia; b5=Kleine-Levin; b6=Ritmo circadiano; b7=Apnea
+c1=Segunda mitad de la noche; c2=Inicio brusco y signos autónomos; c3=Mayores de 50-60 años; c4=Cataplejía; c5=Semanas de somnolencia; c6=Hipoxia e hipercapnia; c7=Horario del sueño alterado
+a1>b1 incluyen las 19; a1>b2 incluyen los 19; a1>b3 incluyen el 19; a2>b4 incluyen la 7; a2>b5 incluyen el 8; a2>b6 incluyen el 12; a3>b7 incluyen la 10; b1>c1 aparecen en la 1; b2>c2 tienen 2,3; b3>c3 afecta a 6; b4>c4 cursa con 7; b5>c5 da 8; b6>c7 hay un 19; b7>c6 produce 11
+T Insomnio|Duración
+r Episódico|De 1 a 3 meses|20
+r Persistente|3 meses o más|20
+@psicopatologia-20|Bloque|Concepto|Detalle
+a1=Trauma; a2=Drogas; a3=Juego; a4=Criterios de anormalidad
+b1=Estrés agudo; b2=Embotamiento afectivo; b3=Dependencia cruzada; b4=Cocaína; b5=Ilusión de control; b6=Falacia del jugador; b7=Alguedónico
+c1=Difiere en la duración; c2=Riesgo de cronificación; c3=Suprime otra abstinencia; c4=Pupilas dilatadas; c5=Sesgo principal; c6=Olvida la independencia; c7=Criterio subjetivo
+a1>b1 incluye el 1; a1>b2 atención al 3; a2>b3 se habla de 7; a2>b4 incluyen la 8; a3>b5 muestra la 9; a3>b6 muestra la 10; a4>b7 incluyen el 19; b1>c1 del postraumático 1; b2>c2 indica 3; b3>c3 porque 7; b4>c4 da 8; b5>c5 es el 9; b6>c6 porque 10; b7>c7 es un 15
+T Manual|Adicciones conductuales
+r CIE-11|Apuestas y videojuegos|11
+r DSM-5|Videojuegos en estudio|20
+@psicopatologia-21|Bloque|Concepto|Rasgo
+a1=Disfunciones; a2=Parafilias; a3=Mecanismos de defensa; a4=Identidad
+b1=Deseo inhibido; b2=Dispareunia; b3=Anorgasmia femenina; b4=Sadismo; b5=Voyeurismo; b6=Formación reactiva; b7=Desplazamiento; b8=Disforia infantil
+c1=Falta de interés; c2=Dolor; c3=Factores psicológicos; c4=Algolágnico; c5=Mayoría de edad; c6=Expresa lo contrario; c7=Cambia el objeto del deseo; c8=Deseo de ser del otro género
+a1>b1 incluyen el 1; a1>b2 incluyen la 2; a1>b3 incluyen la 3; a2>b4 incluyen el 5; a2>b5 incluyen el 6; a3>b6 incluyen la 8; a3>b7 incluyen el 9; a4>b8 incluye la 7; b1>c1 es la 1; b2>c2 es la del 2; b3>c3 pesan los 3; b4>c4 es 5; b5>c5 exige la 6; b6>c6 porque 8; b7>c7 porque 9; b8>c8 exige el 7
+T Grupo de parafilias|Ejemplos
+r Cortejo|Voyeurismo y exhibicionismo|10
+r Preferencia anómala|Fetichismo y travestismo|11

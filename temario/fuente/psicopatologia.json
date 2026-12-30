@@ -1,0 +1,3606 @@
+{
+ "asig": "psicopatologia",
+ "temas": [
+  {
+   "id": "psicopatologia-01",
+   "nombre": "Alucinaciones: tipos según el estímulo y la modalidad",
+   "resumen": "El tema con más nombres propios. Cada tipo ha caído casi tal cual varias veces.",
+   "hechos": [
+    {
+     "texto": "Una alucinación es la percepción de algo inexistente con las cualidades de una percepción real.",
+     "preguntas": [
+      "2012-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la alucinación funcional, el estímulo se percibe bien y provoca una alucinación de la misma modalidad.",
+     "preguntas": [
+      "2012-035",
+      "2017-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la alucinación refleja, un estímulo de una modalidad provoca la alucinación en otra distinta.",
+     "preguntas": [
+      "2009-028",
+      "2024-091",
+      "2025-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alucinación extracampina ocurre fuera del campo sensorial, como oír en Londres voces de París.",
+     "preguntas": [
+      "2015-073",
+      "2016-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la alucinación negativa no se percibe algo que sí existe.",
+     "preguntas": [
+      "2013-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la alucinación negativa, la persona se comporta como si percibiera el vacío, sin actuar como si la ausencia fuera real.",
+     "preguntas": [
+      "2022-104"
+     ],
+     "nota": "La plantilla da por falsa la opción que afirma que se comporta «como si su ausencia fuera real». Aquí se recoge ese criterio."
+    },
+    {
+     "texto": "La autoscopia es verse a uno mismo en el espacio exterior y saber que es uno mismo.",
+     "preguntas": [
+      "2011-046",
+      "2012-021",
+      "2013-132",
+      "2017-227",
+      "2025-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alucinación cenestésica afecta a las sensaciones internas o a la forma del cuerpo.",
+     "preguntas": [
+      "2010-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alucinación cinestésica es la sensación de movimiento sin que lo haya.",
+     "preguntas": [
+      "2010-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alucinación háptica es táctil, por ejemplo gusanos bajo la piel.",
+     "preguntas": [
+      "2011-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las voces en tercera persona hablan de la persona.",
+     "preguntas": [
+      "2010-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los acoasmas son sonidos simples: ruidos, pitidos o pasos.",
+     "preguntas": [
+      "2024-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fantosmias son alucinaciones olfativas.",
+     "preguntas": [
+      "2025-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las alucinaciones olfativas y gustativas aparecen sobre todo en la epilepsia del lóbulo temporal.",
+     "preguntas": [
+      "2010-062",
+      "2022-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Charles Bonnet cursa con alucinaciones liliputienses en ancianos.",
+     "preguntas": [
+      "2025-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las alucinaciones auditivas son frecuentes en la alucinosis alcohólica.",
+     "preguntas": [
+      "2025-152"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Otros tipos",
+     "puntos": [
+      "Liliputienses: figuras diminutas. Gulliverianas: figuras gigantes.",
+      "Dúplica o doble: autoscopia. Autoscopia negativa: no verse en el espejo."
+     ]
+    },
+    {
+     "titulo": "Truco",
+     "puntos": [
+      "Funcional: misma modalidad. Refleja: modalidad distinta."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Alucinación con un estímulo de otra modalidad",
+     "r": "Refleja"
+    },
+    {
+     "p": "Alucinación con un estímulo de la misma modalidad",
+     "r": "Funcional"
+    },
+    {
+     "p": "Oír voces desde otra ciudad",
+     "r": "Alucinación extracampina"
+    },
+    {
+     "p": "Verse a uno mismo fuera",
+     "r": "Autoscopia"
+    },
+    {
+     "p": "Sonidos alucinados simples",
+     "r": "Acoasmas"
+    },
+    {
+     "p": "Alucinaciones visuales de un anciano con mala visión",
+     "r": "Síndrome de Charles Bonnet"
+    },
+    {
+     "p": "Enfermedad asociada a alucinaciones olfativas",
+     "r": "La epilepsia temporal"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-02",
+   "nombre": "Pseudoalucinaciones, imágenes e ilusiones",
+   "resumen": "Diferenciar alucinación, pseudoalucinación, ilusión, pareidolia e imagen anómala.",
+   "hechos": [
+    {
+     "texto": "En la pseudoalucinación, la convicción de realidad es escasa o nula.",
+     "preguntas": [
+      "2022-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La «alucinación pálida» de Griesinger equivale a la pseudoalucinación.",
+     "preguntas": [
+      "2024-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las ilusiones son percepciones erróneas de estímulos reales o ambiguos.",
+     "preguntas": [
+      "2012-023",
+      "2015-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la pareidolia, la persona da organización y significado a un estímulo ambiguo.",
+     "preguntas": [
+      "2016-164",
+      "2021-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las imágenes hipnagógicas aparecen en el paso de la vigilia al sueño; las hipnopómpicas, al despertar.",
+     "preguntas": [
+      "2012-040",
+      "2013-121",
+      "2021-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La imagen eidética se mantiene o se reactiva sin el estímulo; es una imagen mnésica.",
+     "preguntas": [
+      "2010-073",
+      "2021-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La imagen parásita aparece sin fijar la atención y desaparece al concentrarse en ella.",
+     "preguntas": [
+      "2014-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No controlar la aparición de la experiencia es común a alucinaciones, imágenes parásitas, hipnagógicas y obsesivas.",
+     "preguntas": [
+      "2009-025"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Continuo",
+     "puntos": [
+      "Ilusión: hay estímulo y se deforma. Alucinación: no hay estímulo. Pseudoalucinación: no hay estímulo y se sabe irreal."
+     ]
+    },
+    {
+     "titulo": "Otras imágenes",
+     "puntos": [
+      "Consecutiva o postimagen: sigue a una estimulación intensa.",
+      "Alucinoide: imagen fantástica con los ojos cerrados."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Ver caras en las nubes",
+     "r": "Pareidolia"
+    },
+    {
+     "p": "Imagen que desaparece al atenderla",
+     "r": "Parásita"
+    },
+    {
+     "p": "Imagen al despertar",
+     "r": "Hipnopómpica"
+    },
+    {
+     "p": "Equivalente actual de la «alucinación pálida»",
+     "r": "Pseudoalucinación"
+    },
+    {
+     "p": "Diferencia entre ilusión y alucinación",
+     "r": "En la ilusión hay un estímulo real"
+    },
+    {
+     "p": "Imagen que se conserva con todo detalle",
+     "r": "Eidética"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-03",
+   "nombre": "Distorsiones perceptivas y conciencia corporal",
+   "resumen": "Tamaño, forma, integración y reconocimiento.",
+   "hechos": [
+    {
+     "texto": "Las metamorfopsias son distorsiones perceptivas del tamaño y la forma.",
+     "preguntas": [
+      "2015-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las dismegalopsias son un tipo de metamorfopsia que altera el tamaño.",
+     "preguntas": [
+      "2012-036",
+      "2017-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La micropsia y la autometamorfopsia son anomalías del tamaño o la forma.",
+     "preguntas": [
+      "2014-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sinestesia funde varias modalidades sensoriales en una sola experiencia.",
+     "preguntas": [
+      "2013-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sinestesia es una distorsión de la integración perceptiva.",
+     "preguntas": [
+      "2016-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Percibir como separadas la voz y la imagen de quien habla es un fallo de integración perceptiva.",
+     "preguntas": [
+      "2011-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La agnosia impide dar significado y reconocer lo percibido.",
+     "preguntas": [
+      "2013-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prosopagnosia es no reconocer caras familiares.",
+     "preguntas": [
+      "2015-082",
+      "2016-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La astereognosia se clasifica en las alteraciones de la conciencia corporal.",
+     "preguntas": [
+      "2014-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sentir que lo que ocurre a un objeto le ocurre a uno mismo es confusión de los límites del yo.",
+     "preguntas": [
+      "2025-140"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos",
+     "puntos": [
+      "Dismorfopsia: cambia la forma. Micropsia: más pequeño. Macropsia: más grande. Automorfopsia: el propio cuerpo.",
+      "Aglutinación: funde sensaciones. Escisión: las separa."
+     ]
+    },
+    {
+     "titulo": "Conciencia corporal",
+     "puntos": [
+      "Anosognosia: no reconocer la enfermedad. Asomatognosia: no reconocer partes del cuerpo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "No reconocer caras",
+     "r": "Prosopagnosia"
+    },
+    {
+     "p": "Ver los objetos más pequeños",
+     "r": "Micropsia"
+    },
+    {
+     "p": "Fusión de modalidades sensoriales",
+     "r": "Sinestesia"
+    },
+    {
+     "p": "Distorsiones del tamaño",
+     "r": "Dismegalopsias"
+    },
+    {
+     "p": "Reconocer objetos por el tacto: ¿qué falla en la astereognosia?",
+     "r": "Ese reconocimiento"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-04",
+   "nombre": "Delirios primarios y secundarios",
+   "resumen": "Jaspers y las características del delirio.",
+   "hechos": [
+    {
+     "texto": "Para Jaspers, el delirio primario es autónomo, sin causa externa ni experiencia previa que lo explique.",
+     "preguntas": [
+      "2015-078",
+      "2021-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los delirios primarios resultan incomprensibles.",
+     "preguntas": [
+      "2025-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La intuición delirante es un delirio primario.",
+     "preguntas": [
+      "2014-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La atmósfera delirante es sentir que el mundo ha cambiado de forma sutil, siniestra e indefinible.",
+     "preguntas": [
+      "2014-179",
+      "2016-152",
+      "2022-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el recuerdo delirante se da de pronto un significado nuevo a un hecho pasado.",
+     "preguntas": [
+      "2012-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fijeza es mantener el delirio pese a la evidencia en contra.",
+     "preguntas": [
+      "2014-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sobrecarga cognitiva favorece los delirios.",
+     "preguntas": [
+      "2009-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El salto a las conclusiones se asocia a ideas delirantes.",
+     "preguntas": [
+      "2024-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La paranoia es un sistema elaborado, construido a partir de un hecho real mal interpretado.",
+     "preguntas": [
+      "2017-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo fenomenológico de la psicosis se centra en la experiencia subjetiva.",
+     "preguntas": [
+      "2024-089"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Los cuatro delirios primarios de Jaspers",
+     "puntos": [
+      "Intuición, percepción, atmósfera y memoria delirantes."
+     ]
+    },
+    {
+     "titulo": "Dimensiones del delirio",
+     "puntos": [
+      "Convicción, fijeza, preocupación, malestar, falta de apoyo cultural e implicación personal."
+     ]
+    },
+    {
+     "titulo": "Conrad: fases de la esquizofrenia incipiente",
+     "puntos": [
+      "Trema, apofanía, apocalíptica, consolidación y residual."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Cuatro delirios primarios",
+     "r": "Intuición, percepción, atmósfera y memoria delirantes"
+    },
+    {
+     "p": "¿Es comprensible el delirio primario?",
+     "r": "No"
+    },
+    {
+     "p": "El mundo ha cambiado de forma siniestra",
+     "r": "Atmósfera delirante"
+    },
+    {
+     "p": "Sesgo cognitivo asociado a los delirios",
+     "r": "El salto a las conclusiones"
+    },
+    {
+     "p": "Mantener la idea pese a las pruebas",
+     "r": "Fijeza"
+    },
+    {
+     "p": "Fase de Conrad tras el trema",
+     "r": "Apofanía"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-05",
+   "nombre": "Contenido de los delirios",
+   "resumen": "Reconocer cada síndrome por su frase.",
+   "hechos": [
+    {
+     "texto": "En el síndrome de Capgras, alguien conocido ha sido sustituido por un doble.",
+     "preguntas": [
+      "2009-031",
+      "2011-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el Capgras falla la familiaridad y después se interpreta de forma delirante.",
+     "preguntas": [
+      "2012-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el síndrome de Frégoli se cree conocer a desconocidos: es un falso reconocimiento positivo.",
+     "preguntas": [
+      "2017-110",
+      "2024-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el síndrome de Cotard, la persona cree estar muerta o vacía.",
+     "preguntas": [
+      "2017-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Ekbom o delirio de infestación es creerse invadido por parásitos.",
+     "preguntas": [
+      "2017-109",
+      "2024-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la apofanía, creer que la piel está infectada es un delirio hipocondríaco.",
+     "preguntas": [
+      "2025-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El delirio corporal trata sobre el funcionamiento del propio cuerpo.",
+     "preguntas": [
+      "2014-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Creer que otros introducen, leen o roban los pensamientos es un delirio de control.",
+     "preguntas": [
+      "2015-077",
+      "2023-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Creer que las risas de los demás se refieren a uno es una idea de referencia.",
+     "preguntas": [
+      "2013-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Creer que un actor está enamorado de uno no es un delirio de referencia, sino erotomaníaco.",
+     "preguntas": [
+      "2011-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Creer que no repetir una oración causará una muerte absurda es una idea delirante.",
+     "preguntas": [
+      "2010-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El delirio de paramentos es típico de la psicosis de aparición tardía.",
+     "preguntas": [
+      "2017-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La certeza absoluta y duradera de estar enfermo, sin crítica, orienta a un trastorno delirante somático.",
+     "preguntas": [
+      "2023-077"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Falsos reconocimientos",
+     "puntos": [
+      "Capgras: hipofamiliaridad; el conocido parece un impostor.",
+      "Frégoli: hiperfamiliaridad; un perseguidor se disfraza de otros.",
+      "Intermetamorfosis: las personas se transforman unas en otras."
+     ]
+    },
+    {
+     "titulo": "Otros",
+     "puntos": [
+      "Clérambault: erotomanía. Otelo: celos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Mi mujer es una impostora idéntica",
+     "r": "Capgras"
+    },
+    {
+     "p": "Un perseguidor se disfraza de varias personas",
+     "r": "Frégoli"
+    },
+    {
+     "p": "Estoy muerto, no tengo órganos",
+     "r": "Cotard"
+    },
+    {
+     "p": "Delirio de infestación por parásitos",
+     "r": "Ekbom"
+    },
+    {
+     "p": "Robo o inserción del pensamiento",
+     "r": "Delirio de control"
+    },
+    {
+     "p": "Delirio de celos",
+     "r": "Síndrome de Otelo"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-06",
+   "nombre": "Trastornos formales del pensamiento",
+   "resumen": "Andreasen: circunstancial, tangencial, descarrilamiento y compañía.",
+   "hechos": [
+    {
+     "texto": "El discurso circunstancial da rodeos y detalles, pero alcanza la meta.",
+     "preguntas": [
+      "2011-036",
+      "2011-050",
+      "2017-057",
+      "2023-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A diferencia del descarrilamiento, los detalles circunstanciales guardan relación con el tema.",
+     "preguntas": [
+      "2026-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el descarrilamiento, las ideas se escabullen unas de otras sin conexión adecuada.",
+     "preguntas": [
+      "2017-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tangencialidad se aplica a las respuestas a preguntas, no al habla espontánea.",
+     "preguntas": [
+      "2025-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El habla distraída cambia de tema en mitad de una frase por un estímulo externo.",
+     "preguntas": [
+      "2009-030",
+      "2011-043",
+      "2014-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fuga de ideas es un habla acelerada con cambios bruscos, pero comprensibles.",
+     "preguntas": [
+      "2009-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La presión del habla se define por la velocidad y la cantidad de discurso.",
+     "preguntas": [
+      "2015-081",
+      "2025-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la resonancia, el discurso se guía por el sonido de las palabras.",
+     "preguntas": [
+      "2009-029",
+      "2010-061",
+      "2016-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bloqueo interrumpe el discurso antes de acabar la idea.",
+     "preguntas": [
+      "2021-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La perseveración repite palabras, ideas o temas.",
+     "preguntas": [
+      "2015-079",
+      "2017-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La palilalia repite palabras o sílabas del propio discurso.",
+     "preguntas": [
+      "2026-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alogia es el empobrecimiento del pensamiento; la pobreza del habla es un ejemplo.",
+     "preguntas": [
+      "2009-063",
+      "2010-047",
+      "2012-029",
+      "2023-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alogia es un trastorno formal del pensamiento de tipo negativo.",
+     "preguntas": [
+      "2016-209",
+      "2024-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la incoherencia se ignora la sintaxis y el habla es ininteligible.",
+     "preguntas": [
+      "2011-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La esquizofasia es un trastorno formal del pensamiento.",
+     "preguntas": [
+      "2024-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pensamiento disgregado aparece con la conciencia lúcida, no en el delirium.",
+     "preguntas": [
+      "2011-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El habla incomprensible de la esquizofrenia puede parecerse a una afasia sensorial.",
+     "preguntas": [
+      "2026-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La bradipsiquia es lentitud mental y pobreza de ideas.",
+     "preguntas": [
+      "2013-122"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Positivos y negativos",
+     "puntos": [
+      "Negativos: pobreza del habla y del contenido, bloqueo y perseveración, según Andreasen.",
+      "Positivos: descarrilamiento, tangencialidad, incoherencia, ilogicidad y presión del habla."
+     ]
+    },
+    {
+     "titulo": "Asociaciones clínicas",
+     "puntos": [
+      "Fuga de ideas y presión del habla: manía. Bradipsiquia: depresión."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Da rodeos pero llega",
+     "r": "Circunstancialidad"
+    },
+    {
+     "p": "Responde de forma oblicua y no llega",
+     "r": "Tangencialidad"
+    },
+    {
+     "p": "Rima en lugar de razonar",
+     "r": "Resonancia o asociaciones sonoras"
+    },
+    {
+     "p": "Cambia de tema por un ruido",
+     "r": "Habla distraída"
+    },
+    {
+     "p": "Trastorno formal negativo",
+     "r": "Alogia"
+    },
+    {
+     "p": "Dos rasgos de la presión del habla",
+     "r": "Velocidad y cantidad"
+    },
+    {
+     "p": "Repetir las propias sílabas",
+     "r": "Palilalia"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-07",
+   "nombre": "Obsesiones, preocupación y rumiación",
+   "resumen": "Cómo se distinguen de los delirios y entre sí.",
+   "hechos": [
+    {
+     "texto": "Las obsesiones son pensamientos, impulsos o imágenes recurrentes, intrusivos y egodistónicos.",
+     "preguntas": [
+      "2010-042",
+      "2011-045",
+      "2012-025",
+      "2013-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La persona reconoce las obsesiones como pensamientos propios; en la inserción, no.",
+     "preguntas": [
+      "2009-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la obsesión falta la intencionalidad exterior que hay en las ideas psicóticas.",
+     "preguntas": [
+      "2011-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las compulsiones son actos o actos mentales que buscan prevenir o reducir la ansiedad.",
+     "preguntas": [
+      "2015-114",
+      "2017-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las compulsiones de limpieza están entre las más frecuentes.",
+     "preguntas": [
+      "2015-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El término «obsesiones puras» no se considera hoy adecuado.",
+     "preguntas": [
+      "2024-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Autocastigarse es la estrategia de supresión más característica del TOC.",
+     "preguntas": [
+      "2024-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La comprobación se explica por la poca confianza en la propia memoria, que la repetición empeora.",
+     "preguntas": [
+      "2024-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La polución mental surge ante pensamientos o imágenes inaceptables, según Rachman.",
+     "preguntas": [
+      "2009-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sobrestimar el pensamiento es dar un significado personal y negativo a la intrusión.",
+     "preguntas": [
+      "2023-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pensamiento dicotómico no es una de las creencias del grupo OCCWG.",
+     "preguntas": [
+      "2023-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DSM-5 pide especificar la introspección en el TOC, pero no en la tricotilomanía.",
+     "preguntas": [
+      "2017-076",
+      "2025-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La preocupación patológica es una cadena de pensamientos incontrolable e improductiva sobre problemas futuros.",
+     "preguntas": [
+      "2023-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rumiación repasa de forma repetitiva el malestar, sus causas y sus consecuencias.",
+     "preguntas": [
+      "2024-092"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tres pensamientos repetitivos",
+     "puntos": [
+      "Obsesión: intrusa y absurda. Preocupación: sobre el futuro y verbal. Rumiación: sobre el pasado y el malestar."
+     ]
+    },
+    {
+     "titulo": "Creencias del OCCWG",
+     "puntos": [
+      "Responsabilidad, importancia del pensamiento, control, sobrestimación de la amenaza, incertidumbre y perfeccionismo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Quién siente la idea como ajena, el obsesivo o el psicótico?",
+     "r": "El psicótico"
+    },
+    {
+     "p": "¿Puede ser mental una compulsión?",
+     "r": "Sí"
+    },
+    {
+     "p": "Pensar una y otra vez en problemas futuros",
+     "r": "Preocupación"
+    },
+    {
+     "p": "Repasar el malestar y sus causas",
+     "r": "Rumiación"
+    },
+    {
+     "p": "¿Por qué comprueba tanto el paciente con TOC?",
+     "r": "Desconfía de su memoria"
+    },
+    {
+     "p": "Contaminación sin contacto físico",
+     "r": "Polución mental"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-08",
+   "nombre": "Atención",
+   "resumen": "Aprosexia, hiperprosexia, ausencia mental y laguna temporal.",
+   "hechos": [
+    {
+     "texto": "La aprosexia es la ausencia completa de atención, el grado máximo de distraibilidad.",
+     "preguntas": [
+      "2014-168",
+      "2015-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hiperprosexia es distraibilidad e inestabilidad atencional.",
+     "preguntas": [
+      "2013-135",
+      "2016-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hiperprosexia es típica de los estados maníacos.",
+     "preguntas": [
+      "2013-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ausencia mental desatiende el resto de estímulos por una gran concentración interna.",
+     "preguntas": [
+      "2011-052",
+      "2012-038",
+      "2021-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La laguna temporal aparece mientras se hace una tarea automática, sin desorientación persistente.",
+     "preguntas": [
+      "2017-066",
+      "2022-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Afinar en» es seguir un solo instrumento en una orquesta.",
+     "preguntas": [
+      "2010-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La visión en túnel es una alteración de la atención como activación.",
+     "preguntas": [
+      "2011-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La perplejidad atencional impide sintetizar el contenido de la atención.",
+     "preguntas": [
+      "2024-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La angustia que impide concentrarse, con conciencia de que nadie observa, es un problema de atención.",
+     "preguntas": [
+      "2010-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la ansiedad, la atención va hacia la amenaza de forma automática, preconsciente e involuntaria.",
+     "preguntas": [
+      "2009-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las personas ansiosas difieren en el contenido al que atienden.",
+     "preguntas": [
+      "2014-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la ansiedad, la memoria implícita facilita tareas que no piden un recuerdo intencional.",
+     "preguntas": [
+      "2011-230"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clasificación cognitiva",
+     "puntos": [
+      "Concentración: ausencia mental y laguna temporal. Selección: afinar en. Activación: visión en túnel. Vigilancia: hipervigilancia."
+     ]
+    },
+    {
+     "titulo": "Clásica",
+     "puntos": [
+      "Hipoprosexia: menos atención. Paraprosexia: atención mal dirigida. Pseudoaprosexia: aparente falta de atención."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Ausencia total de atención",
+     "r": "Aprosexia"
+    },
+    {
+     "p": "No recordar los últimos kilómetros conducidos",
+     "r": "Laguna temporal"
+    },
+    {
+     "p": "Sabio distraído",
+     "r": "Ausencia mental"
+    },
+    {
+     "p": "Atención en la manía",
+     "r": "Hiperprosexia"
+    },
+    {
+     "p": "Estrechamiento atencional en el estrés",
+     "r": "Visión en túnel"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-09",
+   "nombre": "Conciencia",
+   "resumen": "Obnubilación, estupor, coma, estados crepusculares y delirium.",
+   "hechos": [
+    {
+     "texto": "En la obnubilación cuesta mantener la alerta, pero se entienden indicaciones.",
+     "preguntas": [
+      "2015-088",
+      "2024-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estupor es inmovilidad y falta de reacción, con mutismo; solo cede a estímulos muy potentes.",
+     "preguntas": [
+      "2009-065",
+      "2010-051",
+      "2021-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coma es la ausencia total de conciencia y de respuesta al dolor, con amnesia posterior.",
+     "preguntas": [
+      "2015-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la confusión hay lentitud, perplejidad y desorientación sin somnolencia.",
+     "preguntas": [
+      "2010-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estado confusional impide distinguir lo real de lo imaginario y pensar con claridad.",
+     "preguntas": [
+      "2013-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estado crepuscular estrecha la conciencia y la dirige a vivencias internas, con automatismos.",
+     "preguntas": [
+      "2012-037",
+      "2016-161",
+      "2024-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El delirium altera la atención y la conciencia, con cambios cognitivos y a veces alucinaciones visuales.",
+     "preguntas": [
+      "2025-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las alucinaciones hápticas no son comunes en el síndrome confusional agudo.",
+     "preguntas": [
+      "2024-135"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Continuo de la conciencia",
+     "puntos": [
+      "Alerta, obnubilación, estupor y coma."
+     ]
+    },
+    {
+     "titulo": "Delirium",
+     "puntos": [
+      "Inicio en horas o días, curso fluctuante y causa orgánica. Empeora por la noche."
+     ]
+    },
+    {
+     "titulo": "Delirium frente a demencia",
+     "puntos": [
+      "El delirium es agudo y suele ser reversible; la demencia es insidiosa y progresiva."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Continuo de menor a mayor gravedad",
+     "r": "Obnubilación, estupor y coma"
+    },
+    {
+     "p": "Conciencia estrechada con automatismos",
+     "r": "Estado crepuscular"
+    },
+    {
+     "p": "Trastorno agudo de atención y conciencia",
+     "r": "Delirium"
+    },
+    {
+     "p": "¿Responde al dolor una persona en coma?",
+     "r": "No"
+    },
+    {
+     "p": "Alucinaciones más típicas del delirium",
+     "r": "Visuales"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-10",
+   "nombre": "Memoria",
+   "resumen": "Amnesias y parapraxias. Criptomnesia y confabulación son las más repetidas.",
+   "hechos": [
+    {
+     "texto": "La criptomnesia es vivir un recuerdo como si fuera una idea original.",
+     "preguntas": [
+      "2009-057",
+      "2010-053",
+      "2013-128",
+      "2017-059",
+      "2021-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La confabulación rellena lagunas de memoria con recuerdos falsos.",
+     "preguntas": [
+      "2012-032",
+      "2016-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La confabulación es típica del síndrome amnésico.",
+     "preguntas": [
+      "2015-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La paramnesia es una distorsión de la memoria por detalles falsos o tiempo incorrecto.",
+     "preguntas": [
+      "2012-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déjà vu es una alteración de la memoria.",
+     "preguntas": [
+      "2009-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La paramnesia reduplicativa cree que un lugar está duplicado.",
+     "preguntas": [
+      "2016-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecmnesia vive el pasado como si fuera presente.",
+     "preguntas": [
+      "2022-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipermnesia y la sensación de conocer se clasifican como parapraxias del recuerdo.",
+     "preguntas": [
+      "2024-075",
+      "2025-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amnesia anterógrada impide adquirir información nueva.",
+     "preguntas": [
+      "2012-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amnesia retrógrada afecta a lo anterior al trastorno.",
+     "preguntas": [
+      "2015-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amnesia psicógena o disociativa afecta a información autobiográfica y es reversible.",
+     "preguntas": [
+      "2011-049",
+      "2017-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amnesia disociativa localizada borra un período concreto tras el trauma.",
+     "preguntas": [
+      "2012-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fase de Wernicke hay confusión, desorientación y polineuropatía.",
+     "preguntas": [
+      "2016-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La demencia empieza a menudo por la memoria y avanza poco a poco.",
+     "preguntas": [
+      "2016-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anomia es la dificultad para encontrar nombres.",
+     "preguntas": [
+      "2015-080"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Paramnesias del reconocimiento",
+     "puntos": [
+      "Déjà vu: ya visto. Jamais vu: nunca visto. Criptomnesia: no se reconoce como recuerdo."
+     ]
+    },
+    {
+     "titulo": "Síndrome amnésico",
+     "puntos": [
+      "Amnesia anterógrada grave, con inteligencia y memoria inmediata conservadas."
+     ]
+    },
+    {
+     "titulo": "Wernicke y Korsakoff",
+     "puntos": [
+      "Wernicke es agudo, por déficit de tiamina. Korsakoff es crónico, con confabulación."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Plagio involuntario",
+     "r": "Criptomnesia"
+    },
+    {
+     "p": "Rellenar lagunas con recuerdos falsos",
+     "r": "Confabulación"
+    },
+    {
+     "p": "No aprender nada nuevo",
+     "r": "Amnesia anterógrada"
+    },
+    {
+     "p": "Vivir el pasado como presente",
+     "r": "Ecmnesia"
+    },
+    {
+     "p": "Creer que hay dos hospitales iguales",
+     "r": "Paramnesia reduplicativa"
+    },
+    {
+     "p": "Déficit de la encefalopatía de Wernicke",
+     "r": "Tiamina"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-11",
+   "nombre": "Afectividad",
+   "resumen": "Paratimia, labilidad, anhedonia, alexitimia y otros.",
+   "hechos": [
+    {
+     "texto": "La paratimia es una expresión afectiva inadecuada para la situación.",
+     "preguntas": [
+      "2015-086",
+      "2017-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La labilidad afectiva son cambios rápidos de emoción, difíciles de controlar.",
+     "preguntas": [
+      "2015-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La incontinencia afectiva es una respuesta exagerada, típica de demencias y accidentes cerebrovasculares.",
+     "preguntas": [
+      "2012-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rigidez afectiva impide modular la emoción según la situación.",
+     "preguntas": [
+      "2015-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alexitimia es la incapacidad para identificar y expresar sentimientos.",
+     "preguntas": [
+      "2011-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disociación del afecto es desapego y falta de reactividad emocional.",
+     "preguntas": [
+      "2016-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La indiferencia afectiva es frialdad y escasa expresión ante lo que ocurre.",
+     "preguntas": [
+      "2026-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La elación es un bienestar desproporcionado propio de la manía o la hipomanía.",
+     "preguntas": [
+      "2023-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La moria se observa en afecciones cerebrovasculares.",
+     "preguntas": [
+      "2012-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dismimia es la discordancia entre el gesto y el contenido afectivo.",
+     "preguntas": [
+      "2013-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La belle indifférence se describió en la histeria.",
+     "preguntas": [
+      "2009-015",
+      "2011-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las crisis con impulso de gritar o golpear, sin miedo a una catástrofe, son ataques de ira.",
+     "preguntas": [
+      "2026-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sobreproducción emocional es la suma de tristeza con ira, ansiedad, miedo o vergüenza.",
+     "preguntas": [
+      "2021-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Gross amplió su modelo a identificación, selección, implementación y monitorización.",
+     "preguntas": [
+      "2023-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El duelo por una interrupción voluntaria del embarazo puede ser un duelo privado de reconocimiento.",
+     "preguntas": [
+      "2025-101"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Otros términos",
+     "puntos": [
+      "Aplanamiento: poca expresión. Embotamiento: poca reactividad interna. Neotimia: sentimiento nuevo y extraño.",
+      "Ambivalencia: afectos opuestos a la vez. Disforia: malestar con irritabilidad."
+     ]
+    },
+    {
+     "titulo": "Asociaciones",
+     "puntos": [
+      "Paratimia: esquizofrenia. Labilidad: cuadros orgánicos. Moria: lesión frontal."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Reírse en un entierro",
+     "r": "Paratimia"
+    },
+    {
+     "p": "Incapacidad para nombrar las emociones",
+     "r": "Alexitimia"
+    },
+    {
+     "p": "Llanto o risa incontrolables tras un ictus",
+     "r": "Incontinencia afectiva"
+    },
+    {
+     "p": "Bienestar desproporcionado de la manía",
+     "r": "Elación"
+    },
+    {
+     "p": "Afectos opuestos a la vez",
+     "r": "Ambivalencia"
+    },
+    {
+     "p": "Indiferencia ante el síntoma en la conversión",
+     "r": "Belle indifférence"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-12",
+   "nombre": "Psicomotricidad y habla",
+   "resumen": "Catatonía, acatisia y trastornos del habla.",
+   "hechos": [
+    {
+     "texto": "La catalepsia es permanecer inmóvil en una postura forzada y antigravitatoria.",
+     "preguntas": [
+      "2012-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la flexibilidad cérea se puede colocar a la persona en posturas que mantiene.",
+     "preguntas": [
+      "2015-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La catatonía une inmovilidad, estupor, mutismo, estereotipias y ecosíntomas.",
+     "preguntas": [
+      "2012-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estupor catatónico se ha interpretado como sobrecogimiento ante una amenaza al yo.",
+     "preguntas": [
+      "2014-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las convulsiones son contracciones violentas e incontrolables de la musculatura voluntaria.",
+     "preguntas": [
+      "2016-156",
+      "2017-058",
+      "2022-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un electroencefalograma normal apoya que una crisis es histérica y no epiléptica.",
+     "preguntas": [
+      "2014-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las sincinesias son movimientos parásitos que acompañan a otro voluntario.",
+     "preguntas": [
+      "2022-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La atetosis son movimientos lentos, sinuosos y continuos.",
+     "preguntas": [
+      "2025-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Huntington aparece típicamente entre los 35 y los 45 años.",
+     "preguntas": [
+      "2014-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los espasmos de Salaam flexionan el cuello y se asocian al pequeño mal o a lesiones hipotalámicas.",
+     "preguntas": [
+      "2017-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Tourette puede cursar con coprolalia.",
+     "preguntas": [
+      "2017-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno de movimientos estereotipados puede incluir autolesiones.",
+     "preguntas": [
+      "2025-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disartria es un trastorno de la articulación por un déficit neurológico.",
+     "preguntas": [
+      "2016-150",
+      "2024-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dislalia sustituye, omite o distorsiona fonemas.",
+     "preguntas": [
+      "2011-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disfemia clónica repite sílabas por espasmos; la tónica bloquea el inicio.",
+     "preguntas": [
+      "2011-042",
+      "2017-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mutismo y rigidez que ceden al llegar la comida, tras un conflicto con ganancia externa, orientan a simulación.",
+     "preguntas": [
+      "2026-165"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Movimientos involuntarios",
+     "puntos": [
+      "Corea: bruscos e irregulares. Atetosis: lentos y sinuosos. Tic: rápido y repetitivo. Temblor: oscilación rítmica."
+     ]
+    },
+    {
+     "titulo": "Ecosíntomas",
+     "puntos": [
+      "Ecolalia: repite palabras. Ecopraxia: repite gestos. Ecomimia: repite expresiones."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Postura impuesta que se mantiene",
+     "r": "Flexibilidad cérea"
+    },
+    {
+     "p": "Movimientos lentos y sinuosos",
+     "r": "Atetosis"
+    },
+    {
+     "p": "Trastorno articulatorio neurológico",
+     "r": "Disartria"
+    },
+    {
+     "p": "Trastorno articulatorio sin lesión",
+     "r": "Dislalia"
+    },
+    {
+     "p": "Repetir los gestos de otro",
+     "r": "Ecopraxia"
+    },
+    {
+     "p": "Bloqueo al empezar a hablar",
+     "r": "Disfemia tónica"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-13",
+   "nombre": "Disociación: conceptos y modelos",
+   "resumen": "Despersonalización, fuga, identidad disociativa y teorías.",
+   "hechos": [
+    {
+     "texto": "La despersonalización es sentirse extraño, irreal u observador del propio cuerpo, con la realidad intacta.",
+     "preguntas": [
+      "2009-012",
+      "2010-034",
+      "2012-039",
+      "2016-151",
+      "2016-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sentirse un autómata o como en un sueño, con contacto con la realidad, es un trastorno de despersonalización.",
+     "preguntas": [
+      "2011-040",
+      "2012-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La desrealización es notar el entorno distinto y extraño, sin convicción delirante.",
+     "preguntas": [
+      "2023-069",
+      "2024-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fuga disociativa es un viaje repentino con amnesia del pasado y confusión de identidad.",
+     "preguntas": [
+      "2010-033",
+      "2011-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno de identidad disociativo tiene dos o más identidades que controlan la conducta.",
+     "preguntas": [
+      "2015-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno de identidad disociativo se asocia a abuso físico y sexual en la infancia.",
+     "preguntas": [
+      "2012-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los trastornos disociativos alteran la integración de conciencia, identidad, memoria y percepción.",
+     "preguntas": [
+      "2014-204",
+      "2015-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tyrer sitúa la amnesia psicógena en la disociación de la función cognitiva.",
+     "preguntas": [
+      "2015-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sugestionabilidad no es una de las áreas de disociación de Steinberg.",
+     "preguntas": [
+      "2021-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la disociación primaria se procesa el trauma de forma fragmentada.",
+     "preguntas": [
+      "2023-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para Kihlstrom, los trastornos disociativos son trastornos de la memoria.",
+     "preguntas": [
+      "2023-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Vanderlinden y Vandereycken: una autoimagen negativa favorece la disociación.",
+     "preguntas": [
+      "2023-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la disociación estructural alternan una parte aparentemente normal y otra emocional fijada en el trauma.",
+     "preguntas": [
+      "2026-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para Farina, la desintegración daña funciones integradoras; la disociación recompone sistemas psíquicos separados.",
+     "preguntas": [
+      "2026-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las despersonalizaciones son comunes en la esquizofrenia, sobre todo en la fase prodrómica.",
+     "preguntas": [
+      "2026-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anestesia, amnesia y enlentecimiento tras un suceso, de menos de un mes, es una reacción disociativa aguda.",
+     "preguntas": [
+      "2022-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La CIE-10 agrupaba los trastornos disociativos y somatomorfos con los neuróticos.",
+     "preguntas": [
+      "2014-201"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Áreas de Steinberg",
+     "puntos": [
+      "Amnesia, despersonalización, desrealización, confusión de identidad y alteración de identidad."
+     ]
+    },
+    {
+     "titulo": "Disociación estructural",
+     "puntos": [
+      "Primaria: una parte aparentemente normal y una emocional. Secundaria: varias emocionales. Terciaria: varias de ambas."
+     ]
+    },
+    {
+     "titulo": "DSM-5",
+     "puntos": [
+      "La fuga pasa a ser un especificador de la amnesia disociativa."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Sentirse observador de uno mismo",
+     "r": "Despersonalización"
+    },
+    {
+     "p": "El entorno parece irreal",
+     "r": "Desrealización"
+    },
+    {
+     "p": "Viaje repentino con olvido del pasado",
+     "r": "Fuga disociativa"
+    },
+    {
+     "p": "Antecedente típico de la identidad disociativa",
+     "r": "Abuso infantil"
+    },
+    {
+     "p": "Dos partes de la disociación estructural",
+     "r": "Aparentemente normal y emocional"
+    },
+    {
+     "p": "Lugar de la fuga en el DSM-5",
+     "r": "Especificador de la amnesia disociativa"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-14",
+   "nombre": "Somatización, conversión y conducta alimentaria",
+   "resumen": "Conversión, hipocondría, dismorfia y rasgos comunes de los trastornos alimentarios.",
+   "hechos": [
+    {
+     "texto": "La anestesia en guante es típica de la conversión.",
+     "preguntas": [
+      "2010-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pseudociesis es la falsa creencia de embarazo con signos físicos.",
+     "preguntas": [
+      "2015-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipocondría es la creencia de estar enfermo por interpretar mal los síntomas.",
+     "preguntas": [
+      "2015-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las personas hipocondríacas no suelen atribuir sus síntomas a causas psicológicas.",
+     "preguntas": [
+      "2023-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las creencias sobre el pensamiento repetitivo no están en el modelo de Salkovskis y Warwick.",
+     "preguntas": [
+      "2023-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno de somatización pedía cuatro síntomas de dolor, dos gastrointestinales, uno sexual y uno pseudoneurológico.",
+     "preguntas": [
+      "2012-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si se cumplen los criterios de síntomas somáticos y de síntomas neurológicos funcionales, se hacen los dos diagnósticos.",
+     "preguntas": [
+      "2023-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno dismórfico corporal es la preocupación por un defecto leve o inexistente.",
+     "preguntas": [
+      "2015-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dismorfia corporal es clínicamente similar en hombres y mujeres.",
+     "preguntas": [
+      "2022-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Anorexia y bulimia comparten una preocupación extrema por el peso y la figura.",
+     "preguntas": [
+      "2015-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El miedo patológico a engordar distingue los trastornos alimentarios de otros con pérdida de peso.",
+     "preguntas": [
+      "2015-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la anorexia de adultos, el índice de masa corporal es menor de 18,5; en menores, percentil 5.",
+     "preguntas": [
+      "2022-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El atracón exige una media de un episodio por semana durante tres meses.",
+     "preguntas": [
+      "2024-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Anorexia» significa literalmente falta de apetito.",
+     "preguntas": [
+      "2026-096"
+     ],
+     "nota": "En la anorexia nerviosa, el hambre suele conservarse: el nombre es engañoso."
+    },
+    {
+     "texto": "El juego de culpa atribuye al propio aspecto algo que salió mal.",
+     "preguntas": [
+      "2022-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Desde el modelo biológico, la pérdida de peso es un signo del trastorno alimentario.",
+     "preguntas": [
+      "2013-124"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Modelo de Salkovskis y Warwick",
+     "puntos": [
+      "Probabilidad de enfermar, gravedad percibida, capacidad de afrontarlo y ayuda externa."
+     ]
+    },
+    {
+     "titulo": "Signos de conversión",
+     "puntos": [
+      "El déficit no sigue la anatomía y es incongruente con una enfermedad neurológica."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Pérdida de sensibilidad que no sigue la anatomía",
+     "r": "Anestesia en guante"
+    },
+    {
+     "p": "Embarazo imaginado con signos",
+     "r": "Pseudociesis"
+    },
+    {
+     "p": "Rasgo común de anorexia y bulimia",
+     "r": "Sobrevaloración del peso y la figura"
+    },
+    {
+     "p": "Significado literal de anorexia",
+     "r": "Falta de apetito"
+    },
+    {
+     "p": "Frecuencia mínima de atracones en el DSM-5",
+     "r": "Uno por semana durante tres meses"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-15",
+   "nombre": "Ansiedad: conceptos y clínica",
+   "resumen": "Barlow, triple sistema y diferencias entre miedo, fobia y ansiedad.",
+   "hechos": [
+    {
+     "texto": "La aprensión ansiosa de Barlow es una mezcla de emociones orientada al futuro.",
+     "preguntas": [
+      "2011-068",
+      "2024-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Barlow propone una vulnerabilidad biológica, una psicológica general y otra específica.",
+     "preguntas": [
+      "2026-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las expectativas de incontrolabilidad son la vulnerabilidad psicológica general.",
+     "preguntas": [
+      "2013-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sensibilidad a la ansiedad es la tendencia a temer los propios síntomas.",
+     "preguntas": [
+      "2011-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tres sistemas de respuesta de la ansiedad pueden no variar juntos.",
+     "preguntas": [
+      "2012-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un trastorno de ansiedad exige síntomas irracionales, intensos, persistentes y perturbadores.",
+     "preguntas": [
+      "2012-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fobia se distingue del miedo por ser desproporcionada, además de irracional y evitada.",
+     "preguntas": [
+      "2012-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las fobias, el miedo y la evitación se asocian a estímulos específicos.",
+     "preguntas": [
+      "2010-032",
+      "2015-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los subtipos de fobia específica son animal, ambiental, sangre-inyección-daño, situacional y otros.",
+     "preguntas": [
+      "2011-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La separación de las figuras de apego no es una fobia específica.",
+     "preguntas": [
+      "2017-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si solo se teme una situación agorafóbica, se diagnostica fobia situacional.",
+     "preguntas": [
+      "2022-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fobia a la sangre tiene un patrón bifásico que lleva al desmayo.",
+     "preguntas": [
+      "2011-067",
+      "2016-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sensibilidad al asco se asocia a la fobia a la sangre.",
+     "preguntas": [
+      "2012-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El temor al escrutinio es lo específico de la fobia social.",
+     "preguntas": [
+      "2012-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rubor facial no está en la lista de síntomas del ataque de pánico; las palpitaciones son lo más frecuente.",
+     "preguntas": [
+      "2009-004",
+      "2017-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que la edad de inicio del pánico no sirva para analizar su causa.",
+     "preguntas": [
+      "2022-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen de 2022 diferencia el pánico de la fobia por la frecuencia y la gravedad de los ataques.",
+     "preguntas": [
+      "2022-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ansiedad generalizada se centra en múltiples sucesos cotidianos.",
+     "preguntas": [
+      "2026-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dolor de cabeza no está entre los síntomas de la ansiedad generalizada.",
+     "preguntas": [
+      "2017-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para Dugas, en la ansiedad generalizada hay evitación cognitiva.",
+     "preguntas": [
+      "2026-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los trastornos de ansiedad son los más frecuentes.",
+     "preguntas": [
+      "2010-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DSM-III eliminó «neurosis» como criterio de clasificación.",
+     "preguntas": [
+      "2011-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la ansiedad por separación clínica no hay diferencias de sexo.",
+     "preguntas": [
+      "2025-172"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Miedo, ansiedad y fobia",
+     "puntos": [
+      "Miedo: respuesta a un peligro presente. Ansiedad: anticipa un peligro futuro."
+     ]
+    },
+    {
+     "titulo": "Triple sistema de Lang",
+     "puntos": [
+      "Cognitivo, fisiológico y motor. Desincronía: no cambian a la vez."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tres vulnerabilidades de Barlow",
+     "r": "Biológica, psicológica general y psicológica específica"
+    },
+    {
+     "p": "Temer los propios síntomas de ansiedad",
+     "r": "Sensibilidad a la ansiedad"
+    },
+    {
+     "p": "Autor del triple sistema de respuesta",
+     "r": "Lang"
+    },
+    {
+     "p": "Emoción asociada a la fobia a la sangre",
+     "r": "El asco"
+    },
+    {
+     "p": "Manual que eliminó la neurosis",
+     "r": "DSM-III"
+    },
+    {
+     "p": "Lo propio de la fobia social",
+     "r": "El temor al escrutinio"
+    },
+    {
+     "p": "Orientación temporal de la ansiedad",
+     "r": "El futuro"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-16",
+   "nombre": "Ansiedad: teorías del aprendizaje",
+   "resumen": "Mowrer, Eysenck y Seligman, los tres nombres del bloque.",
+   "hechos": [
+    {
+     "texto": "Mowrer: el miedo se adquiere por condicionamiento clásico y se mantiene por condicionamiento instrumental.",
+     "preguntas": [
+      "2011-078",
+      "2016-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la segunda fase, la evitación se refuerza negativamente porque reduce el miedo.",
+     "preguntas": [
+      "2012-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La segunda fase de Mowrer explica los rituales del TOC.",
+     "preguntas": [
+      "2009-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La incubación de Eysenck: el estímulo condicionado solo puede aumentar la respuesta en vez de extinguirla.",
+     "preguntas": [
+      "2011-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La incubación se basa en el condicionamiento pavloviano tipo B.",
+     "preguntas": [
+      "2012-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La incubación explica sobre todo el mantenimiento de la ansiedad.",
+     "preguntas": [
+      "2015-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Eysenck describe una respuesta nociva «de tipo Gestalt».",
+     "preguntas": [
+      "2025-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La preparación de Seligman: las fobias se limitan a ciertos estímulos.",
+     "preguntas": [
+      "2012-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La preparación explica que sea más fácil temer un insecto que un mando a distancia.",
+     "preguntas": [
+      "2016-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De la preparación, lo mejor demostrado es la resistencia a la extinción.",
+     "preguntas": [
+      "2013-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La equipotencialidad de Watson y Rayner dice que cualquier estímulo puede dar miedo.",
+     "preguntas": [
+      "2012-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según Öst, las fobias se adquieren sobre todo por experiencia directa.",
+     "preguntas": [
+      "2023-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el modelo de Reiss son centrales las expectativas de peligro y de ansiedad.",
+     "preguntas": [
+      "2023-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las víctimas de agresión sexual tienen más miedo y ansiedad que quienes no lo son.",
+     "preguntas": [
+      "2023-066"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Rachman: tres vías de adquisición",
+     "puntos": [
+      "Condicionamiento directo, aprendizaje vicario y transmisión de información."
+     ]
+    },
+    {
+     "titulo": "Preparación",
+     "puntos": [
+      "Asociaciones selectivas, adquisición rápida, irracionales y resistentes a la extinción."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Dos factores de Mowrer",
+     "r": "Condicionamiento clásico e instrumental"
+    },
+    {
+     "p": "Autor de la incubación",
+     "r": "Eysenck"
+    },
+    {
+     "p": "Autor de la preparación",
+     "r": "Seligman"
+    },
+    {
+     "p": "¿Qué mantiene la evitación?",
+     "r": "El refuerzo negativo"
+    },
+    {
+     "p": "Tres vías de Rachman",
+     "r": "Directa, vicaria e informativa"
+    },
+    {
+     "p": "Principio que contradice la preparación",
+     "r": "La equipotencialidad"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-17",
+   "nombre": "Depresión: síntomas y modelos cognitivos",
+   "resumen": "Indefensión, desesperanza, Beck y estilos de respuesta.",
+   "hechos": [
+    {
+     "texto": "En la indefensión reformulada, los sucesos negativos se atribuyen a causas internas, estables y globales.",
+     "preguntas": [
+      "2012-049",
+      "2016-191",
+      "2024-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La indefensión supone expectativas de daño e incontrolabilidad.",
+     "preguntas": [
+      "2017-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la teoría de la desesperanza, un estilo específico e inestable para lo negativo protege.",
+     "preguntas": [
+      "2009-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La teoría de la desesperanza no presupone distorsión cognitiva, al contrario que Beck.",
+     "preguntas": [
+      "2011-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para Beck, los esquemas organizan la información y difieren en contenido y estructura.",
+     "preguntas": [
+      "2011-088",
+      "2012-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen de 2017 señalaba las distorsiones cognitivas como elemento central de Beck.",
+     "preguntas": [
+      "2017-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La personalización atribuye a uno mismo sucesos externos sin base.",
+     "preguntas": [
+      "2011-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La abstracción selectiva atiende solo a lo que encaja con el esquema.",
+     "preguntas": [
+      "2017-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los pensamientos automáticos negativos no buscan soluciones.",
+     "preguntas": [
+      "2021-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cogniciones negativas sobre el yo anteceden al ánimo depresivo, según los modelos actuales.",
+     "preguntas": [
+      "2010-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Nolen-Hoeksema: la rumiación agrava y alarga la depresión.",
+     "preguntas": [
+      "2022-108",
+      "2024-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rumiación reduce la capacidad para resolver problemas.",
+     "preguntas": [
+      "2011-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lewinsohn: un ambiente con poco refuerzo favorece la depresión.",
+     "preguntas": [
+      "2011-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rehm: fallan la autoobservación, la autoevaluación y el autorrefuerzo.",
+     "preguntas": [
+      "2017-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anhedonia y la inhibición son síntomas motivacionales y conductuales.",
+     "preguntas": [
+      "2010-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El afecto negativo alto es común a la ansiedad y a la depresión.",
+     "preguntas": [
+      "2011-076",
+      "2012-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El despertar precoz es propio de la depresión endógena.",
+     "preguntas": [
+      "2014-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clasificar la depresión en endógena y exógena tiene poca fiabilidad.",
+     "preguntas": [
+      "2011-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La remisión total exige dos meses sin síntomas.",
+     "preguntas": [
+      "2022-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La teoría de redes ve los síntomas y sus relaciones como el propio trastorno.",
+     "preguntas": [
+      "2023-037"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Indefensión y desesperanza",
+     "puntos": [
+      "Seligman, 1975: incontrolabilidad. Abramson, 1978: atribuciones. Abramson, 1989: desesperanza como causa suficiente próxima."
+     ]
+    },
+    {
+     "titulo": "Tríada de Beck",
+     "puntos": [
+      "Visión negativa de uno mismo, del mundo y del futuro."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Atribución depresógena de un fracaso",
+     "r": "Interna, estable y global"
+    },
+    {
+     "p": "Tríada cognitiva de Beck",
+     "r": "Uno mismo, el mundo y el futuro"
+    },
+    {
+     "p": "Teoría que no presupone distorsión",
+     "r": "La de la desesperanza"
+    },
+    {
+     "p": "Autora de los estilos de respuesta",
+     "r": "Nolen-Hoeksema"
+    },
+    {
+     "p": "Lo común a ansiedad y depresión",
+     "r": "El afecto negativo alto"
+    },
+    {
+     "p": "Tres fallos según Rehm",
+     "r": "Autoobservación, autoevaluación y autorrefuerzo"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-18",
+   "nombre": "Esquizofrenia y otras psicosis: modelos y síntomas",
+   "resumen": "Etiología, voces y dimensiones.",
+   "hechos": [
+    {
+     "texto": "La ausencia de emoción expresada no se relaciona con la causa de la esquizofrenia.",
+     "preguntas": [
+      "2012-250"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuanto más graves son los síntomas negativos, menos síntomas depresivos se aprecian.",
+     "preguntas": [
+      "2021-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las creencias de benevolencia sobre las voces se asocian a menos malestar.",
+     "preguntas": [
+      "2025-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para Jackson, las alucinaciones surgen al perderse la inhibición de zonas sensoriales primarias.",
+     "preguntas": [
+      "2021-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la investigación con LSD falta la percepción normal simultánea a la alucinada.",
+     "preguntas": [
+      "2009-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno psicótico breve representa el 9 % de los primeros episodios, con más mujeres.",
+     "preguntas": [
+      "2022-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno psicótico breve puede cursar con catatonía, pero sin síntomas negativos.",
+     "preguntas": [
+      "2026-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor p de Caspi incluye el pensamiento desordenado.",
+     "preguntas": [
+      "2026-055"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Factores de riesgo de la esquizofrenia",
+     "puntos": [
+      "Infección materna, complicaciones del parto, historia familiar, vida urbana, migración y cannabis."
+     ]
+    },
+    {
+     "titulo": "Factor p",
+     "puntos": [
+      "Resume la propensión general a cualquier trastorno: internalizante, externalizante y psicótico."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué voces causan menos malestar?",
+     "r": "Las que se creen benevolentes"
+    },
+    {
+     "p": "Explicación de Jackson para las alucinaciones",
+     "r": "Liberación por pérdida de inhibición"
+    },
+    {
+     "p": "Autor del factor p",
+     "r": "Caspi"
+    },
+    {
+     "p": "¿Hay síntomas negativos en el trastorno psicótico breve?",
+     "r": "No"
+    },
+    {
+     "p": "Relación entre síntomas negativos y depresivos",
+     "r": "Inversa"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-19",
+   "nombre": "Sueño",
+   "resumen": "Terrores, apnea, narcolepsia y clasificación.",
+   "hechos": [
+    {
+     "texto": "Las pesadillas ocurren en la segunda mitad de la noche, en fase REM.",
+     "preguntas": [
+      "2017-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los terrores nocturnos hay signos autónomos, como midriasis y taquipnea.",
+     "preguntas": [
+      "2024-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los terrores empiezan de forma brusca, sin cambios autonómicos previos.",
+     "preguntas": [
+      "2022-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los terrores son más frecuentes en niños varones y se igualan en la edad adulta.",
+     "preguntas": [
+      "2022-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno de conducta del sueño REM escenifica los sueños con movimientos violentos.",
+     "preguntas": [
+      "2024-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno de conducta del sueño REM afecta sobre todo a mayores de 50-60 años.",
+     "preguntas": [
+      "2021-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La narcolepsia une somnolencia, cataplejía, parálisis del sueño y alucinaciones hipnagógicas.",
+     "preguntas": [
+      "2015-108",
+      "2017-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Kleine-Levin causa somnolencia durante semanas y desaparece solo.",
+     "preguntas": [
+      "2017-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Kleine-Levin tiene poca incidencia familiar.",
+     "preguntas": [
+      "2014-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la apnea se interrumpe el flujo de aire pese al esfuerzo respiratorio.",
+     "preguntas": [
+      "2015-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La apnea se asocia a hipoxia e hipercapnia.",
+     "preguntas": [
+      "2017-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las alteraciones circadianas son disomnias.",
+     "preguntas": [
+      "2023-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La higiene inadecuada del sueño es un trastorno extrínseco.",
+     "preguntas": [
+      "2017-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los somniloquios son trastornos de la transición sueño-vigilia.",
+     "preguntas": [
+      "2017-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipersomnia empieza en la adolescencia o en la juventud.",
+     "preguntas": [
+      "2022-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Parecer despierto, con torpeza y desorientación al despertar, es la inercia del sueño de la hipersomnia.",
+     "preguntas": [
+      "2026-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las piernas inquietas causan malestar en las piernas e impiden dormir.",
+     "preguntas": [
+      "2023-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El insomnio recurrente son dos o más episodios en un año.",
+     "preguntas": [
+      "2024-142"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Disomnias y parasomnias",
+     "puntos": [
+      "Disomnias: cantidad, calidad u horario del sueño. Parasomnias: sucesos anómalos durante el sueño."
+     ]
+    },
+    {
+     "titulo": "Insomnio en el DSM-5",
+     "puntos": [
+      "Tres noches por semana durante 3 meses. Episódico: de 1 a 3 meses. Persistente: 3 meses o más."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Parasomnia REM con golpes y patadas",
+     "r": "Trastorno de conducta del sueño REM"
+    },
+    {
+     "p": "¿Qué tipo de trastorno es el ritmo circadiano?",
+     "r": "Disomnia"
+    },
+    {
+     "p": "Gases en sangre en la apnea",
+     "r": "Hipoxia e hipercapnia"
+    },
+    {
+     "p": "Parte de la noche de las pesadillas",
+     "r": "La segunda mitad"
+    },
+    {
+     "p": "Somnolencia de semanas que remite sola",
+     "r": "Kleine-Levin"
+    },
+    {
+     "p": "Dos episodios de insomnio en un año",
+     "r": "Insomnio recurrente"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-20",
+   "nombre": "Estrés postraumático, drogas, juego y otros criterios",
+   "resumen": "Datos sueltos de clasificación que conviene repasar juntos.",
+   "hechos": [
+    {
+     "texto": "El estrés agudo y el postraumático se diferencian en la duración.",
+     "preguntas": [
+      "2017-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los fenómenos disociativos son más frecuentes en el estrés postraumático que en otros trastornos de ansiedad.",
+     "preguntas": [
+      "2009-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El embotamiento afectivo es el mayor riesgo de cronificación tras un trauma.",
+     "preguntas": [
+      "2017-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las víctimas de accidentes muestran menos evitación y más sobresalto.",
+     "preguntas": [
+      "2026-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estrés postraumático complejo suma desregulación, autoconcepto negativo y problemas de relación.",
+     "preguntas": [
+      "2026-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cannabis es la droga ilegal más consumida en España.",
+     "preguntas": [
+      "2016-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dependencia cruzada es que una droga suprima la abstinencia de otra.",
+     "preguntas": [
+      "2016-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cocaína dilata las pupilas.",
+     "preguntas": [
+      "2012-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ilusión de control es el sesgo principal en la ludopatía.",
+     "preguntas": [
+      "2013-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La falacia del jugador ignora que los sucesos aleatorios son independientes.",
+     "preguntas": [
+      "2026-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La CIE-11 reconoce el juego de apuestas y los videojuegos como adicciones conductuales.",
+     "preguntas": [
+      "2026-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno de juego por internet del DSM-5 es el uso persistente de juegos en línea con malestar.",
+     "preguntas": [
+      "2024-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El juego patológico no está en los trastornos disruptivos y del control de impulsos del DSM-5.",
+     "preguntas": [
+      "2024-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cleptomanía es menos comórbida con la esquizofrenia.",
+     "preguntas": [
+      "2022-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El criterio alguedónico, el del malestar subjetivo, es un criterio subjetivo.",
+     "preguntas": [
+      "2017-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno negativista desafiante exige el criterio alguedónico, según el examen.",
+     "preguntas": [
+      "2025-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El grupo B reúne los trastornos antisocial, narcisista, límite e histriónico.",
+     "preguntas": [
+      "2017-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un cociente intelectual de 42 corresponde a un retraso moderado.",
+     "preguntas": [
+      "2013-232"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Criterios de anormalidad",
+     "puntos": [
+      "Estadístico, social, subjetivo o alguedónico, biológico y consensual."
+     ]
+    },
+    {
+     "titulo": "Juego y videojuegos",
+     "puntos": [
+      "En el DSM-5, el juego por internet está en la sección III, pendiente de más estudio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Diferencia entre estrés agudo y postraumático",
+     "r": "La duración"
+    },
+    {
+     "p": "Tras cinco rojos, toca negro",
+     "r": "Falacia del jugador"
+    },
+    {
+     "p": "Dos adicciones conductuales de la CIE-11",
+     "r": "Juego de apuestas y videojuegos"
+    },
+    {
+     "p": "Criterio de anormalidad basado en el sufrimiento",
+     "r": "Alguedónico"
+    },
+    {
+     "p": "Una droga alivia la abstinencia de otra",
+     "r": "Dependencia cruzada"
+    },
+    {
+     "p": "Pupilas en la intoxicación por cocaína",
+     "r": "Dilatadas"
+    }
+   ]
+  },
+  {
+   "id": "psicopatologia-21",
+   "nombre": "Sexualidad y mecanismos de defensa",
+   "resumen": "Deseo, dolor, parafilias y dos defensas del psicoanálisis.",
+   "hechos": [
+    {
+     "texto": "La falta de interés sexual es deseo sexual inhibido.",
+     "preguntas": [
+      "2015-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dispareunia es la disfunción del dolor.",
+     "preguntas": [
+      "2009-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la anorgasmia femenina pesan sobre todo los factores psicológicos.",
+     "preguntas": [
+      "2015-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aversión al sexo era un trastorno del deseo en el DSM-IV.",
+     "preguntas": [
+      "2017-082"
+     ],
+     "nota": "El DSM-5 eliminó esta categoría."
+    },
+    {
+     "texto": "El sadismo sexual es un trastorno algolágnico.",
+     "preguntas": [
+      "2022-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno de voyeurismo exige que la persona sea mayor de edad.",
+     "preguntas": [
+      "2022-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disforia de género infantil exige un deseo poderoso de ser del otro género o insistir en que lo es.",
+     "preguntas": [
+      "2022-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La formación reactiva expresa lo contrario de lo que se reprime.",
+     "preguntas": [
+      "2009-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El desplazamiento sustituye un deseo que angustia por otro que no lo hace.",
+     "preguntas": [
+      "2016-106"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Grupos de parafilias del DSM-5",
+     "puntos": [
+      "Cortejo: voyeurismo, exhibicionismo y frotteurismo. Algolágnicos: masoquismo y sadismo.",
+      "Preferencia anómala: pedofilia, fetichismo y travestismo."
+     ]
+    },
+    {
+     "titulo": "Otras defensas",
+     "puntos": [
+      "Proyección: atribuir a otro lo propio. Racionalización: justificar. Sublimación: dar una salida valorada."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Parafilias algolágnicas",
+     "r": "Masoquismo y sadismo"
+    },
+    {
+     "p": "Criterio obligatorio del voyeurismo en el DSM-5",
+     "r": "Mayoría de edad"
+    },
+    {
+     "p": "Ser muy amable con quien se odia",
+     "r": "Formación reactiva"
+    },
+    {
+     "p": "Pagar con otro el enfado con el jefe",
+     "r": "Desplazamiento"
+    },
+    {
+     "p": "Disfunción sexual del dolor",
+     "r": "Dispareunia"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-004": "psicopatologia-15",
+  "2009-006": "psicopatologia-07",
+  "2009-007": "psicopatologia-16",
+  "2009-010": "psicopatologia-20",
+  "2009-012": "psicopatologia-13",
+  "2009-015": "psicopatologia-11",
+  "2009-017": "psicopatologia-04",
+  "2009-021": "psicopatologia-17",
+  "2009-022": "psicopatologia-07",
+  "2009-023": "psicopatologia-08",
+  "2009-025": "psicopatologia-02",
+  "2009-027": "psicopatologia-18",
+  "2009-028": "psicopatologia-01",
+  "2009-029": "psicopatologia-06",
+  "2009-030": "psicopatologia-06",
+  "2009-031": "psicopatologia-05",
+  "2009-056": "psicopatologia-10",
+  "2009-057": "psicopatologia-10",
+  "2009-063": "psicopatologia-06",
+  "2009-065": "psicopatologia-09",
+  "2009-066": "psicopatologia-06",
+  "2009-084": "psicopatologia-21",
+  "2009-129": "psicopatologia-21",
+  "2010-032": "psicopatologia-15",
+  "2010-033": "psicopatologia-13",
+  "2010-034": "psicopatologia-13",
+  "2010-039": "psicopatologia-15",
+  "2010-041": "psicopatologia-14",
+  "2010-042": "psicopatologia-07",
+  "2010-047": "psicopatologia-06",
+  "2010-048": "psicopatologia-01",
+  "2010-051": "psicopatologia-09",
+  "2010-053": "psicopatologia-10",
+  "2010-059": "psicopatologia-01",
+  "2010-060": "psicopatologia-01",
+  "2010-061": "psicopatologia-06",
+  "2010-062": "psicopatologia-01",
+  "2010-063": "psicopatologia-08",
+  "2010-064": "psicopatologia-05",
+  "2010-066": "psicopatologia-08",
+  "2010-068": "psicopatologia-17",
+  "2010-070": "psicopatologia-17",
+  "2010-072": "psicopatologia-09",
+  "2010-073": "psicopatologia-02",
+  "2011-036": "psicopatologia-06",
+  "2011-038": "psicopatologia-05",
+  "2011-039": "psicopatologia-13",
+  "2011-040": "psicopatologia-13",
+  "2011-041": "psicopatologia-12",
+  "2011-042": "psicopatologia-12",
+  "2011-043": "psicopatologia-06",
+  "2011-044": "psicopatologia-06",
+  "2011-045": "psicopatologia-07",
+  "2011-046": "psicopatologia-01",
+  "2011-047": "psicopatologia-11",
+  "2011-048": "psicopatologia-11",
+  "2011-049": "psicopatologia-10",
+  "2011-050": "psicopatologia-06",
+  "2011-051": "psicopatologia-01",
+  "2011-052": "psicopatologia-08",
+  "2011-053": "psicopatologia-03",
+  "2011-054": "psicopatologia-06",
+  "2011-055": "psicopatologia-08",
+  "2011-067": "psicopatologia-15",
+  "2011-068": "psicopatologia-15",
+  "2011-073": "psicopatologia-15",
+  "2011-076": "psicopatologia-17",
+  "2011-078": "psicopatologia-16",
+  "2011-079": "psicopatologia-16",
+  "2011-081": "psicopatologia-07",
+  "2011-084": "psicopatologia-17",
+  "2011-085": "psicopatologia-17",
+  "2011-086": "psicopatologia-17",
+  "2011-088": "psicopatologia-17",
+  "2011-090": "psicopatologia-17",
+  "2011-091": "psicopatologia-17",
+  "2011-093": "psicopatologia-05",
+  "2011-128": "psicopatologia-15",
+  "2011-129": "psicopatologia-15",
+  "2011-230": "psicopatologia-08",
+  "2012-021": "psicopatologia-01",
+  "2012-023": "psicopatologia-02",
+  "2012-025": "psicopatologia-07",
+  "2012-026": "psicopatologia-11",
+  "2012-027": "psicopatologia-04",
+  "2012-028": "psicopatologia-11",
+  "2012-029": "psicopatologia-06",
+  "2012-030": "psicopatologia-05",
+  "2012-031": "psicopatologia-12",
+  "2012-032": "psicopatologia-10",
+  "2012-033": "psicopatologia-10",
+  "2012-034": "psicopatologia-10",
+  "2012-035": "psicopatologia-01",
+  "2012-036": "psicopatologia-03",
+  "2012-037": "psicopatologia-09",
+  "2012-038": "psicopatologia-08",
+  "2012-039": "psicopatologia-13",
+  "2012-040": "psicopatologia-02",
+  "2012-049": "psicopatologia-17",
+  "2012-052": "psicopatologia-17",
+  "2012-056": "psicopatologia-16",
+  "2012-057": "psicopatologia-16",
+  "2012-058": "psicopatologia-16",
+  "2012-059": "psicopatologia-16",
+  "2012-063": "psicopatologia-15",
+  "2012-065": "psicopatologia-15",
+  "2012-067": "psicopatologia-15",
+  "2012-071": "psicopatologia-15",
+  "2012-075": "psicopatologia-20",
+  "2012-076": "psicopatologia-14",
+  "2012-077": "psicopatologia-10",
+  "2012-078": "psicopatologia-13",
+  "2012-099": "psicopatologia-15",
+  "2012-144": "psicopatologia-17",
+  "2012-210": "psicopatologia-13",
+  "2012-213": "psicopatologia-01",
+  "2012-217": "psicopatologia-12",
+  "2012-250": "psicopatologia-18",
+  "2013-077": "psicopatologia-16",
+  "2013-086": "psicopatologia-05",
+  "2013-121": "psicopatologia-02",
+  "2013-122": "psicopatologia-06",
+  "2013-124": "psicopatologia-14",
+  "2013-125": "psicopatologia-11",
+  "2013-128": "psicopatologia-10",
+  "2013-129": "psicopatologia-09",
+  "2013-131": "psicopatologia-01",
+  "2013-132": "psicopatologia-01",
+  "2013-133": "psicopatologia-03",
+  "2013-134": "psicopatologia-03",
+  "2013-135": "psicopatologia-08",
+  "2013-136": "psicopatologia-08",
+  "2013-223": "psicopatologia-20",
+  "2013-226": "psicopatologia-07",
+  "2013-227": "psicopatologia-15",
+  "2013-232": "psicopatologia-20",
+  "2014-021": "psicopatologia-19",
+  "2014-165": "psicopatologia-03",
+  "2014-167": "psicopatologia-08",
+  "2014-168": "psicopatologia-08",
+  "2014-169": "psicopatologia-03",
+  "2014-170": "psicopatologia-02",
+  "2014-172": "psicopatologia-12",
+  "2014-173": "psicopatologia-12",
+  "2014-175": "psicopatologia-12",
+  "2014-176": "psicopatologia-06",
+  "2014-177": "psicopatologia-04",
+  "2014-178": "psicopatologia-04",
+  "2014-179": "psicopatologia-04",
+  "2014-180": "psicopatologia-05",
+  "2014-201": "psicopatologia-13",
+  "2014-204": "psicopatologia-13",
+  "2014-212": "psicopatologia-17",
+  "2015-073": "psicopatologia-01",
+  "2015-074": "psicopatologia-02",
+  "2015-075": "psicopatologia-03",
+  "2015-076": "psicopatologia-08",
+  "2015-077": "psicopatologia-05",
+  "2015-078": "psicopatologia-04",
+  "2015-079": "psicopatologia-06",
+  "2015-080": "psicopatologia-10",
+  "2015-081": "psicopatologia-06",
+  "2015-082": "psicopatologia-03",
+  "2015-083": "psicopatologia-10",
+  "2015-084": "psicopatologia-10",
+  "2015-085": "psicopatologia-11",
+  "2015-086": "psicopatologia-11",
+  "2015-087": "psicopatologia-11",
+  "2015-088": "psicopatologia-09",
+  "2015-089": "psicopatologia-09",
+  "2015-090": "psicopatologia-12",
+  "2015-093": "psicopatologia-13",
+  "2015-094": "psicopatologia-14",
+  "2015-095": "psicopatologia-14",
+  "2015-096": "psicopatologia-13",
+  "2015-097": "psicopatologia-13",
+  "2015-098": "psicopatologia-14",
+  "2015-099": "psicopatologia-14",
+  "2015-101": "psicopatologia-21",
+  "2015-103": "psicopatologia-21",
+  "2015-108": "psicopatologia-19",
+  "2015-109": "psicopatologia-19",
+  "2015-110": "psicopatologia-15",
+  "2015-113": "psicopatologia-07",
+  "2015-114": "psicopatologia-07",
+  "2015-115": "psicopatologia-14",
+  "2015-116": "psicopatologia-16",
+  "2016-106": "psicopatologia-21",
+  "2016-149": "psicopatologia-10",
+  "2016-150": "psicopatologia-12",
+  "2016-151": "psicopatologia-13",
+  "2016-152": "psicopatologia-04",
+  "2016-153": "psicopatologia-06",
+  "2016-156": "psicopatologia-12",
+  "2016-157": "psicopatologia-10",
+  "2016-158": "psicopatologia-10",
+  "2016-159": "psicopatologia-10",
+  "2016-160": "psicopatologia-03",
+  "2016-161": "psicopatologia-09",
+  "2016-162": "psicopatologia-08",
+  "2016-163": "psicopatologia-01",
+  "2016-164": "psicopatologia-02",
+  "2016-165": "psicopatologia-03",
+  "2016-185": "psicopatologia-16",
+  "2016-187": "psicopatologia-16",
+  "2016-188": "psicopatologia-15",
+  "2016-191": "psicopatologia-17",
+  "2016-208": "psicopatologia-13",
+  "2016-209": "psicopatologia-06",
+  "2016-211": "psicopatologia-20",
+  "2016-212": "psicopatologia-20",
+  "2016-229": "psicopatologia-11",
+  "2017-012": "psicopatologia-20",
+  "2017-056": "psicopatologia-06",
+  "2017-057": "psicopatologia-06",
+  "2017-058": "psicopatologia-12",
+  "2017-059": "psicopatologia-10",
+  "2017-060": "psicopatologia-12",
+  "2017-061": "psicopatologia-12",
+  "2017-062": "psicopatologia-12",
+  "2017-066": "psicopatologia-08",
+  "2017-067": "psicopatologia-03",
+  "2017-068": "psicopatologia-01",
+  "2017-071": "psicopatologia-10",
+  "2017-073": "psicopatologia-20",
+  "2017-075": "psicopatologia-07",
+  "2017-076": "psicopatologia-07",
+  "2017-078": "psicopatologia-15",
+  "2017-080": "psicopatologia-15",
+  "2017-081": "psicopatologia-15",
+  "2017-082": "psicopatologia-21",
+  "2017-085": "psicopatologia-17",
+  "2017-093": "psicopatologia-19",
+  "2017-101": "psicopatologia-19",
+  "2017-104": "psicopatologia-04",
+  "2017-105": "psicopatologia-05",
+  "2017-106": "psicopatologia-19",
+  "2017-108": "psicopatologia-05",
+  "2017-109": "psicopatologia-05",
+  "2017-110": "psicopatologia-05",
+  "2017-111": "psicopatologia-19",
+  "2017-112": "psicopatologia-19",
+  "2017-125": "psicopatologia-17",
+  "2017-127": "psicopatologia-17",
+  "2017-130": "psicopatologia-17",
+  "2017-134": "psicopatologia-20",
+  "2017-136": "psicopatologia-20",
+  "2017-163": "psicopatologia-06",
+  "2017-227": "psicopatologia-01",
+  "2017-232": "psicopatologia-11",
+  "2017-234": "psicopatologia-19",
+  "2021-048": "psicopatologia-02",
+  "2021-050": "psicopatologia-08",
+  "2021-058": "psicopatologia-19",
+  "2021-065": "psicopatologia-10",
+  "2021-066": "psicopatologia-02",
+  "2021-068": "psicopatologia-02",
+  "2021-075": "psicopatologia-06",
+  "2021-078": "psicopatologia-18",
+  "2021-080": "psicopatologia-17",
+  "2021-088": "psicopatologia-04",
+  "2021-089": "psicopatologia-09",
+  "2021-096": "psicopatologia-13",
+  "2021-172": "psicopatologia-11",
+  "2021-180": "psicopatologia-18",
+  "2022-083": "psicopatologia-13",
+  "2022-085": "psicopatologia-12",
+  "2022-086": "psicopatologia-01",
+  "2022-091": "psicopatologia-10",
+  "2022-092": "psicopatologia-02",
+  "2022-094": "psicopatologia-08",
+  "2022-095": "psicopatologia-04",
+  "2022-096": "psicopatologia-12",
+  "2022-104": "psicopatologia-01",
+  "2022-108": "psicopatologia-17",
+  "2022-111": "psicopatologia-15",
+  "2022-112": "psicopatologia-21",
+  "2022-113": "psicopatologia-15",
+  "2022-114": "psicopatologia-14",
+  "2022-115": "psicopatologia-20",
+  "2022-116": "psicopatologia-14",
+  "2022-117": "psicopatologia-17",
+  "2022-118": "psicopatologia-19",
+  "2022-119": "psicopatologia-19",
+  "2022-120": "psicopatologia-19",
+  "2022-122": "psicopatologia-21",
+  "2022-123": "psicopatologia-18",
+  "2022-124": "psicopatologia-21",
+  "2022-125": "psicopatologia-15",
+  "2022-126": "psicopatologia-14",
+  "2023-024": "psicopatologia-11",
+  "2023-031": "psicopatologia-06",
+  "2023-032": "psicopatologia-05",
+  "2023-034": "psicopatologia-07",
+  "2023-037": "psicopatologia-17",
+  "2023-041": "psicopatologia-16",
+  "2023-042": "psicopatologia-07",
+  "2023-046": "psicopatologia-16",
+  "2023-063": "psicopatologia-13",
+  "2023-064": "psicopatologia-13",
+  "2023-066": "psicopatologia-16",
+  "2023-067": "psicopatologia-19",
+  "2023-069": "psicopatologia-13",
+  "2023-070": "psicopatologia-06",
+  "2023-071": "psicopatologia-11",
+  "2023-072": "psicopatologia-13",
+  "2023-073": "psicopatologia-14",
+  "2023-074": "psicopatologia-14",
+  "2023-076": "psicopatologia-14",
+  "2023-077": "psicopatologia-05",
+  "2023-164": "psicopatologia-19",
+  "2023-185": "psicopatologia-07",
+  "2024-064": "psicopatologia-12",
+  "2024-072": "psicopatologia-07",
+  "2024-073": "psicopatologia-07",
+  "2024-075": "psicopatologia-10",
+  "2024-076": "psicopatologia-07",
+  "2024-082": "psicopatologia-15",
+  "2024-083": "psicopatologia-17",
+  "2024-086": "psicopatologia-04",
+  "2024-089": "psicopatologia-04",
+  "2024-091": "psicopatologia-01",
+  "2024-092": "psicopatologia-07",
+  "2024-093": "psicopatologia-01",
+  "2024-135": "psicopatologia-09",
+  "2024-136": "psicopatologia-09",
+  "2024-137": "psicopatologia-09",
+  "2024-138": "psicopatologia-13",
+  "2024-139": "psicopatologia-08",
+  "2024-142": "psicopatologia-19",
+  "2024-143": "psicopatologia-19",
+  "2024-145": "psicopatologia-19",
+  "2024-149": "psicopatologia-20",
+  "2024-151": "psicopatologia-05",
+  "2024-153": "psicopatologia-17",
+  "2024-158": "psicopatologia-05",
+  "2024-160": "psicopatologia-06",
+  "2024-161": "psicopatologia-06",
+  "2024-201": "psicopatologia-14",
+  "2024-202": "psicopatologia-20",
+  "2024-207": "psicopatologia-02",
+  "2025-080": "psicopatologia-16",
+  "2025-101": "psicopatologia-11",
+  "2025-125": "psicopatologia-01",
+  "2025-127": "psicopatologia-12",
+  "2025-130": "psicopatologia-01",
+  "2025-131": "psicopatologia-01",
+  "2025-132": "psicopatologia-18",
+  "2025-133": "psicopatologia-05",
+  "2025-140": "psicopatologia-03",
+  "2025-141": "psicopatologia-04",
+  "2025-142": "psicopatologia-06",
+  "2025-143": "psicopatologia-06",
+  "2025-148": "psicopatologia-10",
+  "2025-150": "psicopatologia-01",
+  "2025-152": "psicopatologia-01",
+  "2025-156": "psicopatologia-07",
+  "2025-172": "psicopatologia-15",
+  "2025-178": "psicopatologia-12",
+  "2025-196": "psicopatologia-20",
+  "2025-207": "psicopatologia-09",
+  "2026-055": "psicopatologia-18",
+  "2026-080": "psicopatologia-06",
+  "2026-081": "psicopatologia-06",
+  "2026-083": "psicopatologia-13",
+  "2026-084": "psicopatologia-13",
+  "2026-096": "psicopatologia-14",
+  "2026-103": "psicopatologia-19",
+  "2026-107": "psicopatologia-11",
+  "2026-108": "psicopatologia-11",
+  "2026-122": "psicopatologia-20",
+  "2026-123": "psicopatologia-20",
+  "2026-128": "psicopatologia-18",
+  "2026-129": "psicopatologia-13",
+  "2026-130": "psicopatologia-06",
+  "2026-140": "psicopatologia-15",
+  "2026-142": "psicopatologia-15",
+  "2026-147": "psicopatologia-20",
+  "2026-149": "psicopatologia-20",
+  "2026-153": "psicopatologia-15",
+  "2026-165": "psicopatologia-12"
+ }
+}
