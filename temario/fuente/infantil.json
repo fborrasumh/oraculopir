@@ -1,0 +1,4001 @@
+{
+ "asig": "infantil",
+ "temas": [
+  {
+   "id": "infantil-01",
+   "nombre": "Evaluación en la infancia y la adolescencia",
+   "resumen": "Qué distingue evaluar a un menor de evaluar a un adulto, y para qué sirve cada prueba. Battelle ha caído dos veces.",
+   "hechos": [
+    {
+     "texto": "La evaluación infantil usa sobre todo la observación, subraya la conducta manifiesta y busca sus determinantes externos.",
+     "preguntas": [
+      "2014-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Puede haber mucha distancia entre el motivo de consulta y el problema real.",
+     "preguntas": [
+      "2013-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los padres suelen sobrestimar los problemas exteriorizados.",
+     "preguntas": [
+      "2013-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los informantes coinciden más en los problemas de conducta.",
+     "preguntas": [
+      "2014-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los inventarios dan puntuaciones estandarizadas y abaratan la evaluación.",
+     "preguntas": [
+      "2014-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para evaluar el desarrollo social cuentan la conducta que se evalúa, el nivel de desarrollo y si se manifiesta solo o en grupo.",
+     "preguntas": [
+      "2014-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según Garber, la perspectiva evolutiva estima el funcionamiento en las tareas propias de la edad.",
+     "preguntas": [
+      "2013-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El inventario de desarrollo Battelle se aplica desde el nacimiento hasta los 8 años.",
+     "preguntas": [
+      "2015-062",
+      "2024-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A los 18 meses de edad corregida, un prematuro se evalúa con las escalas Bayley-III.",
+     "preguntas": [
+      "2026-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La escala Vineland (VABS-3) valora el funcionamiento adaptativo.",
+     "preguntas": [
+      "2026-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La escala CRFS evalúa el funcionamiento reflexivo: comprender e integrar los estados mentales propios y ajenos.",
+     "preguntas": [
+      "2026-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Achenbach clasifica la psicopatología infantil en síndromes internalizados y externalizados.",
+     "preguntas": [
+      "2016-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Discutir, pelearse, destruir cosas y desobedecer forman el síndrome empírico de comportamiento agresivo de Achenbach.",
+     "preguntas": [
+      "2009-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las estructuras rítmicas de Stambak no incluyen reproducir estructuras espaciales dictadas.",
+     "preguntas": [
+      "2022-074"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fuentes de información",
+     "puntos": [
+      "Hay que combinar varios informantes: el menor, la familia y la escuela.",
+      "El menor informa mejor de lo interno; los adultos, de la conducta visible."
+     ]
+    },
+    {
+     "titulo": "Instrumentos frecuentes",
+     "puntos": [
+      "Sistema ASEBA de Achenbach: CBCL para padres, TRF para profesores y YSR para el menor.",
+      "BASC: autoinforme, padres y tutores.",
+      "Bayley: de 1 a 42 meses, en su tercera edición."
+     ]
+    },
+    {
+     "titulo": "Los dos grandes grupos",
+     "puntos": [
+      "Internalizados: ansiedad, depresión, retraimiento y quejas somáticas.",
+      "Externalizados: agresión y conducta de romper normas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué edades cubre el inventario Battelle?",
+     "r": "De 0 a 8 años"
+    },
+    {
+     "p": "Dos grandes categorías de Achenbach",
+     "r": "Internalizados y externalizados"
+    },
+    {
+     "p": "¿Qué mide la escala Vineland?",
+     "r": "El funcionamiento adaptativo"
+    },
+    {
+     "p": "¿En qué problemas coinciden más los informantes?",
+     "r": "En los de conducta"
+    },
+    {
+     "p": "¿Qué sesgo tienen los padres al valorar a sus hijos?",
+     "r": "Sobrestiman los problemas exteriorizados"
+    },
+    {
+     "p": "Prueba para evaluar el desarrollo a los 18 meses",
+     "r": "Escalas Bayley-III"
+    }
+   ]
+  },
+  {
+   "id": "infantil-02",
+   "nombre": "TDAH: clínica y diagnóstico",
+   "resumen": "Síntomas, déficit de base y comorbilidad. El diagnóstico es clínico y hoy es compatible con el del autismo.",
+   "hechos": [
+    {
+     "texto": "El diagnóstico del TDAH es exclusivamente clínico.",
+     "preguntas": [
+      "2024-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El TDAH puede diagnosticarse junto con el trastorno del espectro autista.",
+     "preguntas": [
+      "2026-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los síntomas deben durar al menos 6 meses.",
+     "preguntas": [
+      "2010-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los síntomas deben aparecer en dos o más ambientes.",
+     "preguntas": [
+      "2011-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DSM distingue inatención, hiperactividad e impulsividad.",
+     "preguntas": [
+      "2012-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Interrumpir a los demás es un síntoma de impulsividad.",
+     "preguntas": [
+      "2009-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Que cueste organizar tareas y actividades es un síntoma de inatención.",
+     "preguntas": [
+      "2015-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hiperactividad es muy enérgica, inoportuna y sin objetivo, y no se limita a una sola situación.",
+     "preguntas": [
+      "2009-074"
+     ],
+     "nota": "La opción correcta pide la excepción: es falso que el exceso de actividad «carezca de especificidad situacional», porque aparece más en situaciones sedentarias."
+    },
+    {
+     "texto": "La atención sostenida es la función atencional más alterada.",
+     "preguntas": [
+      "2013-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los fallos de atención se notan más en tareas complejas, rutinarias y de vigilancia.",
+     "preguntas": [
+      "2014-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al niño con TDAH le cuesta inhibir las respuestas prepotentes.",
+     "preguntas": [
+      "2017-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para Barkley, el déficit de fondo es de autorregulación, con dificultad para la conducta gobernada por reglas.",
+     "preguntas": [
+      "2017-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El TDAH se relaciona estrechamente con el fracaso escolar.",
+     "preguntas": [
+      "2010-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno negativista desafiante es una comorbilidad frecuente del TDAH.",
+     "preguntas": [
+      "2012-089"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Criterios actuales",
+     "puntos": [
+      "Varios síntomas deben estar presentes antes de los 12 años.",
+      "Se piden 6 síntomas de un bloque; 5 a partir de los 17 años.",
+      "Presentaciones: combinada, con predominio de inatención y con predominio hiperactivo-impulsivo."
+     ]
+    },
+    {
+     "titulo": "Modelo de Barkley",
+     "puntos": [
+      "El fallo primario es la inhibición conductual.",
+      "De él dependen la memoria de trabajo, el autocontrol emocional, el habla interna y la reconstitución."
+     ]
+    },
+    {
+     "titulo": "Cambios que conviene recordar",
+     "puntos": [
+      "El DSM-IV pedía el inicio antes de los 7 años y excluía el diagnóstico conjunto con autismo.",
+      "El DSM-5 sitúa el TDAH en los trastornos del neurodesarrollo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se diagnostica el TDAH?",
+     "r": "Solo por la clínica"
+    },
+    {
+     "p": "Atención más alterada en el TDAH",
+     "r": "La atención sostenida"
+    },
+    {
+     "p": "Duración mínima de los síntomas del TDAH",
+     "r": "6 meses"
+    },
+    {
+     "p": "¿En cuántos ambientes deben darse los síntomas?",
+     "r": "En dos o más"
+    },
+    {
+     "p": "¿Se pueden diagnosticar a la vez TDAH y autismo?",
+     "r": "Sí"
+    },
+    {
+     "p": "Edad antes de la cual deben aparecer síntomas de TDAH (DSM-5)",
+     "r": "12 años"
+    },
+    {
+     "p": "Interrumpir a los demás, ¿qué tipo de síntoma es?",
+     "r": "Impulsividad"
+    }
+   ]
+  },
+  {
+   "id": "infantil-03",
+   "nombre": "TDAH: tratamiento",
+   "resumen": "Combinar escuela, familia y niño. En preescolar, primero los padres.",
+   "hechos": [
+    {
+     "texto": "En un niño de 5 años se recomienda el tratamiento conductual con pautas para los padres o cuidadores.",
+     "preguntas": [
+      "2026-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El entrenamiento conductual de padres en preescolares es un tratamiento bien establecido (nivel 1).",
+     "preguntas": [
+      "2024-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tratamiento combinado, farmacológico y psicológico, es el de mayor evidencia.",
+     "preguntas": [
+      "2013-210",
+      "2015-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tratamiento psicológico combina técnicas conductuales y cognitivas con el niño, los padres y los profesores.",
+     "preguntas": [
+      "2011-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eficacia depende de un protocolo individualizado, intensivo, sistemático y prolongado.",
+     "preguntas": [
+      "2011-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se enseña a los padres refuerzo positivo y sobrecorrección.",
+     "preguntas": [
+      "2013-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sobrecorrección consiste en restituir los efectos de la conducta.",
+     "preguntas": [
+      "2016-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La impulsividad es el síntoma más resistente al tratamiento.",
+     "preguntas": [
+      "2013-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El neurofeedback entrena la actividad eléctrica cerebral.",
+     "preguntas": [
+      "2016-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La guía NICE de 2018 recomienda el metilfenidato como primera línea farmacológica desde los 5 años.",
+     "preguntas": [
+      "2022-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipótesis de la sobreactivación sostiene que los estimulantes suben la activación cerebral y bajan la actividad.",
+     "preguntas": [
+      "2012-088"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Por edades",
+     "puntos": [
+      "Menos de 5 años: programa grupal para padres. El fármaco se reserva para especialistas.",
+      "Desde los 5 años: psicoeducación, cambios en el entorno y, si persiste el deterioro, medicación.",
+      "Adolescentes que siguen con problemas pese al fármaco: terapia cognitivo-conductual."
+     ]
+    },
+    {
+     "titulo": "Escuela",
+     "puntos": [
+      "Economía de fichas, sentarlo cerca del profesor y dividir las tareas.",
+      "La tarjeta diaria comunica la escuela con la familia."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía NICE NG87 mantiene como primera línea en menores de 5 años un programa grupal de entrenamiento de padres.",
+     "fuente": "NICE NG87 · Fundamento de las recomendaciones",
+     "url": "https://nice.org.uk/guidance/ng87/chapter/Rationale-and-impact",
+     "anio": 2019
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Primer tratamiento del TDAH en un niño de 5 años según el PIR 2026",
+     "r": "Conductual, con pautas para los padres"
+    },
+    {
+     "p": "Síntoma del TDAH más resistente",
+     "r": "La impulsividad"
+    },
+    {
+     "p": "Tratamiento combinado del TDAH",
+     "r": "Fármaco más intervención psicosocial"
+    },
+    {
+     "p": "¿Qué entrena el neurofeedback?",
+     "r": "La actividad eléctrica cerebral"
+    },
+    {
+     "p": "Fármaco de primera línea en el TDAH según la NICE",
+     "r": "El metilfenidato"
+    }
+   ]
+  },
+  {
+   "id": "infantil-04",
+   "nombre": "Autismo: clínica, teorías y detección",
+   "resumen": "El tema con más preguntas recientes sobre criterios. Hay que saber señales de alerta, niveles de gravedad y teorías cognitivas.",
+   "hechos": [
+    {
+     "texto": "Lorna Wing propuso la tríada autista y la idea de espectro.",
+     "preguntas": [
+      "2021-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El autista intenta preservar la invariabilidad del medio.",
+     "preguntas": [
+      "2012-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para la teoría cognitiva, el déficit central es la falta de metarrepresentación.",
+     "preguntas": [
+      "2009-058",
+      "2010-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Leslie y Frith: la carencia metarrepresentacional impide el juego simulado.",
+     "preguntas": [
+      "2011-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipótesis cognitivo-afectiva suma un fallo en reconocer estados mentales y otro en la empatía.",
+     "preguntas": [
+      "2010-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Son alertas entre los 12 y los 18 meses la falta de atención conjunta y la pérdida de habilidades comunicativas.",
+     "preguntas": [
+      "2024-188",
+      "2025-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No señalar para compartir interés a los 18 meses es una alerta de autismo.",
+     "preguntas": [
+      "2022-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el lenguaje autista son típicas la ecolalia y la inversión pronominal, pero no la coprolalia.",
+     "preguntas": [
+      "2026-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dificultad fonológica persistente no es característica del autismo.",
+     "preguntas": [
+      "2016-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El grado 1 del DSM-5 describe problemas importantes si no hay ayuda in situ, con dificultad para iniciar interacciones.",
+     "preguntas": [
+      "2024-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tres niveles de gravedad son del DSM-5; la CIE-11 no los usa.",
+     "preguntas": [
+      "2023-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para diagnosticar a la vez autismo y discapacidad intelectual, la comunicación social debe estar por debajo del nivel general de desarrollo.",
+     "preguntas": [
+      "2024-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las rabietas del autismo responden a cambios inesperados; las del TDAH, a la impulsividad.",
+     "preguntas": [
+      "2022-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno de conducta disruptiva no pertenece a los trastornos del neurodesarrollo de la CIE-11.",
+     "preguntas": [
+      "2023-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El lenguaje era lo que mejor separaba el autismo del síndrome de Asperger.",
+     "preguntas": [
+      "2011-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el síndrome de Asperger hay un retraso significativo del desarrollo social.",
+     "preguntas": [
+      "2011-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Rett se diagnostica casi solo en mujeres.",
+     "preguntas": [
+      "2012-087",
+      "2013-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno desintegrativo infantil aparece tras al menos dos años de desarrollo aparentemente normal.",
+     "preguntas": [
+      "2015-161"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Criterios del DSM-5",
+     "puntos": [
+      "Criterio A: déficits persistentes en comunicación e interacción social.",
+      "Criterio B: patrones restringidos y repetitivos, incluida la reactividad sensorial.",
+      "El DSM-5 unió autismo, Asperger y trastorno desintegrativo en un solo espectro."
+     ]
+    },
+    {
+     "titulo": "Grados del DSM-5",
+     "puntos": [
+      "Grado 1, necesita ayuda; grado 2, ayuda notable; grado 3, ayuda muy notable."
+     ]
+    },
+    {
+     "titulo": "Teorías",
+     "puntos": [
+      "Teoría de la mente: Baron-Cohen, Leslie y Frith.",
+      "Coherencia central débil: Frith.",
+      "Disfunción ejecutiva: rigidez y perseveración.",
+      "Hobson defiende un origen afectivo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Quién acuñó la idea de espectro autista?",
+     "r": "Lorna Wing"
+    },
+    {
+     "p": "Déficit cognitivo central del autismo según la teoría cognitiva",
+     "r": "La metarrepresentación"
+    },
+    {
+     "p": "Dos alertas de autismo entre 12 y 18 meses",
+     "r": "Falta de atención conjunta y pérdida de habilidades comunicativas"
+    },
+    {
+     "p": "¿Qué manual usa tres niveles de gravedad para el autismo?",
+     "r": "El DSM-5"
+    },
+    {
+     "p": "¿Es típica del autismo la coprolalia?",
+     "r": "No"
+    },
+    {
+     "p": "Trastorno del desarrollo casi exclusivo de mujeres",
+     "r": "Síndrome de Rett"
+    },
+    {
+     "p": "¿Qué desencadena las rabietas en el autismo?",
+     "r": "Los cambios inesperados"
+    }
+   ]
+  },
+  {
+   "id": "infantil-05",
+   "nombre": "Autismo: intervención",
+   "resumen": "La base es el análisis de conducta. Los exámenes recientes piden nombres de programas: Denver, Hanen y conductas pivotales.",
+   "hechos": [
+    {
+     "texto": "Los procedimientos basados en el análisis aplicado de la conducta son los de mayor apoyo.",
+     "preguntas": [
+      "2011-154",
+      "2013-211",
+      "2014-097",
+      "2016-089",
+      "2017-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La intervención naturalista conductual en desarrollo tiene el grado de recomendación A.",
+     "preguntas": [
+      "2024-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo Denver es eficaz, con un nivel de evidencia de al menos 1+.",
+     "preguntas": [
+      "2024-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El entrenamiento en conductas pivotales busca motivación, conducta autodirigida e iniciación social.",
+     "preguntas": [
+      "2024-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método Hanen entrena a los padres para que sean los agentes de cambio.",
+     "preguntas": [
+      "2025-200",
+      "2026-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La agresividad en el aula se aborda con intervenciones basadas en antecedentes.",
+     "preguntas": [
+      "2025-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se interviene de forma personalizada, en contextos estructurados y con aprendizaje sin errores.",
+     "preguntas": [
+      "2015-208"
+     ],
+     "nota": "La opción incorrecta del examen era intervenir en un marco grupal como pauta general."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Programas",
+     "puntos": [
+      "Denver (ESDM): atención temprana, desde los 12 meses, con juego y análisis de conducta.",
+      "TEACCH: estructura visual del entorno.",
+      "PECS: comunicación por intercambio de imágenes.",
+      "Conductas pivotales: Koegel."
+     ]
+    },
+    {
+     "titulo": "Principios",
+     "puntos": [
+      "Empezar pronto, con intensidad y con la familia.",
+      "Ningún fármaco trata los síntomas nucleares; algunos reducen la irritabilidad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Enfoque con más apoyo en el autismo",
+     "r": "El análisis aplicado de la conducta"
+    },
+    {
+     "p": "Programa que entrena a los padres como agentes de cambio",
+     "r": "El método Hanen"
+    },
+    {
+     "p": "¿Qué busca el entrenamiento en conductas pivotales?",
+     "r": "Motivación, conducta autodirigida e iniciación social"
+    },
+    {
+     "p": "Modelo de autismo con evidencia 1+",
+     "r": "El modelo Denver"
+    },
+    {
+     "p": "¿Qué se usa ante la heteroagresividad en el aula?",
+     "r": "Intervención basada en antecedentes"
+    }
+   ]
+  },
+  {
+   "id": "infantil-06",
+   "nombre": "Discapacidad intelectual",
+   "resumen": "Grados, criterios y causas. Desde el DSM-5 manda el funcionamiento adaptativo, no el cociente intelectual.",
+   "hechos": [
+    {
+     "texto": "El DSM-5 no exige siempre un cociente intelectual de 70 o menos: valora el funcionamiento intelectual y el adaptativo.",
+     "preguntas": [
+      "2024-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Afecta aproximadamente al 1 % de la población.",
+     "preguntas": [
+      "2021-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con un cociente intelectual de 33, el grado es grave (DSM-IV y CIE-10).",
+     "preguntas": [
+      "2011-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con un cociente intelectual de 36, el grado es moderado.",
+     "preguntas": [
+      "2014-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el grado profundo, la persona comprende muy poco la comunicación simbólica y depende de otros para todo.",
+     "preguntas": [
+      "2023-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los factores orgánicos pesan más en los grados graves.",
+     "preguntas": [
+      "2016-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En torno al 50 % de los casos no se identifica la causa.",
+     "preguntas": [
+      "2026-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La AAMR propone factores biomédicos, sociales, comportamentales y educativos.",
+     "preguntas": [
+      "2011-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El enfoque más adecuado es funcional, de orientación cognitivo-conductual.",
+     "preguntas": [
+      "2024-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No hay evidencia de calidad alta para las terapias de tercera generación en la discapacidad intelectual.",
+     "preguntas": [
+      "2023-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El lenguaje en el síndrome de Down sigue un patrón retrasado.",
+     "preguntas": [
+      "2009-067",
+      "2010-057"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Grados por cociente intelectual (DSM-IV)",
+     "puntos": [
+      "Leve: de 50-55 a 70. Moderado: de 35-40 a 50-55.",
+      "Grave: de 20-25 a 35-40. Profundo: menos de 20-25."
+     ]
+    },
+    {
+     "titulo": "Criterios del DSM-5",
+     "puntos": [
+      "Déficit intelectual, déficit adaptativo e inicio en el período de desarrollo.",
+      "Los dominios adaptativos son conceptual, social y práctico.",
+      "La gravedad se fija por el funcionamiento adaptativo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué determina la gravedad de la discapacidad intelectual en el DSM-5?",
+     "r": "El funcionamiento adaptativo"
+    },
+    {
+     "p": "Prevalencia de la discapacidad intelectual",
+     "r": "En torno al 1 %"
+    },
+    {
+     "p": "Grado con cociente intelectual de 33",
+     "r": "Grave"
+    },
+    {
+     "p": "¿En qué porcentaje no se identifica la causa?",
+     "r": "Aproximadamente en el 50 %"
+    },
+    {
+     "p": "Los tres dominios adaptativos",
+     "r": "Conceptual, social y práctico"
+    },
+    {
+     "p": "Patrón del lenguaje en el síndrome de Down",
+     "r": "Retrasado"
+    }
+   ]
+  },
+  {
+   "id": "infantil-07",
+   "nombre": "Trastornos del lenguaje, el habla y la comunicación",
+   "resumen": "Disfasia, disfemia, trastorno pragmático y tratamiento del lenguaje.",
+   "hechos": [
+    {
+     "texto": "El trastorno de la comunicación social es una dificultad persistente en el uso social de la comunicación: un déficit pragmático.",
+     "preguntas": [
+      "2021-043",
+      "2024-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Puede acompañarse de problemas de conducta y de trastornos del aprendizaje.",
+     "preguntas": [
+      "2026-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la disfasia evolutiva suele fallar la secuenciación temporal auditiva.",
+     "preguntas": [
+      "2010-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los efectos de la disfasia evolutiva suelen continuar en la adolescencia y la edad adulta.",
+     "preguntas": [
+      "2026-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si una lesión cerebral daña un lenguaje que era normal, se trata de una disfasia infantil adquirida.",
+     "preguntas": [
+      "2011-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un niño de tres años que comprende pero no habla, sin otros déficits, presenta un retraso simple del habla.",
+     "preguntas": [
+      "2012-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disfemia clónica repite fonemas o sílabas por pequeños espasmos.",
+     "preguntas": [
+      "2009-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los bloqueos de la tartamudez son más frecuentes con los fonemas oclusivos.",
+     "preguntas": [
+      "2013-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los sonidos líquidos, fricativos y africados se adquieren más tarde.",
+     "preguntas": [
+      "2014-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El recast devuelve al niño su enunciado ampliado, como nuevo modelo.",
+     "preguntas": [
+      "2024-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelado, el moldeamiento y el reforzamiento son propios de los enfoques centrados en el terapeuta, no en el niño.",
+     "preguntas": [
+      "2023-147"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Disfemia",
+     "puntos": [
+      "Clónica: repeticiones. Tónica: bloqueos con tensión. Mixta: ambas.",
+      "Suele empezar entre los 2 y los 5 años y a menudo remite."
+     ]
+    },
+    {
+     "titulo": "Diferenciar",
+     "puntos": [
+      "Trastorno pragmático: sin conductas restringidas ni repetitivas. Si las hay, se piensa en autismo.",
+      "Trastorno del lenguaje: falla la comprensión o la producción sin causa sensorial ni intelectual."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué falla en el trastorno de la comunicación social?",
+     "r": "La pragmática del lenguaje"
+    },
+    {
+     "p": "Tartamudez con repetición de sílabas",
+     "r": "Disfemia clónica"
+    },
+    {
+     "p": "Déficit cognitivo típico de la disfasia evolutiva",
+     "r": "La secuenciación temporal auditiva"
+    },
+    {
+     "p": "¿Qué es un recast?",
+     "r": "Reformular el enunciado del niño ampliándolo"
+    },
+    {
+     "p": "¿Qué distingue el trastorno pragmático del autismo?",
+     "r": "No hay conductas restringidas ni repetitivas"
+    }
+   ]
+  },
+  {
+   "id": "infantil-08",
+   "nombre": "Dislexia y dificultades de aprendizaje",
+   "resumen": "Rutas de lectura y tareas que evalúan cada proceso.",
+   "hechos": [
+    {
+     "texto": "En la dislexia superficial falla la vía léxica: se leen mejor las palabras regulares que las irregulares.",
+     "preguntas": [
+      "2009-061",
+      "2016-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dislexia perceptivo-visual confunde letras o números de grafía similar y escribe en espejo.",
+     "preguntas": [
+      "2011-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno específico del aprendizaje se especifica en lectura, expresión escrita o matemáticas, no en expresión oral.",
+     "preguntas": [
+      "2023-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La asociación grafía-sonido evalúa los procesos perceptivos de la lectura.",
+     "preguntas": [
+      "2013-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Completar «la niña ___ sienta» evalúa los procesos morfosintácticos de la escritura.",
+     "preguntas": [
+      "2013-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Recuperar palabras evalúa los procesos léxicos de la escritura.",
+     "preguntas": [
+      "2017-036"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Las dos rutas",
+     "puntos": [
+      "Ruta léxica o visual: reconoce la palabra entera. Sirve para las irregulares.",
+      "Ruta fonológica: convierte grafemas en fonemas. Sirve para pseudopalabras."
+     ]
+    },
+    {
+     "titulo": "Tipos de dislexia",
+     "puntos": [
+      "Superficial: daño en la ruta léxica.",
+      "Fonológica: daño en la ruta fonológica; fallan las pseudopalabras.",
+      "Profunda: daño en ambas, con errores semánticos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Ruta dañada en la dislexia superficial",
+     "r": "La léxica"
+    },
+    {
+     "p": "¿Qué se lee mejor en la dislexia superficial?",
+     "r": "Las palabras regulares"
+    },
+    {
+     "p": "¿Qué se lee mal en la dislexia fonológica?",
+     "r": "Las pseudopalabras"
+    },
+    {
+     "p": "Áreas del trastorno específico del aprendizaje",
+     "r": "Lectura, expresión escrita y matemáticas"
+    },
+    {
+     "p": "Dislexia con escritura en espejo",
+     "r": "Perceptivo-visual"
+    }
+   ]
+  },
+  {
+   "id": "infantil-09",
+   "nombre": "Miedos evolutivos y fobias",
+   "resumen": "Qué miedo corresponde a cada edad y cómo se explican las fobias.",
+   "hechos": [
+    {
+     "texto": "Durante el primer año aparece el miedo a las alturas.",
+     "preguntas": [
+      "2012-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre 1 y 2 años y medio aparece el miedo a los animales pequeños.",
+     "preguntas": [
+      "2011-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la edad preescolar predomina el miedo a los seres imaginarios.",
+     "preguntas": [
+      "2009-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los miedos más intensos en los autoinformes son los del peligro y la muerte.",
+     "preguntas": [
+      "2012-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cinco dimensiones de miedos infantiles no incluyen los agorafóbicos.",
+     "preguntas": [
+      "2010-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fobia específica más habitual, según Strauss y Last, es la de la oscuridad.",
+     "preguntas": [
+      "2009-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fobias infantiles no se eliminan fácilmente.",
+     "preguntas": [
+      "2015-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto Napalkov se relaciona con la teoría de la incubación de Eysenck.",
+     "preguntas": [
+      "2014-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las pruebas de aproximación conductual acercan poco a poco al niño al estímulo y sirven para evaluar fobias.",
+     "preguntas": [
+      "2013-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fobia a la oscuridad, la prueba de aproximación más indicada es la de exposición pasiva.",
+     "preguntas": [
+      "2015-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la prueba de tolerancia, el estímulo se presenta sin gradación y con intensidad alta desde el principio.",
+     "preguntas": [
+      "2016-169"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Calendario de miedos",
+     "puntos": [
+      "Primer año: extraños, ruidos, pérdida de apoyo y alturas.",
+      "Preescolar: oscuridad, monstruos y separación.",
+      "De 6 a 12 años: daño físico, escuela y médicos.",
+      "Adolescencia: valoración social y fracaso."
+     ]
+    },
+    {
+     "titulo": "Las cinco dimensiones de Ollendick",
+     "puntos": [
+      "Fracaso y crítica; lo desconocido; daños menores y animales pequeños; peligro y muerte; miedos médicos."
+     ]
+    },
+    {
+     "titulo": "Incubación",
+     "puntos": [
+      "El miedo crece con exposiciones breves al estímulo sin el daño."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Miedo típico del preescolar",
+     "r": "A seres imaginarios"
+    },
+    {
+     "p": "Miedo que surge en el primer año",
+     "r": "A las alturas"
+    },
+    {
+     "p": "Dimensión que no está entre los cinco grandes miedos infantiles",
+     "r": "La agorafóbica"
+    },
+    {
+     "p": "¿Con qué teoría se relaciona el efecto Napalkov?",
+     "r": "La incubación de Eysenck"
+    },
+    {
+     "p": "Miedos más intensos en los cuestionarios",
+     "r": "Peligro y muerte"
+    },
+    {
+     "p": "Prueba de aproximación indicada en la fobia a la oscuridad",
+     "r": "La de exposición pasiva"
+    }
+   ]
+  },
+  {
+   "id": "infantil-10",
+   "nombre": "Tratamiento de las fobias infantiles",
+   "resumen": "Todo lo bien establecido comparte la exposición gradual en vivo. Se repiten las imágenes emotivas y las escenificaciones emotivas.",
+   "hechos": [
+    {
+     "texto": "El denominador común de los tratamientos eficaces es la relación gradual en vivo con el estímulo fóbico.",
+     "preguntas": [
+      "2011-164",
+      "2015-215",
+      "2017-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelado participante es la modalidad de modelado más eficaz y está bien establecido.",
+     "preguntas": [
+      "2013-209",
+      "2014-098",
+      "2016-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La práctica reforzada es un tratamiento bien establecido.",
+     "preguntas": [
+      "2015-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las imágenes emotivas, de Lazarus y Abramovitz, inhiben la ansiedad con una historia que despierta otras emociones.",
+     "preguntas": [
+      "2010-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Son una variante de la desensibilización sistemática para niños pequeños, no un programa multicomponente.",
+     "preguntas": [
+      "2014-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la imaginación emotiva, el terapeuta averigua los héroes favoritos del niño.",
+     "preguntas": [
+      "2012-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las escenificaciones emotivas son un programa multicomponente de exposición para las fobias específicas.",
+     "preguntas": [
+      "2017-204",
+      "2022-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las escenificaciones emotivas no usan relajación muscular.",
+     "preguntas": [
+      "2023-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelado simbólico, la práctica reforzada y las imágenes emotivas se usan en la fobia a la oscuridad.",
+     "preguntas": [
+      "2009-116",
+      "2010-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de la risa no figura entre las técnicas eficaces en la fobia a la oscuridad.",
+     "preguntas": [
+      "2009-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Leer historias en las que un modelo vence el miedo a la oscuridad es modelado simbólico.",
+     "preguntas": [
+      "2009-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelado simbólico reduce, por ejemplo, la ansiedad ante una operación mediante un vídeo.",
+     "preguntas": [
+      "2012-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exposición virtual a animales puede ahorrar tiempo y dinero.",
+     "preguntas": [
+      "2010-175"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diferenciar las dos técnicas emotivas",
+     "puntos": [
+      "Imágenes emotivas: exposición en imaginación, con una historia y un héroe.",
+      "Escenificaciones emotivas: exposición en vivo mediante juego, con modelado y fichas. Méndez las diseñó para menores de unos 9 años."
+     ]
+    },
+    {
+     "titulo": "Tipos de modelado",
+     "puntos": [
+      "Simbólico: vídeo, cuento o película.",
+      "Participante: el terapeuta muestra la conducta, guía al niño y después la hace él solo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Elemento común de los tratamientos eficaces para las fobias infantiles",
+     "r": "La exposición gradual en vivo"
+    },
+    {
+     "p": "Modelado más eficaz",
+     "r": "El participante"
+    },
+    {
+     "p": "¿De qué técnica son variante las imágenes emotivas?",
+     "r": "De la desensibilización sistemática"
+    },
+    {
+     "p": "Técnica emotiva que se hace en vivo y jugando",
+     "r": "Las escenificaciones emotivas"
+    },
+    {
+     "p": "¿Usan relajación muscular las escenificaciones emotivas?",
+     "r": "No"
+    },
+    {
+     "p": "Modelado mediante un cuento o un vídeo",
+     "r": "Simbólico"
+    }
+   ]
+  },
+  {
+   "id": "infantil-11",
+   "nombre": "Ansiedad de separación, pánico, ansiedad social y mutismo",
+   "resumen": "Rasgos propios en la infancia y comorbilidades que se repiten.",
+   "hechos": [
+    {
+     "texto": "En adultos, la ansiedad por separación debe durar al menos 6 meses.",
+     "preguntas": [
+      "2022-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ansiedad por separación infantil se ha asociado al trastorno de pánico en el adulto.",
+     "preguntas": [
+      "2010-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ansiedad por separación es comórbida sobre todo con la fobia específica.",
+     "preguntas": [
+      "2010-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El problema más asociado a la ansiedad por separación es el rechazo escolar.",
+     "preguntas": [
+      "2011-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rechazo escolar se diagnostica como fobia específica cuando se teme un aspecto concreto de la escuela.",
+     "preguntas": [
+      "2016-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sensibilidad a la ansiedad es el miedo a los propios síntomas de ansiedad; se mide con la escala CASI.",
+     "preguntas": [
+      "2009-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es la principal variable que aumenta el temor a las sensaciones corporales y al pánico.",
+     "preguntas": [
+      "2011-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los síntomas cognitivos del pánico son más frecuentes en los adultos que en los niños.",
+     "preguntas": [
+      "2009-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el pánico hay afecto negativo alto y activación fisiológica alta.",
+     "preguntas": [
+      "2012-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fobia social es la de inicio más tardío.",
+     "preguntas": [
+      "2009-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lo más temido en la fobia social es hablar en público o en situaciones formales.",
+     "preguntas": [
+      "2011-032",
+      "2012-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fobia social generalizada afecta más al funcionamiento que la específica.",
+     "preguntas": [
+      "2017-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mutismo selectivo es el fracaso constante para hablar en situaciones sociales concretas.",
+     "preguntas": [
+      "2023-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mutismo selectivo está en los trastornos de ansiedad del DSM-5, no en los del neurodesarrollo.",
+     "preguntas": [
+      "2024-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mutismo selectivo suele empezar antes de los cinco años.",
+     "preguntas": [
+      "2017-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El refuerzo negativo mantiene el mutismo selectivo.",
+     "preguntas": [
+      "2016-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el mutismo selectivo funcionan el manejo de contingencias y el desvanecimiento estimular.",
+     "preguntas": [
+      "2011-158",
+      "2014-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estudios sobre tratamiento del mutismo son sobre todo de caso único.",
+     "preguntas": [
+      "2024-183"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Duraciones del DSM-5",
+     "puntos": [
+      "Ansiedad por separación: 4 semanas en menores y 6 meses en adultos.",
+      "Mutismo selectivo: 1 mes, sin contar el primero de escuela.",
+      "Ansiedad social: 6 meses."
+     ]
+    },
+    {
+     "titulo": "Modelo tripartito",
+     "puntos": [
+      "Ansiedad y depresión comparten afecto negativo alto.",
+      "La depresión añade afecto positivo bajo; el pánico, activación fisiológica alta."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Duración de la ansiedad por separación en adultos",
+     "r": "6 meses"
+    },
+    {
+     "p": "¿Con qué trastorno adulto se asocia la ansiedad por separación infantil?",
+     "r": "Con el trastorno de pánico"
+    },
+    {
+     "p": "¿Qué mide la escala CASI?",
+     "r": "La sensibilidad a la ansiedad"
+    },
+    {
+     "p": "Grupo diagnóstico del mutismo selectivo en el DSM-5",
+     "r": "Trastornos de ansiedad"
+    },
+    {
+     "p": "¿Qué mantiene el mutismo selectivo?",
+     "r": "El refuerzo negativo"
+    },
+    {
+     "p": "Técnica típica del mutismo selectivo",
+     "r": "El desvanecimiento estimular"
+    },
+    {
+     "p": "Situación más temida en la fobia social",
+     "r": "Hablar en público"
+    }
+   ]
+  },
+  {
+   "id": "infantil-12",
+   "nombre": "Ansiedad generalizada y programas para la ansiedad",
+   "resumen": "Coping Cat y No Worries! son los nombres que más caen.",
+   "hechos": [
+    {
+     "texto": "Coping Cat, de Kendall, es un tratamiento muy estructurado para la ansiedad infantil.",
+     "preguntas": [
+      "2014-134",
+      "2021-038",
+      "2022-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Coping Cat, Coping Koala y Coping Bear se dirigen a la ansiedad generalizada.",
+     "preguntas": [
+      "2010-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No Worries! puede ofrecerse en grupo a un adolescente con ansiedad generalizada.",
+     "preguntas": [
+      "2026-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No Worries! no es una adaptación de la terapia metacognitiva de Wells.",
+     "preguntas": [
+      "2022-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cool Little Kids se dirige a niños con temperamento inhibido.",
+     "preguntas": [
+      "2026-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ansiedad generalizada pasa inadvertida porque el niño parece maduro, responsable y perfeccionista.",
+     "preguntas": [
+      "2022-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los adolescentes muestran más síntomas totales y más ansiedad y depresión que los niños.",
+     "preguntas": [
+      "2026-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la ansiedad generalizada, los mayores de 12 años tienen más probabilidad de fobia simple comórbida.",
+     "preguntas": [
+      "2011-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La intervención familiar de Barrett enseña a los padres a reconocer y manejar sus propias emociones.",
+     "preguntas": [
+      "2013-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que en la ansiedad social la intervención individual supere a la grupal.",
+     "preguntas": [
+      "2025-183"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Componentes de Coping Cat",
+     "puntos": [
+      "Reconocer las señales de ansiedad, cambiar los pensamientos, planificar el afrontamiento y reforzarse.",
+      "El plan se resume en las siglas FEAR (en español, «plan de cuatro pasos»).",
+      "La segunda mitad del programa es exposición."
+     ]
+    },
+    {
+     "titulo": "Elección",
+     "puntos": [
+      "La terapia cognitivo-conductual es el tratamiento de primera línea en la ansiedad infantil.",
+      "Implicar a los padres es más importante cuanto menor es el niño."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autor de Coping Cat",
+     "r": "Kendall"
+    },
+    {
+     "p": "¿Para qué problema se creó Coping Cat?",
+     "r": "La ansiedad infantil"
+    },
+    {
+     "p": "Programa preventivo para niños inhibidos",
+     "r": "Cool Little Kids"
+    },
+    {
+     "p": "Programa para la ansiedad generalizada del adolescente",
+     "r": "No Worries!"
+    },
+    {
+     "p": "¿Por qué se detecta mal la ansiedad generalizada infantil?",
+     "r": "El niño parece maduro y responsable"
+    }
+   ]
+  },
+  {
+   "id": "infantil-13",
+   "nombre": "Depresión infantojuvenil: clínica",
+   "resumen": "Irritabilidad, diferencias de sexo y transmisión familiar.",
+   "hechos": [
+    {
+     "texto": "La irritabilidad o el enfado pueden sustituir a la tristeza.",
+     "preguntas": [
+      "2026-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La irritabilidad y la conducta agresiva son más propias de la depresión infantil que de la adulta.",
+     "preguntas": [
+      "2012-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El episodio depresivo mayor infantil exige ánimo depresivo, irritable o anhedonia.",
+     "preguntas": [
+      "2010-089",
+      "2011-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con insomnio, ideación suicida, fatiga y poco apetito, falta la pérdida de interés para diagnosticar un episodio.",
+     "preguntas": [
+      "2012-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El criterio de peso se adapta a la infancia: cuenta no ganar el peso esperable.",
+     "preguntas": [
+      "2009-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la adolescencia, la depresión es más frecuente en las chicas.",
+     "preguntas": [
+      "2009-075",
+      "2016-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La concordancia entre informadores suele ser baja en la depresión infantil.",
+     "preguntas": [
+      "2026-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La depresión infantil se distingue de la ansiedad por el afecto positivo bajo, con afecto negativo alto en ambas.",
+     "preguntas": [
+      "2010-090",
+      "2011-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La depresión de los padres favorece la de los hijos a través de un apego inseguro.",
+     "preguntas": [
+      "2009-077",
+      "2011-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La depresión de los progenitores afecta a muchas áreas del funcionamiento del niño.",
+     "preguntas": [
+      "2016-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La teoría de la depresión enmascarada la ve como un trastorno latente con otras manifestaciones.",
+     "preguntas": [
+      "2013-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la teoría de Rehm, atender solo a las consecuencias inmediatas explica el pesimismo adolescente.",
+     "preguntas": [
+      "2014-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno de desregulación disruptiva del ánimo es difícil de distinguir de la conducta desafiante.",
+     "preguntas": [
+      "2025-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno bipolar es menos frecuente en la infancia que en la edad adulta.",
+     "preguntas": [
+      "2015-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipomanía también dura 4 días en niños y adolescentes.",
+     "preguntas": [
+      "2024-191"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Desregulación disruptiva del ánimo",
+     "puntos": [
+      "Es nueva en el DSM-5 y está en los trastornos depresivos.",
+      "Accesos de cólera tres o más veces por semana, con irritabilidad entre ellos.",
+      "Dura 12 meses; se diagnostica entre los 6 y los 18 años y empieza antes de los 10.",
+      "No se diagnostica junto al trastorno negativista desafiante."
+     ]
+    },
+    {
+     "titulo": "Prevalencia",
+     "puntos": [
+      "Antes de la pubertad, la frecuencia es parecida en ambos sexos.",
+      "Desde la adolescencia, es unas dos veces mayor en las chicas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Síntoma que puede sustituir a la tristeza en la infancia",
+     "r": "La irritabilidad"
+    },
+    {
+     "p": "Diferencia de sexo en la depresión adolescente",
+     "r": "Más frecuente en las chicas"
+    },
+    {
+     "p": "¿Qué separa la depresión de la ansiedad en el modelo tripartito?",
+     "r": "El afecto positivo bajo"
+    },
+    {
+     "p": "Vía de transmisión de la depresión de padres a hijos",
+     "r": "El apego inseguro"
+    },
+    {
+     "p": "Duración de la hipomanía en adolescentes",
+     "r": "4 días"
+    },
+    {
+     "p": "¿Dónde sitúa el DSM-5 la desregulación disruptiva del ánimo?",
+     "r": "En los trastornos depresivos"
+    }
+   ]
+  },
+  {
+   "id": "infantil-14",
+   "nombre": "Depresión infantojuvenil: tratamiento",
+   "resumen": "La evidencia es fuerte en adolescentes y débil en niños. Esa diferencia es la pregunta.",
+   "hechos": [
+    {
+     "texto": "No hay ningún tratamiento de nivel 1 o 2 para la depresión infantil; la terapia cognitivo-conductual está bien establecida en la adolescente.",
+     "preguntas": [
+      "2026-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia cognitivo-conductual y la interpersonal no tienen evidencia sólida antes de la pubertad.",
+     "preguntas": [
+      "2015-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia interpersonal también está bien establecida en la depresión adolescente.",
+     "preguntas": [
+      "2017-206"
+     ],
+     "nota": "En 2012 el PIR la daba todavía por «probablemente eficaz»."
+    },
+    {
+     "texto": "En 2012, la terapia interpersonal se consideraba probablemente eficaz en la depresión adolescente.",
+     "preguntas": [
+      "2012-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Exámenes antiguos daban la terapia de conducta o la cognitivo-conductual como lo mejor avalado en la depresión infantil.",
+     "preguntas": [
+      "2012-050",
+      "2016-090"
+     ],
+     "nota": "Superado: la revisión que recoge el PIR 2026 no encuentra tratamientos de nivel 1 o 2 para la depresión infantil."
+    },
+    {
+     "texto": "NICE 2019: entre 12 y 18 años, con depresión moderada o grave, terapia cognitivo-conductual individual al menos 3 meses.",
+     "preguntas": [
+      "2024-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "NICE 2019: en una niña de 8 años con depresión moderada, terapia interpersonal basada en la familia.",
+     "preguntas": [
+      "2025-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El programa PEAC de Méndez trata la depresión infantil: emoción, acción y cognición.",
+     "preguntas": [
+      "2009-117",
+      "2010-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El curso de Lewinsohn para adolescentes no incluye automodelado.",
+     "preguntas": [
+      "2015-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Verbalizar en voz alta los pensamientos y su alternativa para que el niño lo practique es modelado cognitivo.",
+     "preguntas": [
+      "2013-185"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "NICE por edad",
+     "puntos": [
+      "De 5 a 11 años: la evidencia es escasa. Se consideran las terapias con la familia o la cognitivo-conductual individual.",
+      "De 12 a 18 años, moderada o grave: terapia cognitivo-conductual individual.",
+      "La fluoxetina se puede sumar a la terapia en la depresión moderada o grave."
+     ]
+    },
+    {
+     "titulo": "Curso de Lewinsohn",
+     "puntos": [
+      "Incluye habilidades sociales, actividades agradables, relajación, control de pensamientos y resolución de conflictos."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía NICE NG134 reconoce que hay poca evidencia de tratamientos eficaces entre los 5 y los 11 años.",
+     "fuente": "NICE NG134 · Fundamento de las recomendaciones",
+     "url": "https://nice.org.uk/guidance/ng134/chapter/Rationale-and-impact",
+     "anio": 2019
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Terapias bien establecidas en la depresión adolescente",
+     "r": "Cognitivo-conductual e interpersonal"
+    },
+    {
+     "p": "¿Hay tratamientos de nivel 1 en la depresión infantil?",
+     "r": "No"
+    },
+    {
+     "p": "Programa de Méndez para la depresión infantil",
+     "r": "PEAC"
+    },
+    {
+     "p": "NICE, 8 años y depresión moderada",
+     "r": "Terapia interpersonal basada en la familia"
+    },
+    {
+     "p": "NICE, 12-18 años y depresión moderada o grave",
+     "r": "Terapia cognitivo-conductual individual, al menos 3 meses"
+    }
+   ]
+  },
+  {
+   "id": "infantil-15",
+   "nombre": "Problemas de conducta: clínica y explicación",
+   "resumen": "Separar negativista desafiante de trastorno de conducta y dominar la coerción de Patterson.",
+   "hechos": [
+    {
+     "texto": "El trastorno de conducta (antes disocial) viola los derechos de los demás o las normas sociales.",
+     "preguntas": [
+      "2010-096",
+      "2015-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Agresiones, destrucción, robos y mentiras en una adolescente apuntan a un trastorno de conducta.",
+     "preguntas": [
+      "2024-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno negativista desafiante reúne enfado o irritabilidad, discusiones o desafío, y venganza.",
+     "preguntas": [
+      "2023-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es heterogéneo: afecta a la conducta, al humor y a las emociones.",
+     "preguntas": [
+      "2017-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno negativista desafiante es un trastorno del comportamiento perturbador.",
+     "preguntas": [
+      "2011-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La severidad parental como riesgo se asocia más a las chicas en el trastorno negativista desafiante.",
+     "preguntas": [
+      "2026-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las familias de menores con ese trastorno abundan los castigos y las estrategias de control.",
+     "preguntas": [
+      "2024-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los síntomas afectivos de la desregulación disruptiva son raros en los niños con trastorno negativista desafiante.",
+     "preguntas": [
+      "2026-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la coerción de Patterson, ceder ante la rabieta refuerza negativamente a los padres: es la trampa del reforzamiento negativo.",
+     "preguntas": [
+      "2009-070",
+      "2014-028",
+      "2017-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El refuerzo mutuo entre padres e hijo mantiene la conducta desafiante.",
+     "preguntas": [
+      "2026-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los conflictos familiares reducen, no aumentan, la supervisión de los hijos.",
+     "preguntas": [
+      "2010-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el trastorno disocial empieza en la infancia, muchas conductas antisociales persisten en la edad adulta.",
+     "preguntas": [
+      "2010-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el trastorno disocial hay más ideación y conducta suicida de lo esperable.",
+     "preguntas": [
+      "2012-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La autoeficacia percibida baja se relaciona con la conducta antisocial.",
+     "preguntas": [
+      "2023-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reducir la estimulación aversiva del contexto disminuye la conducta agresiva.",
+     "preguntas": [
+      "2023-141"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diferencias",
+     "puntos": [
+      "Negativista desafiante: 6 meses de desafío, sin violar derechos básicos.",
+      "Trastorno de conducta: agresión, destrucción, engaño o robo e incumplimiento grave de normas; 12 meses.",
+      "El inicio antes de los 10 años tiene peor pronóstico."
+     ]
+    },
+    {
+     "titulo": "Trampa de Patterson",
+     "puntos": [
+      "El niño recibe lo que quiere: refuerzo positivo.",
+      "Los padres dejan de oír la rabieta: refuerzo negativo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué refuerzo reciben los padres que ceden ante la rabieta?",
+     "r": "Refuerzo negativo"
+    },
+    {
+     "p": "Autor de la teoría de la coerción",
+     "r": "Patterson"
+    },
+    {
+     "p": "Tres bloques del trastorno negativista desafiante",
+     "r": "Enfado o irritabilidad, discusiones o desafío, y venganza"
+    },
+    {
+     "p": "Trastorno que viola los derechos de los demás",
+     "r": "Trastorno de conducta (disocial)"
+    },
+    {
+     "p": "Inicio del trastorno de conducta con peor pronóstico",
+     "r": "En la infancia, antes de los 10 años"
+    }
+   ]
+  },
+  {
+   "id": "infantil-16",
+   "nombre": "Entrenamiento de padres y programas para la conducta",
+   "resumen": "Los años increíbles, Barkley, PCIT y Triple P: quién recibe cada uno y qué lo distingue.",
+   "hechos": [
+    {
+     "texto": "El entrenamiento de padres es el tratamiento de elección en las conductas oposicionistas.",
+     "preguntas": [
+      "2012-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Enseña a los padres a fomentar conductas apropiadas y a reducir las alteradas.",
+     "preguntas": [
+      "2011-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La teoría de la coerción de Patterson es el modelo conceptual del entrenamiento de padres.",
+     "preguntas": [
+      "2014-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El programa de Barkley entrena a los padres del niño negativista desafiante.",
+     "preguntas": [
+      "2014-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Uno de sus objetivos es reducir los conflictos en la escuela.",
+     "preguntas": [
+      "2015-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los años increíbles trata los trastornos de conducta y se dirige a los padres.",
+     "preguntas": [
+      "2023-148",
+      "2025-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los años increíbles usa el modelado en vídeo.",
+     "preguntas": [
+      "2025-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los años increíbles no es un tratamiento transdiagnóstico.",
+     "preguntas": [
+      "2022-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de interacción padres-hijos (PCIT) usa el juego como contexto central del entrenamiento parental.",
+     "preguntas": [
+      "2026-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La PCIT se dirige al comportamiento disruptivo, no a los trastornos alimentarios.",
+     "preguntas": [
+      "2022-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el modelo Triple P, el nivel universal es una campaña a toda la población, no una consulta de atención primaria.",
+     "preguntas": [
+      "2022-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los enfoques centrados en la familia usan el manejo de conflictos y las habilidades de comunicación.",
+     "preguntas": [
+      "2025-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la delincuencia juvenil han predominado las intervenciones conductuales y educativas.",
+     "preguntas": [
+      "2013-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el agresor sexual menor no deben usarse técnicas punitivas.",
+     "preguntas": [
+      "2009-113"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Rasgos de cada programa",
+     "puntos": [
+      "Los años increíbles: Webster-Stratton; grupos de padres con vídeos.",
+      "PCIT: Eyberg; el terapeuta guía a los padres por un auricular.",
+      "Triple P: Sanders; cinco niveles, de universal a aumentado.",
+      "Niño desafiante: Barkley; empieza por la atención positiva y sigue con el tiempo fuera."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tratamiento de elección en la conducta oposicionista",
+     "r": "El entrenamiento de padres"
+    },
+    {
+     "p": "Programa que usa modelado en vídeo",
+     "r": "Los años increíbles"
+    },
+    {
+     "p": "Programa en el que el juego es el contexto central",
+     "r": "PCIT"
+    },
+    {
+     "p": "Modelo teórico del entrenamiento de padres",
+     "r": "La coerción de Patterson"
+    },
+    {
+     "p": "Autor de Triple P",
+     "r": "Sanders"
+    }
+   ]
+  },
+  {
+   "id": "infantil-17",
+   "nombre": "Técnicas conductuales y cognitivas con niños",
+   "resumen": "Las técnicas básicas aplicadas a menores: tiempo fuera, sobrecorrección, moldeamiento y autoinstrucciones.",
+   "hechos": [
+    {
+     "texto": "El tiempo fuera dura aproximadamente un minuto por año de edad.",
+     "preguntas": [
+      "2013-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Enviar al niño a un lugar sin refuerzos tras desobedecer es tiempo fuera.",
+     "preguntas": [
+      "2012-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sobrecorrección contiene un elemento educativo.",
+     "preguntas": [
+      "2012-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sobrecorrección reduce las desventajas del castigo.",
+     "preguntas": [
+      "2012-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un niño desobediente es útil retirar la atención.",
+     "preguntas": [
+      "2012-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reforzamiento diferencial en la conducta agresiva incluye el de omisión.",
+     "preguntas": [
+      "2016-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El moldeamiento refuerza aproximaciones sucesivas a la meta.",
+     "preguntas": [
+      "2012-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las autoinstrucciones, el modelado cognitivo es la fase en que el modelo hace la tarea hablando en voz alta.",
+     "preguntas": [
+      "2016-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Memorizar las autoinstrucciones de forma mecánica no ayuda.",
+     "preguntas": [
+      "2014-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La técnica de la tortuga se indica en niños pequeños, de infantil y primeros cursos de primaria.",
+     "preguntas": [
+      "2017-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El entrenamiento en habilidades sociales se ha dirigido sobre todo a niños con poca interacción con sus iguales.",
+     "preguntas": [
+      "2012-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelado simbólico ha demostrado su eficacia en la timidez.",
+     "preguntas": [
+      "2014-096"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases de las autoinstrucciones (Meichenbaum)",
+     "puntos": [
+      "Modelado cognitivo; guía externa en voz alta; autoguía manifiesta; autoguía desvanecida; autoinstrucción encubierta."
+     ]
+    },
+    {
+     "titulo": "Sobrecorrección",
+     "puntos": [
+      "Restitutiva: reparar el daño y mejorar el entorno.",
+      "Práctica positiva: repetir la conducta correcta."
+     ]
+    },
+    {
+     "titulo": "Reforzamiento diferencial",
+     "puntos": [
+      "De omisión: se refuerza que no aparezca la conducta durante un tiempo.",
+      "De conducta incompatible o alternativa: se refuerza otra respuesta."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Duración del tiempo fuera",
+     "r": "Un minuto por año de edad"
+    },
+    {
+     "p": "Primera fase de las autoinstrucciones",
+     "r": "El modelado cognitivo"
+    },
+    {
+     "p": "Técnica que reduce las desventajas del castigo",
+     "r": "La sobrecorrección"
+    },
+    {
+     "p": "Reforzar aproximaciones sucesivas",
+     "r": "Moldeamiento"
+    },
+    {
+     "p": "¿A qué edad se aplica la técnica de la tortuga?",
+     "r": "En infantil y primeros cursos de primaria"
+    }
+   ]
+  },
+  {
+   "id": "infantil-18",
+   "nombre": "Enuresis",
+   "resumen": "El método de alarma es la respuesta más repetida. Edad mínima: cinco años.",
+   "hechos": [
+    {
+     "texto": "La enuresis se diagnostica desde los 5 años.",
+     "preguntas": [
+      "2010-098",
+      "2011-026",
+      "2013-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método de alarma o pipí-stop es el tratamiento bien establecido.",
+     "preguntas": [
+      "2022-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alarma es de elección cuando el umbral de despertar es muy alto.",
+     "preguntas": [
+      "2009-114",
+      "2010-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una ventaja de la alarma es que no exige despertar al niño a horas programadas.",
+     "preguntas": [
+      "2014-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El entrenamiento en cama seca incluye alarma, práctica positiva, despertar programado y refuerzo, pero no ejercicios esfinterianos.",
+     "preguntas": [
+      "2014-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Su límite es la exigencia para la familia, sobre todo por el despertar programado.",
+     "preguntas": [
+      "2011-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el entrenamiento en retención, el refuerzo se da justo antes de la micción.",
+     "preguntas": [
+      "2012-104",
+      "2017-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Solo en torno al 20 % de los niños supera la enuresis con la retención voluntaria.",
+     "preguntas": [
+      "2021-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se desaconseja restringir los líquidos durante el entrenamiento.",
+     "preguntas": [
+      "2017-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enuresis nocturna monosintomática tiene el mejor pronóstico.",
+     "preguntas": [
+      "2013-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los escapes nocturnos suelen ocurrir en el primer tercio de la noche.",
+     "preguntas": [
+      "2017-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los episodios pueden aparecer en cualquier fase del sueño.",
+     "preguntas": [
+      "2014-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enuresis nocturna se asocia sobre todo a los terrores nocturnos.",
+     "preguntas": [
+      "2015-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La escala de tolerancia materna de Morgan y Young predice el abandono del tratamiento.",
+     "preguntas": [
+      "2022-078"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Criterios del DSM-5",
+     "puntos": [
+      "Dos veces por semana durante 3 meses, o malestar significativo.",
+      "Edad mínima de 5 años, o desarrollo equivalente."
+     ]
+    },
+    {
+     "titulo": "Tipos",
+     "puntos": [
+      "Primaria: nunca hubo continencia; es la más frecuente. Secundaria: tras un período seco.",
+      "Nocturna, diurna o mixta."
+     ]
+    },
+    {
+     "titulo": "Fármaco",
+     "puntos": [
+      "La desmopresina actúa rápido, pero hay muchas recaídas al dejarla."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Edad mínima para diagnosticar enuresis",
+     "r": "5 años"
+    },
+    {
+     "p": "Tratamiento bien establecido de la enuresis nocturna",
+     "r": "El método de alarma"
+    },
+    {
+     "p": "¿Cuándo se refuerza en el entrenamiento en retención?",
+     "r": "Justo antes de la micción"
+    },
+    {
+     "p": "¿Conviene restringir líquidos?",
+     "r": "No"
+    },
+    {
+     "p": "Enuresis con mejor pronóstico",
+     "r": "La nocturna monosintomática"
+    },
+    {
+     "p": "¿Qué predice la escala de Morgan y Young?",
+     "r": "El abandono del tratamiento"
+    },
+    {
+     "p": "Límite del entrenamiento en cama seca",
+     "r": "Exige mucho a la familia"
+    }
+   ]
+  },
+  {
+   "id": "infantil-19",
+   "nombre": "Encopresis",
+   "resumen": "Edad mínima: cuatro años. El tratamiento es mixto, médico y conductual.",
+   "hechos": [
+    {
+     "texto": "La encopresis exige 4 años de edad y un episodio al mes durante 3 meses.",
+     "preguntas": [
+      "2011-021",
+      "2026-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La encopresis retentiva es bastante más frecuente que la no retentiva.",
+     "preguntas": [
+      "2015-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tratamiento eficaz combina intervención médica y técnicas conductuales.",
+     "preguntas": [
+      "2011-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tratamiento mixto une desimpactación, hábitos regulares y corrección de la contracción paradójica del esfínter.",
+     "preguntas": [
+      "2010-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El entrenamiento en hábitos defecatorios es la técnica multicomponente más aceptada y se basa en el condicionamiento operante.",
+     "preguntas": [
+      "2026-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El entrenamiento en hábitos no incluye el castigo.",
+     "preguntas": [
+      "2014-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El entrenamiento gastroileal usa los estímulos fisiológicos que preceden a la defecación.",
+     "preguntas": [
+      "2017-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los trastornos de la eliminación hay que atender a posibles señales de abuso o maltrato.",
+     "preguntas": [
+      "2025-194"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos",
+     "puntos": [
+      "Retentiva: con estreñimiento e incontinencia por rebosamiento.",
+      "No retentiva: sin estreñimiento; se asocia más a conductas oposicionistas."
+     ]
+    },
+    {
+     "titulo": "Pasos",
+     "puntos": [
+      "Limpiar el intestino, dieta con fibra, sentarse a horas fijas tras las comidas y reforzar."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Edad mínima para diagnosticar encopresis",
+     "r": "4 años"
+    },
+    {
+     "p": "Frecuencia exigida en la encopresis",
+     "r": "Un episodio al mes durante 3 meses"
+    },
+    {
+     "p": "Encopresis más frecuente",
+     "r": "La retentiva"
+    },
+    {
+     "p": "Principio del entrenamiento en hábitos defecatorios",
+     "r": "Condicionamiento operante"
+    },
+    {
+     "p": "¿Qué hay que descartar en los trastornos de la eliminación?",
+     "r": "Abuso o maltrato"
+    }
+   ]
+  },
+  {
+   "id": "infantil-20",
+   "nombre": "Trastornos del sueño en la infancia",
+   "resumen": "Pesadillas frente a terrores: fase, recuerdo y tratamiento.",
+   "hechos": [
+    {
+     "texto": "Las pesadillas aparecen en el sueño MOR.",
+     "preguntas": [
+      "2009-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los terrores nocturnos aparecen en el sueño lento profundo.",
+     "preguntas": [
+      "2013-206",
+      "2015-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el terror nocturno, el niño apenas responde a los intentos de despertarlo.",
+     "preguntas": [
+      "2015-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La parasomnia más frecuente en la infancia es la pesadilla.",
+     "preguntas": [
+      "2015-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ensayo en imaginación, que cambia el contenido del sueño, es lo mejor avalado en las pesadillas.",
+     "preguntas": [
+      "2010-172",
+      "2015-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ensayo en imaginación no trabaja los significados biográficos de la pesadilla.",
+     "preguntas": [
+      "2022-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el sonambulismo han funcionado los despertares programados.",
+     "preguntas": [
+      "2014-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La principal causa de insomnio en menores de 5 años son los hábitos incorrectos.",
+     "preguntas": [
+      "2013-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La evaluación del sueño infantil se basa en técnicas subjetivas.",
+     "preguntas": [
+      "2013-072"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pesadilla y terror nocturno",
+     "puntos": [
+      "Pesadilla: segunda mitad de la noche, el niño se despierta orientado y la recuerda.",
+      "Terror nocturno: primer tercio de la noche, con gritos y activación, sin recuerdo."
+     ]
+    },
+    {
+     "titulo": "Sonambulismo",
+     "puntos": [
+      "También ocurre en el sueño profundo y en el primer tercio de la noche.",
+      "Los despertares programados se hacen poco antes de la hora habitual del episodio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿En qué fase aparecen las pesadillas?",
+     "r": "En el sueño MOR"
+    },
+    {
+     "p": "¿En qué fase aparecen los terrores nocturnos?",
+     "r": "En el sueño lento profundo"
+    },
+    {
+     "p": "Tratamiento mejor avalado de las pesadillas",
+     "r": "El ensayo en imaginación"
+    },
+    {
+     "p": "Técnica para el sonambulismo",
+     "r": "Los despertares programados"
+    },
+    {
+     "p": "Causa principal del insomnio antes de los 5 años",
+     "r": "Los hábitos incorrectos"
+    }
+   ]
+  },
+  {
+   "id": "infantil-21",
+   "nombre": "Tics y trastorno obsesivo-compulsivo en la infancia",
+   "resumen": "Inversión del hábito para los tics y exposición con prevención de respuesta para el TOC.",
+   "hechos": [
+    {
+     "texto": "La inversión del hábito es el tratamiento más eficaz de los tics.",
+     "preguntas": [
+      "2012-177",
+      "2016-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sus componentes son conciencia del tic, respuesta competitiva y apoyo social.",
+     "preguntas": [
+      "2014-099",
+      "2017-196",
+      "2025-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La intervención CBIT suma relajación y análisis de situaciones, pero no práctica negativa masiva.",
+     "preguntas": [
+      "2024-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inversión del hábito también se usa en el bruxismo.",
+     "preguntas": [
+      "2016-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Tourette exige tics durante más de un año.",
+     "preguntas": [
+      "2016-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exposición con prevención de respuesta se ha usado con éxito en el síndrome de Tourette.",
+     "preguntas": [
+      "2015-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exposición con prevención de respuesta es de elección en el TOC infantojuvenil.",
+     "preguntas": [
+      "2012-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el TOC infantil hay que valorar la acomodación familiar.",
+     "preguntas": [
+      "2025-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la entrevista interesa buscar ganancias secundarias en la familia.",
+     "preguntas": [
+      "2026-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Preguntar una y otra vez si algo es peligroso es una conducta de reaseguración.",
+     "preguntas": [
+      "2014-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los rituales evolutivos sin interferencia no son un TOC.",
+     "preguntas": [
+      "2016-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La detención de pensamiento resultó ineficaz en el TOC según Emmelkamp y Kwee.",
+     "preguntas": [
+      "2010-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las estereotipias son repetitivas e invariables, y pueden ser dañinas.",
+     "preguntas": [
+      "2016-055"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tics",
+     "puntos": [
+      "Tourette: varios tics motores y al menos uno vocal, antes de los 18 años.",
+      "Otros tipos: tics persistentes, motores o vocales, y transitorios, de menos de un año."
+     ]
+    },
+    {
+     "titulo": "Acomodación familiar",
+     "puntos": [
+      "Los padres participan en los rituales o cambian la rutina para calmar al niño.",
+      "Mantiene el problema: se reduce poco a poco durante el tratamiento."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tratamiento de elección de los tics",
+     "r": "La inversión del hábito"
+    },
+    {
+     "p": "Tres componentes de la inversión del hábito",
+     "r": "Conciencia, respuesta competitiva y apoyo social"
+    },
+    {
+     "p": "Duración mínima de los tics en el Tourette",
+     "r": "Un año"
+    },
+    {
+     "p": "Tratamiento de elección del TOC infantil",
+     "r": "Exposición con prevención de respuesta"
+    },
+    {
+     "p": "¿Qué factor familiar se valora en el TOC infantil?",
+     "r": "La acomodación familiar"
+    },
+    {
+     "p": "¿Qué técnica no forma parte de la CBIT?",
+     "r": "La práctica negativa masiva"
+    }
+   ]
+  },
+  {
+   "id": "infantil-22",
+   "nombre": "Trauma y abuso sexual infantil",
+   "resumen": "Cómo cambian los síntomas con la edad y qué terapia tiene más apoyo.",
+   "hechos": [
+    {
+     "texto": "La terapia cognitivo-conductual centrada en el trauma tiene el mayor apoyo empírico en menores.",
+     "preguntas": [
+      "2022-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un examen anterior daba la exposición, en imaginación y en vivo, como tratamiento de elección.",
+     "preguntas": [
+      "2014-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sus fases son estabilización, reelaboración del trauma y cierre; el debriefing no forma parte.",
+     "preguntas": [
+      "2022-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La primera fase del tratamiento incluye psicoeducación.",
+     "preguntas": [
+      "2024-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En menores de seis años, los recuerdos intrusivos pueden no angustiar y aparecer en el juego.",
+     "preguntas": [
+      "2022-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la infancia, las pesadillas pueden tener un contenido inespecífico.",
+     "preguntas": [
+      "2024-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los mayores de 6 años también pueden repetir temas del trauma en el juego.",
+     "preguntas": [
+      "2025-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los menores tienden más que los adultos a culparse del trauma y pueden inadaptarse a la escuela.",
+     "preguntas": [
+      "2022-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hay más estrés postraumático tras sucesos interpersonales y en las chicas.",
+     "preguntas": [
+      "2025-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Desde los 6 años se piden al menos 1 síntoma de intrusión, 1 de evitación, 2 cognitivos o de ánimo y 2 de alerta.",
+     "preguntas": [
+      "2023-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El programa de Deblinger y Heflin para el abuso sexual entrena el afrontamiento y la expresión emocional.",
+     "preguntas": [
+      "2014-101",
+      "2016-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conducta sexual inapropiada tras el abuso es común, pero no es un criterio del estrés postraumático.",
+     "preguntas": [
+      "2015-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de claves traumáticas une psicoeducación, reestructuración y exposición a estímulos clave.",
+     "preguntas": [
+      "2025-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La EMDR con menores puede usar el dibujo.",
+     "preguntas": [
+      "2024-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La caja de arena permite elaborar el trauma de forma simbólica.",
+     "preguntas": [
+      "2026-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disociación estructural propone tres etapas: estabilización, procesamiento de recuerdos e integración.",
+     "preguntas": [
+      "2025-210"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Preescolares (DSM-5)",
+     "puntos": [
+      "Hay criterios propios para 6 años o menos.",
+      "Piden un solo síntoma de evitación o de alteración cognitiva."
+     ]
+    },
+    {
+     "titulo": "Terapia centrada en el trauma",
+     "puntos": [
+      "Autores: Cohen, Mannarino y Deblinger.",
+      "Incluye sesiones paralelas con el cuidador no agresor y una narración del trauma."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Terapia con más apoyo en el trauma infantil",
+     "r": "La cognitivo-conductual centrada en el trauma"
+    },
+    {
+     "p": "¿Cómo aparecen las intrusiones en menores de 6 años?",
+     "r": "En el juego y a veces sin angustia"
+    },
+    {
+     "p": "Criterios del estrés postraumático desde los 6 años",
+     "r": "1 intrusión, 1 evitación, 2 cognitivos o de ánimo, 2 de alerta"
+    },
+    {
+     "p": "¿Es fase de la terapia centrada en el trauma el debriefing?",
+     "r": "No"
+    },
+    {
+     "p": "Etapas de la disociación estructural",
+     "r": "Estabilización, procesamiento e integración"
+    },
+    {
+     "p": "¿Quiénes presentan más estrés postraumático?",
+     "r": "Las chicas, tras sucesos interpersonales"
+    }
+   ]
+  },
+  {
+   "id": "infantil-23",
+   "nombre": "Apego y terapias del vínculo",
+   "resumen": "Dos trastornos con la misma causa y conducta opuesta, y terapias que trabajan la relación.",
+   "hechos": [
+    {
+     "texto": "El trastorno de apego reactivo está en los trastornos relacionados con traumas y factores de estrés.",
+     "preguntas": [
+      "2021-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Apego reactivo y relación social desinhibida comparten el origen: negligencia o carencia de cuidados.",
+     "preguntas": [
+      "2024-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la relación social desinhibida, el niño apenas recurre al adulto cuando se aleja.",
+     "preguntas": [
+      "2021-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los menores con apego reactivo conservan la capacidad de crear apegos selectivos.",
+     "preguntas": [
+      "2023-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El apego reactivo es raro incluso con negligencia grave.",
+     "preguntas": [
+      "2026-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia basada en la mentalización para niños se apoya en la teoría del apego.",
+     "preguntas": [
+      "2024-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La psicoterapia padres-infante (PIP) aborda conflictos no resueltos de los padres que afectan al vínculo.",
+     "preguntas": [
+      "2026-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La psicoterapia padres-hijos de Lieberman regula las emociones de ambos y crea una narrativa conjunta del trauma.",
+     "preguntas": [
+      "2025-170"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diferencias clínicas",
+     "puntos": [
+      "Apego reactivo: inhibido, no busca consuelo ni responde a él.",
+      "Relación social desinhibida: se acerca sin reserva a adultos desconocidos.",
+      "Ambos exigen una edad de desarrollo de al menos 9 meses."
+     ]
+    },
+    {
+     "titulo": "Pronóstico",
+     "puntos": [
+      "El apego reactivo mejora con cuidados estables.",
+      "La conducta desinhibida puede persistir aunque el apego mejore."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Grupo diagnóstico del apego reactivo",
+     "r": "Trauma y factores de estrés"
+    },
+    {
+     "p": "Causa común de los dos trastornos del apego",
+     "r": "La negligencia o carencia de cuidados"
+    },
+    {
+     "p": "Trastorno en el que el niño se va con extraños",
+     "r": "Relación social desinhibida"
+    },
+    {
+     "p": "¿Puede crear vínculos un niño con apego reactivo?",
+     "r": "Sí"
+    },
+    {
+     "p": "Base teórica de la mentalización para niños",
+     "r": "La teoría del apego"
+    }
+   ]
+  },
+  {
+   "id": "infantil-24",
+   "nombre": "Autolesiones, suicidio, personalidad límite y consumo",
+   "resumen": "La terapia dialéctico-conductual para adolescentes domina las preguntas desde 2022.",
+   "hechos": [
+    {
+     "texto": "La terapia dialéctico-conductual para adolescentes (DBT-A) tiene la mayor evidencia en las autolesiones.",
+     "preguntas": [
+      "2024-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adaptaron a adolescentes Miller y Rathus.",
+     "preguntas": [
+      "2025-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La DBT-A añade un quinto módulo: «Caminando por el sendero del medio».",
+     "preguntas": [
+      "2025-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La DBT-A se basa en habilidades de regulación emocional, no en reestructurar pensamientos sobre las autolesiones.",
+     "preguntas": [
+      "2022-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La desesperanza modera el efecto de la DBT-A.",
+     "preguntas": [
+      "2026-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La DBT en grupo se emplea en el trastorno límite de la personalidad en adolescentes.",
+     "preguntas": [
+      "2023-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La familia debe participar en la intervención con autolesiones y conducta suicida.",
+     "preguntas": [
+      "2026-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de Nock y Prinstein distingue cuatro funciones de las autolesiones.",
+     "preguntas": [
+      "2025-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La baja motivación académica no se considera un factor de riesgo contextual de suicidio; el absentismo y el abandono escolar, sí.",
+     "preguntas": [
+      "2026-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las chicas pasan más rápido del consumo inicial al problemático.",
+     "preguntas": [
+      "2026-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El adolescente tiene menos experiencia que el adulto con las consecuencias negativas del consumo y con sus reforzadores.",
+     "preguntas": [
+      "2026-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia familiar funcional supone que cada conducta cumple una función en la familia, también la antisocial.",
+     "preguntas": [
+      "2025-173"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Módulos de la DBT-A",
+     "puntos": [
+      "Atención plena, tolerancia al malestar, regulación emocional y eficacia interpersonal.",
+      "El quinto módulo trabaja los dilemas entre padres e hijos, la validación y el cambio de conducta."
+     ]
+    },
+    {
+     "titulo": "Las cuatro funciones de Nock y Prinstein",
+     "puntos": [
+      "Cruzan refuerzo positivo o negativo con origen automático o social.",
+      "La más frecuente es la automática negativa: aliviar el malestar."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Terapia con más evidencia en autolesiones adolescentes",
+     "r": "DBT-A"
+    },
+    {
+     "p": "Autores de la DBT-A",
+     "r": "Miller y Rathus"
+    },
+    {
+     "p": "Quinto módulo de la DBT-A",
+     "r": "Caminando por el sendero del medio"
+    },
+    {
+     "p": "¿Cuántas funciones tiene el modelo de Nock y Prinstein?",
+     "r": "Cuatro"
+    },
+    {
+     "p": "Variable moderadora del efecto de la DBT-A",
+     "r": "La desesperanza"
+    },
+    {
+     "p": "¿Quiénes avanzan más rápido hacia el consumo problemático?",
+     "r": "Las chicas"
+    }
+   ]
+  },
+  {
+   "id": "infantil-25",
+   "nombre": "Trastornos alimentarios y de la ingestión en menores",
+   "resumen": "La terapia basada en la familia es la clave en la anorexia adolescente.",
+   "hechos": [
+    {
+     "texto": "La terapia basada en la familia (FBT) tiene evidencia suficiente en la anorexia infantojuvenil.",
+     "preguntas": [
+      "2024-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fases de la FBT son control por los padres, devolución gradual del control e independencia saludable.",
+     "preguntas": [
+      "2022-138",
+      "2025-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con un índice de masa corporal de 14 en una chica de 14 años, el examen indica ingreso hospitalario.",
+     "preguntas": [
+      "2013-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fuera de los casos graves, la primera opción en la anorexia es el tratamiento ambulatorio.",
+     "preguntas": [
+      "2016-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reestructuración cognitiva cambia los pensamientos sobre la comida, el peso y la imagen corporal.",
+     "preguntas": [
+      "2013-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distorsión de la imagen corporal se trata con exposición al espejo.",
+     "preguntas": [
+      "2013-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la terapia de Fairburn para la bulimia, la persona se pesa una vez por semana.",
+     "preguntas": [
+      "2016-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la rumiación se han recomendado procedimientos de práctica masiva.",
+     "preguntas": [
+      "2015-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la pica se ha observado sobre todo déficit de cinc.",
+     "preguntas": [
+      "2014-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las sustancias que se ingieren en la pica varían con la edad y la disponibilidad.",
+     "preguntas": [
+      "2023-060"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Terapia basada en la familia (Maudsley)",
+     "puntos": [
+      "No busca culpables: externaliza la enfermedad y apoya a los padres.",
+      "Los padres asumen primero la alimentación."
+     ]
+    },
+    {
+     "titulo": "Pica y rumiación",
+     "puntos": [
+      "Ambas exigen 1 mes de duración.",
+      "La pica no se diagnostica antes de los 2 años."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tres fases de la terapia basada en la familia",
+     "r": "Control de los padres, devolución gradual e independencia saludable"
+    },
+    {
+     "p": "Primera opción en la anorexia no grave",
+     "r": "El tratamiento ambulatorio"
+    },
+    {
+     "p": "Técnica para la distorsión de la imagen corporal",
+     "r": "La exposición al espejo"
+    },
+    {
+     "p": "Déficit mineral asociado a la pica",
+     "r": "Cinc"
+    },
+    {
+     "p": "Frecuencia de peso en la terapia de Fairburn",
+     "r": "Semanal"
+    }
+   ]
+  },
+  {
+   "id": "infantil-26",
+   "nombre": "Duelo, esquizofrenia infantil y marco de la terapia",
+   "resumen": "Lo que queda del bloque: proceso terapéutico, enfoques modulares, duelo y psicosis de inicio temprano.",
+   "hechos": [
+    {
+     "texto": "La terapia con menores requiere implicar a adultos significativos.",
+     "preguntas": [
+      "2011-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Algunos problemas desaparecen con el desarrollo y no necesitan tratamiento.",
+     "preguntas": [
+      "2025-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los padres aceptan mejor las intervenciones que aumentan conductas positivas que las que reducen las negativas.",
+     "preguntas": [
+      "2025-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No se puede asegurar al menor la confidencialidad de todas sus conductas.",
+     "preguntas": [
+      "2026-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La práctica clínica y la investigación difieren en preparación, estructura y métodos.",
+     "preguntas": [
+      "2011-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eficiencia elige el tratamiento más beneficioso con el menor coste.",
+     "preguntas": [
+      "2011-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En muchos trastornos infantojuveniles se impone el fármaco, con riesgo de medicalización.",
+     "preguntas": [
+      "2025-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El enfoque modular de Chorpita y Weisz elige módulos según la gravedad y los problemas.",
+     "preguntas": [
+      "2025-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Protocolo Unificado para niños enseña «habilidades de detective» sobre las emociones.",
+     "preguntas": [
+      "2024-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hablar de la anorexia como «una sombra malvada» es externalización.",
+     "preguntas": [
+      "2024-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cuidador que elabora bien su propio duelo protege al menor del duelo complicado.",
+     "preguntas": [
+      "2024-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre los 6 y los 9 años, los niños entienden que la muerte es irreversible, pero pueden negar que les ocurra a ellos o a su familia.",
+     "preguntas": [
+      "2026-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras el fallecimiento de un progenitor, conviene volver pronto al colegio.",
+     "preguntas": [
+      "2025-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia multidimensional del duelo reduce la pena y los síntomas, y da sentido a la pérdida.",
+     "preguntas": [
+      "2025-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La esquizofrenia infantil suele empezar tras un desarrollo normal o casi normal.",
+     "preguntas": [
+      "2026-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si empieza antes de los 12-13 años, el inicio suele ser insidioso.",
+     "preguntas": [
+      "2021-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En 2009 y 2010, la plantilla daba la mediación como lo más eficaz en el llamado síndrome de alienación parental.",
+     "preguntas": [
+      "2009-112",
+      "2010-167"
+     ],
+     "nota": "Criterio superado. La Ley Orgánica 8/2021 lo considera un planteamiento sin aval científico e impide que se tenga en cuenta."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Comprensión de la muerte",
+     "puntos": [
+      "Antes de los 5 años: reversible, como dormir.",
+      "De 6 a 9 años: irreversible, pero ajena.",
+      "Desde los 9 o 10 años: universal e inevitable."
+     ]
+    },
+    {
+     "titulo": "Alianza terapéutica",
+     "puntos": [
+      "La desconfianza inicial es esperable. Los límites de la confidencialidad se explican al principio."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El DSM-5-TR incluye el trastorno por duelo prolongado. En niños y adolescentes exige al menos 6 meses desde la muerte, y en adultos, un año.",
+     "fuente": "APA · Trastorno por duelo prolongado",
+     "url": "https://www.psychiatry.org/patients-families/prolonged-grief-disorder",
+     "anio": 2022
+    },
+    {
+     "texto": "La Ley Orgánica 8/2021 obliga a impedir que se use el llamado síndrome de alienación parental, por carecer de aval científico (artículo 11).",
+     "fuente": "BOE · Ley Orgánica 8/2021",
+     "url": "https://boe.es/buscar/act.php?id=BOE-A-2021-9347",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo entiende la muerte un niño de 6 a 9 años?",
+     "r": "Irreversible, pero le cuesta aplicarla a sí mismo"
+    },
+    {
+     "p": "Factor protector ante el duelo complicado",
+     "r": "Que el cuidador elabore bien su propio duelo"
+    },
+    {
+     "p": "Inicio típico de la esquizofrenia antes de los 13 años",
+     "r": "Insidioso"
+    },
+    {
+     "p": "Tiempo mínimo del duelo prolongado en menores (DSM-5-TR)",
+     "r": "6 meses"
+    },
+    {
+     "p": "¿Es absoluta la confidencialidad con un menor?",
+     "r": "No"
+    },
+    {
+     "p": "¿Qué técnica es hablar del problema como algo externo?",
+     "r": "La externalización"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-001": "infantil-09",
+  "2009-053": "infantil-07",
+  "2009-058": "infantil-04",
+  "2009-061": "infantil-08",
+  "2009-067": "infantil-06",
+  "2009-069": "infantil-20",
+  "2009-070": "infantil-15",
+  "2009-071": "infantil-01",
+  "2009-073": "infantil-02",
+  "2009-074": "infantil-02",
+  "2009-075": "infantil-13",
+  "2009-076": "infantil-13",
+  "2009-077": "infantil-13",
+  "2009-078": "infantil-11",
+  "2009-080": "infantil-09",
+  "2009-081": "infantil-11",
+  "2009-082": "infantil-11",
+  "2009-110": "infantil-10",
+  "2009-112": "infantil-26",
+  "2009-113": "infantil-16",
+  "2009-114": "infantil-18",
+  "2009-115": "infantil-10",
+  "2009-116": "infantil-10",
+  "2009-117": "infantil-14",
+  "2010-045": "infantil-07",
+  "2010-056": "infantil-04",
+  "2010-057": "infantil-06",
+  "2010-058": "infantil-04",
+  "2010-089": "infantil-13",
+  "2010-090": "infantil-13",
+  "2010-092": "infantil-11",
+  "2010-093": "infantil-09",
+  "2010-094": "infantil-11",
+  "2010-095": "infantil-15",
+  "2010-096": "infantil-15",
+  "2010-097": "infantil-15",
+  "2010-098": "infantil-18",
+  "2010-099": "infantil-02",
+  "2010-100": "infantil-02",
+  "2010-128": "infantil-10",
+  "2010-166": "infantil-19",
+  "2010-167": "infantil-26",
+  "2010-169": "infantil-18",
+  "2010-170": "infantil-14",
+  "2010-171": "infantil-10",
+  "2010-172": "infantil-20",
+  "2010-173": "infantil-21",
+  "2010-174": "infantil-12",
+  "2010-175": "infantil-10",
+  "2011-021": "infantil-19",
+  "2011-022": "infantil-04",
+  "2011-023": "infantil-04",
+  "2011-024": "infantil-06",
+  "2011-025": "infantil-06",
+  "2011-026": "infantil-18",
+  "2011-027": "infantil-08",
+  "2011-028": "infantil-02",
+  "2011-029": "infantil-04",
+  "2011-030": "infantil-15",
+  "2011-031": "infantil-09",
+  "2011-032": "infantil-11",
+  "2011-033": "infantil-11",
+  "2011-034": "infantil-13",
+  "2011-035": "infantil-13",
+  "2011-037": "infantil-07",
+  "2011-151": "infantil-26",
+  "2011-152": "infantil-26",
+  "2011-153": "infantil-12",
+  "2011-154": "infantil-05",
+  "2011-155": "infantil-26",
+  "2011-156": "infantil-03",
+  "2011-157": "infantil-13",
+  "2011-158": "infantil-11",
+  "2011-159": "infantil-11",
+  "2011-160": "infantil-19",
+  "2011-162": "infantil-18",
+  "2011-163": "infantil-03",
+  "2011-164": "infantil-10",
+  "2011-165": "infantil-16",
+  "2012-047": "infantil-11",
+  "2012-050": "infantil-14",
+  "2012-053": "infantil-13",
+  "2012-084": "infantil-09",
+  "2012-086": "infantil-04",
+  "2012-087": "infantil-04",
+  "2012-088": "infantil-03",
+  "2012-089": "infantil-02",
+  "2012-091": "infantil-15",
+  "2012-092": "infantil-07",
+  "2012-095": "infantil-13",
+  "2012-097": "infantil-09",
+  "2012-098": "infantil-11",
+  "2012-104": "infantil-18",
+  "2012-168": "infantil-02",
+  "2012-169": "infantil-17",
+  "2012-170": "infantil-10",
+  "2012-171": "infantil-17",
+  "2012-173": "infantil-17",
+  "2012-174": "infantil-16",
+  "2012-175": "infantil-21",
+  "2012-176": "infantil-14",
+  "2012-177": "infantil-21",
+  "2012-178": "infantil-17",
+  "2012-179": "infantil-17",
+  "2012-180": "infantil-17",
+  "2012-181": "infantil-10",
+  "2013-060": "infantil-01",
+  "2013-067": "infantil-01",
+  "2013-071": "infantil-08",
+  "2013-072": "infantil-20",
+  "2013-073": "infantil-01",
+  "2013-074": "infantil-09",
+  "2013-075": "infantil-08",
+  "2013-178": "infantil-25",
+  "2013-180": "infantil-25",
+  "2013-185": "infantil-14",
+  "2013-197": "infantil-13",
+  "2013-198": "infantil-02",
+  "2013-200": "infantil-04",
+  "2013-201": "infantil-18",
+  "2013-202": "infantil-20",
+  "2013-204": "infantil-18",
+  "2013-205": "infantil-07",
+  "2013-206": "infantil-20",
+  "2013-208": "infantil-17",
+  "2013-209": "infantil-10",
+  "2013-210": "infantil-03",
+  "2013-211": "infantil-05",
+  "2013-212": "infantil-03",
+  "2013-215": "infantil-12",
+  "2013-216": "infantil-25",
+  "2013-218": "infantil-16",
+  "2013-219": "infantil-03",
+  "2014-023": "infantil-18",
+  "2014-024": "infantil-13",
+  "2014-025": "infantil-06",
+  "2014-026": "infantil-18",
+  "2014-027": "infantil-09",
+  "2014-028": "infantil-15",
+  "2014-029": "infantil-25",
+  "2014-030": "infantil-02",
+  "2014-031": "infantil-21",
+  "2014-063": "infantil-01",
+  "2014-064": "infantil-01",
+  "2014-066": "infantil-01",
+  "2014-067": "infantil-01",
+  "2014-094": "infantil-16",
+  "2014-095": "infantil-16",
+  "2014-096": "infantil-17",
+  "2014-097": "infantil-05",
+  "2014-098": "infantil-10",
+  "2014-099": "infantil-21",
+  "2014-100": "infantil-18",
+  "2014-101": "infantil-22",
+  "2014-102": "infantil-22",
+  "2014-111": "infantil-17",
+  "2014-132": "infantil-19",
+  "2014-134": "infantil-12",
+  "2014-135": "infantil-11",
+  "2014-136": "infantil-10",
+  "2014-137": "infantil-20",
+  "2014-225": "infantil-07",
+  "2015-061": "infantil-09",
+  "2015-062": "infantil-01",
+  "2015-150": "infantil-20",
+  "2015-151": "infantil-13",
+  "2015-152": "infantil-15",
+  "2015-153": "infantil-18",
+  "2015-154": "infantil-20",
+  "2015-157": "infantil-20",
+  "2015-158": "infantil-19",
+  "2015-159": "infantil-09",
+  "2015-161": "infantil-04",
+  "2015-205": "infantil-10",
+  "2015-206": "infantil-22",
+  "2015-207": "infantil-16",
+  "2015-208": "infantil-05",
+  "2015-209": "infantil-03",
+  "2015-210": "infantil-25",
+  "2015-211": "infantil-21",
+  "2015-213": "infantil-14",
+  "2015-214": "infantil-14",
+  "2015-215": "infantil-10",
+  "2015-216": "infantil-20",
+  "2015-233": "infantil-02",
+  "2016-051": "infantil-04",
+  "2016-052": "infantil-13",
+  "2016-053": "infantil-06",
+  "2016-054": "infantil-21",
+  "2016-055": "infantil-21",
+  "2016-056": "infantil-08",
+  "2016-057": "infantil-11",
+  "2016-058": "infantil-11",
+  "2016-059": "infantil-01",
+  "2016-060": "infantil-13",
+  "2016-061": "infantil-21",
+  "2016-082": "infantil-03",
+  "2016-083": "infantil-21",
+  "2016-085": "infantil-17",
+  "2016-086": "infantil-25",
+  "2016-087": "infantil-03",
+  "2016-088": "infantil-17",
+  "2016-089": "infantil-05",
+  "2016-090": "infantil-14",
+  "2016-092": "infantil-22",
+  "2016-093": "infantil-21",
+  "2016-094": "infantil-10",
+  "2016-134": "infantil-25",
+  "2016-169": "infantil-09",
+  "2017-036": "infantil-08",
+  "2017-193": "infantil-11",
+  "2017-194": "infantil-18",
+  "2017-195": "infantil-02",
+  "2017-196": "infantil-21",
+  "2017-197": "infantil-02",
+  "2017-198": "infantil-11",
+  "2017-199": "infantil-15",
+  "2017-200": "infantil-19",
+  "2017-201": "infantil-17",
+  "2017-202": "infantil-18",
+  "2017-204": "infantil-10",
+  "2017-206": "infantil-14",
+  "2017-208": "infantil-05",
+  "2017-209": "infantil-10",
+  "2017-210": "infantil-15",
+  "2017-211": "infantil-18",
+  "2021-034": "infantil-23",
+  "2021-035": "infantil-23",
+  "2021-036": "infantil-06",
+  "2021-037": "infantil-18",
+  "2021-038": "infantil-12",
+  "2021-043": "infantil-07",
+  "2021-044": "infantil-04",
+  "2021-047": "infantil-26",
+  "2022-043": "infantil-16",
+  "2022-044": "infantil-12",
+  "2022-074": "infantil-01",
+  "2022-078": "infantil-18",
+  "2022-097": "infantil-11",
+  "2022-138": "infantil-25",
+  "2022-183": "infantil-04",
+  "2022-184": "infantil-16",
+  "2022-185": "infantil-10",
+  "2022-187": "infantil-16",
+  "2022-189": "infantil-18",
+  "2022-190": "infantil-22",
+  "2022-191": "infantil-12",
+  "2022-192": "infantil-04",
+  "2022-193": "infantil-22",
+  "2022-194": "infantil-24",
+  "2022-195": "infantil-20",
+  "2022-196": "infantil-22",
+  "2022-197": "infantil-12",
+  "2022-201": "infantil-03",
+  "2022-207": "infantil-22",
+  "2023-027": "infantil-23",
+  "2023-028": "infantil-22",
+  "2023-029": "infantil-04",
+  "2023-030": "infantil-04",
+  "2023-060": "infantil-25",
+  "2023-061": "infantil-08",
+  "2023-078": "infantil-06",
+  "2023-138": "infantil-15",
+  "2023-139": "infantil-15",
+  "2023-141": "infantil-15",
+  "2023-145": "infantil-24",
+  "2023-146": "infantil-06",
+  "2023-147": "infantil-07",
+  "2023-148": "infantil-16",
+  "2023-149": "infantil-11",
+  "2023-151": "infantil-10",
+  "2024-027": "infantil-02",
+  "2024-030": "infantil-04",
+  "2024-031": "infantil-04",
+  "2024-032": "infantil-01",
+  "2024-081": "infantil-11",
+  "2024-144": "infantil-15",
+  "2024-167": "infantil-23",
+  "2024-168": "infantil-26",
+  "2024-169": "infantil-07",
+  "2024-170": "infantil-06",
+  "2024-171": "infantil-23",
+  "2024-172": "infantil-22",
+  "2024-173": "infantil-15",
+  "2024-175": "infantil-25",
+  "2024-176": "infantil-03",
+  "2024-177": "infantil-05",
+  "2024-178": "infantil-05",
+  "2024-179": "infantil-21",
+  "2024-180": "infantil-24",
+  "2024-182": "infantil-26",
+  "2024-183": "infantil-11",
+  "2024-184": "infantil-22",
+  "2024-185": "infantil-22",
+  "2024-187": "infantil-07",
+  "2024-188": "infantil-04",
+  "2024-189": "infantil-05",
+  "2024-190": "infantil-14",
+  "2024-191": "infantil-13",
+  "2024-209": "infantil-26",
+  "2024-210": "infantil-06",
+  "2025-029": "infantil-21",
+  "2025-032": "infantil-04",
+  "2025-168": "infantil-26",
+  "2025-169": "infantil-16",
+  "2025-170": "infantil-23",
+  "2025-173": "infantil-24",
+  "2025-174": "infantil-26",
+  "2025-175": "infantil-26",
+  "2025-176": "infantil-05",
+  "2025-177": "infantil-26",
+  "2025-179": "infantil-22",
+  "2025-181": "infantil-24",
+  "2025-182": "infantil-24",
+  "2025-183": "infantil-12",
+  "2025-184": "infantil-21",
+  "2025-185": "infantil-16",
+  "2025-186": "infantil-24",
+  "2025-187": "infantil-25",
+  "2025-188": "infantil-26",
+  "2025-189": "infantil-16",
+  "2025-190": "infantil-14",
+  "2025-191": "infantil-26",
+  "2025-193": "infantil-13",
+  "2025-194": "infantil-19",
+  "2025-197": "infantil-22",
+  "2025-199": "infantil-22",
+  "2025-200": "infantil-05",
+  "2025-210": "infantil-22",
+  "2026-034": "infantil-13",
+  "2026-035": "infantil-01",
+  "2026-036": "infantil-04",
+  "2026-037": "infantil-02",
+  "2026-038": "infantil-01",
+  "2026-039": "infantil-21",
+  "2026-040": "infantil-01",
+  "2026-166": "infantil-23",
+  "2026-167": "infantil-22",
+  "2026-168": "infantil-24",
+  "2026-169": "infantil-05",
+  "2026-170": "infantil-03",
+  "2026-171": "infantil-12",
+  "2026-172": "infantil-12",
+  "2026-173": "infantil-24",
+  "2026-174": "infantil-07",
+  "2026-175": "infantil-12",
+  "2026-177": "infantil-13",
+  "2026-178": "infantil-14",
+  "2026-179": "infantil-19",
+  "2026-180": "infantil-19",
+  "2026-181": "infantil-06",
+  "2026-182": "infantil-26",
+  "2026-183": "infantil-07",
+  "2026-184": "infantil-15",
+  "2026-185": "infantil-16",
+  "2026-186": "infantil-15",
+  "2026-187": "infantil-26",
+  "2026-188": "infantil-23",
+  "2026-189": "infantil-15",
+  "2026-190": "infantil-24",
+  "2026-191": "infantil-24",
+  "2026-192": "infantil-24",
+  "2026-205": "infantil-26"
+ }
+}

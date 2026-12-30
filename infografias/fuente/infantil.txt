@@ -1,0 +1,215 @@
+@infantil-01|Qué se evalúa|Prueba o rasgo|Dato clave
+a1=Desarrollo; a2=Conducta adaptativa; a3=Funcionamiento reflexivo; a4=Psicopatología; a5=Informantes
+b1=Battelle; b2=Bayley-III; b3=Vineland; b4=CRFS; b5=Sistema ASEBA; b6=Padres; b7=Menor
+c1=Hasta los 8 años; c2=Prematuros a los 18 meses; c3=Estados mentales propios y ajenos; c4=Internalizados y externalizados; c5=Sobrestiman lo exteriorizado; c6=Informa mejor de lo interno
+a1>b1 se mide con 8; a1>b2 se mide con 9,19; a2>b3 se mide con 10; a3>b4 se mide con 11; a4>b5 se mide con 12,17; a5>b6 incluyen 15; a5>b7 incluyen 15; b1>c1 se aplica 8; b2>c2 se usa en 9; b4>c3 valora 11; b5>c4 distingue 12; b6>c5 suelen: 3; b7>c6 en general 16
+T Grupo de Achenbach|Ejemplos
+r Internalizados|Ansiedad, depresión, quejas somáticas|20
+r Externalizados|Agresión y ruptura de normas|13,21
+@infantil-02|Bloque|Manifestación|Consecuencia o criterio
+a1=Inatención; a2=Impulsividad; a3=Hiperactividad; a4=Fallo de inhibición
+b1=Atención sostenida alterada; b2=Le cuesta organizarse; b3=Interrumpe a los demás; b4=Actividad sin objetivo; b5=Respuestas prepotentes; b6=Poca conducta gobernada por reglas
+c1=Tareas rutinarias y de vigilancia; c2=Fracaso escolar; c3=Dos o más ambientes; c4=Al menos 6 meses; c5=Negativista desafiante
+a1>b1 sobre todo 9; a1>b2 por ejemplo 7; a2>b3 por ejemplo 6; a3>b4 es 8; a4>b5 no frena 11; a4>b6 produce 12,18; b1>c1 falla más en 10; a1>c4 debe durar 3; a3>c4 debe durar 3; a3>c3 debe verse en 4; a2>c5 comorbilidad frecuente 14; b2>c2 el TDAH se une al 13
+T Manual|Edad de inicio|Autismo a la vez
+r DSM-IV|Antes de los 7 años|Excluido|20
+r DSM-5|Antes de los 12 años|Compatible|2,15
+@infantil-03|A quién|Intervención|Resultado o dato
+a1=Menor de 5 años; a2=Niño desde los 5 años; a3=Adolescente; a4=Escuela
+b1=Entrenamiento de padres; b2=Metilfenidato; b3=Terapia cognitivo-conductual; b4=Economía de fichas; b5=Tarjeta diaria
+c1=Tratamiento bien establecido; c2=Refuerzo y sobrecorrección; c3=Más activación, menos actividad; c4=Tratamiento combinado, el de mayor evidencia; c5=Une escuela y familia
+a1>b1 primero 1,12; a2>b1 también 4,6; a2>b2 si persiste el deterioro 10,13; a3>b3 si sigue con problemas 14; a4>b4 aplica 15; a4>b5 usa 16; b1>c1 en preescolares 2; b1>c2 enseña 6; b2>c3 se explica por 11; b2>c4 forma parte del 3; b3>c4 forma parte del 3,4; b5>c5 sirve para 16
+T Dato|Respuesta
+r Síntoma más resistente|Impulsividad|8
+r Neurofeedback|Entrena la actividad eléctrica cerebral|9
+@infantil-04|Aspecto|Concepto|Detalle
+a1=Teorías; a2=Alertas; a3=Lenguaje; a4=DSM-5; a5=Cuadros afines
+b1=Metarrepresentación; b2=Cognitivo-afectiva; b3=Atención conjunta ausente; b4=Sin señalar para compartir; b5=Ecolalia e inversión pronominal; b6=Niveles de gravedad; b7=Rett; b8=Desintegrativo
+c1=Impide el juego simulado; c2=Falla también la empatía; c3=De 12 a 18 meses; c4=A los 18 meses; c5=No es típica la coprolalia; c6=No están en la CIE-11; c7=Casi solo mujeres; c8=Dos años de desarrollo normal
+a1>b1 déficit central: 3; a1>b2 alternativa 5; a2>b3 es la 6; a2>b4 es estar 7; a3>b5 muestra 8; a4>b6 usa tres 11; a5>b7 incluyen 17; a5>b8 incluyen el 18; b1>c1 su falta 4; b2>c2 añade que 5; b3>c3 se vigila 6; b4>c4 se vigila 7; b5>c5 en cambio 8; b6>c6 en cambio 11; b7>c7 afecta a 17; b8>c8 exige 18
+T Rabietas|Causa
+r En el autismo|Cambios inesperados|13
+r En el TDAH|Impulsividad|13
+@infantil-05|Principio|Programa|Qué busca o usa
+a1=Análisis de conducta; a2=Trabajo con los padres; a3=Apoyo visual
+b1=Denver; b2=Conductas pivotales; b3=Intervención por antecedentes; b4=Naturalista conductual; b5=Hanen; b6=TEACCH; b7=PECS
+c1=Evidencia 1+; c2=Motivación e iniciación social; c3=Agresividad en el aula; c4=Recomendación A; c5=Padres como agentes de cambio; c6=Entorno estructurado; c7=Intercambio de imágenes
+a1>b1 es base de 1,8; a1>b2 es base de 1,4; a1>b3 es base de 1,6; a1>b4 es base de 1,2; a2>b5 es la base de 5; a3>b6 es base de 9; a3>b7 es base de 10; b1>c1 tiene 3; b2>c2 busca 4; b3>c3 se usa ante 6; b4>c4 tiene 2; b5>c5 forma a los 5; b6>c6 crea un 9; b7>c7 usa el 10
+T Cuestión|Respuesta
+r Síntomas nucleares|Ningún fármaco los trata|13
+r Contexto|Estructurado y sin errores|7
+@infantil-06|Aspecto|Contenido|Dato
+a1=Criterios del DSM-5; a2=Gravedad; a3=Causas; a4=Tratamiento
+b1=Déficit intelectual; b2=Déficit adaptativo; b3=Inicio en el desarrollo; b4=Factores orgánicos; b5=Causa desconocida; b6=Enfoque funcional
+c1=No siempre CI de 70 o menos; c2=Conceptual, social y práctico; c3=Más en los grados graves; c4=En torno al 50 %; c5=Orientación cognitivo-conductual
+a1>b1 piden 14; a1>b2 piden 14; a1>b3 piden 14; a2>b2 se fija por el 16; a3>b4 incluyen 6,8; a3>b5 a veces 7; a4>b6 se prefiere el 9; b1>c1 pero 1; b2>c2 abarca lo 15; b4>c3 pesan 6; b5>c4 ocurre 7; b6>c5 con 9
+T Grado por CI|Límites aproximados
+r Leve|De 50-55 a 70|12
+r Moderado|De 35-40 a 50-55|4,12
+r Grave|De 20-25 a 35-40|3,13
+r Profundo|Menos de 20-25|13
+@infantil-07|Trastorno|Déficit|Rasgo o dato
+a1=Comunicación social; a2=Disfasia evolutiva; a3=Disfasia adquirida; a4=Retraso simple del habla; a5=Disfemia
+b1=Pragmática; b2=Secuenciación temporal auditiva; b3=Lesión cerebral; b4=No habla; b5=Clónica; b6=Tónica
+c1=Sin conductas repetitivas; c2=Persiste en la edad adulta; c3=Lenguaje previo normal; c4=Comprende bien; c5=Repite sílabas; c6=Bloqueos con tensión; c7=Fonemas oclusivos
+a1>b1 falla la 1; a2>b2 falla la 3; a3>b3 se debe a 5; a4>b4 el niño 6; a5>b5 puede ser 7,12; a5>b6 puede ser 12; b1>c1 a diferencia del autismo 14; b2>c2 el trastorno suele 4; b3>c3 daña un 5; b4>c4 pero 6; b5>c5 es la que 7,12; b6>c6 produce 12; c6>c7 más con 8
+T Tratamiento del lenguaje|Rasgo
+r Recast|Amplía el enunciado del niño|10
+r Centrado en el terapeuta|Modelado, moldeamiento, reforzamiento|11
+@infantil-08|Tipo de dislexia|Ruta dañada|Qué falla
+a1=Superficial; a2=Fonológica; a3=Profunda; a4=Perceptivo-visual
+b1=Ruta léxica; b2=Ruta fonológica; b3=Confusión de grafías
+c1=Palabras irregulares; c2=Pseudopalabras; c3=Errores semánticos; c4=Escritura en espejo
+a1>b1 daña la 1,9; a2>b2 daña la 10; a3>b1 daña la 11; a3>b2 daña la 11; a4>b3 produce 2; b1>c1 sin ella fallan las 1,7; b2>c2 sin ella fallan las 8,10; a3>c3 produce 11; b3>c4 se une a la 2
+T Tarea|Proceso que evalúa
+r Asociar grafía y sonido|Perceptivos de la lectura|4
+r Completar una frase|Morfosintácticos de la escritura|5
+r Recuperar palabras|Léxicos de la escritura|6
+@infantil-09|Edad o cuestión|Miedo o prueba|Detalle
+a1=Primer año; a2=De 1 a 2 años y medio; a3=Preescolar; a4=Adolescencia; a5=Evaluación; a6=Mantenimiento
+b1=Alturas y extraños; b2=Animales pequeños; b3=Seres imaginarios; b4=Valoración social; b5=Aproximación conductual; b6=Prueba de tolerancia; b7=Incubación
+c1=Oscuridad, la fobia más habitual; c2=Acercamiento gradual; c3=Intensidad alta desde el inicio; c4=Efecto Napalkov; c5=Exposición breve sin daño
+a1>b1 aparecen 1,12; a2>b2 aparecen los 2; a3>b3 predominan 3; a3>c1 también la 6,13; a4>b4 preocupa la 15; a5>b5 se usa la 9; a5>b6 se usa la 11; a6>b7 se explica por 8; b5>c2 es un 9; b6>c3 usa 11; b7>c4 se une al 8; b7>c5 ocurre con 17
+T Pregunta|Respuesta
+r Miedos más intensos|Peligro y muerte|4
+r Fuera de las cinco dimensiones|Agorafóbicos|5
+@infantil-10|Técnica|En qué consiste|Uso o apoyo
+a1=Imágenes emotivas; a2=Escenificaciones emotivas; a3=Modelado participante; a4=Modelado simbólico; a5=Práctica reforzada
+b1=Desensibilización con un héroe; b2=Exposición en vivo con juego; b3=Terapeuta muestra y guía; b4=Vídeo, cuento o película
+c1=Fobia a la oscuridad; c2=Sin relajación muscular; c3=Fobias específicas; c4=Bien establecido; c5=Ansiedad ante una operación
+a1>b1 es una 4,5,6; a2>b2 es una 7,15; a3>b3 el 17; a4>b4 usa 11,16; a5>c4 está 3; b1>c1 se usa en 9; b2>c2 se hace 8; b2>c3 se usa en 7; b3>c4 está 2; b4>c1 se usa en 9,11; b4>c5 reduce la 12; a5>c1 se usa en 9
+T Imágenes o escenificaciones|Exposición
+r Imágenes emotivas|En imaginación|14
+r Escenificaciones emotivas|En vivo|15
+@infantil-11|Trastorno|Rasgo|Dato o tratamiento
+a1=Ansiedad por separación; a2=Pánico; a3=Fobia social; a4=Mutismo selectivo
+b1=Rechazo escolar; b2=Sensibilidad a la ansiedad; b3=Hablar en público; b4=Refuerzo negativo; b5=Inicio antes de los cinco años
+c1=6 meses en adultos; c2=Pánico en el adulto; c3=Escala CASI; c4=Síntomas cognitivos, más en adultos; c5=Inicio más tardío; c6=Desvanecimiento estimular; c7=Trastorno de ansiedad del DSM-5
+a1>b1 se asocia al 4; a1>c1 debe durar 1; a1>c2 se asocia al 2; a2>b2 crece con la 7; b2>c3 se mide con 6; a2>c4 presenta 8; a3>b3 lo más temido: 11; a3>c5 es la de 10; a4>b4 se mantiene por 16; a4>b5 suele tener 15; a4>c6 se trata con 17; a4>c7 es un 14
+T Trastorno|Duración mínima
+r Separación en menores|4 semanas|19
+r Mutismo selectivo|1 mes|20
+r Ansiedad social|6 meses|21
+@infantil-12|Problema|Programa o rasgo|Detalle
+a1=Ansiedad generalizada; a2=Temperamento inhibido; a3=Ansiedad infantil
+b1=Coping Cat; b2=No Worries!; b3=Cool Little Kids; b4=Barrett con la familia; b5=Niño responsable y perfeccionista
+c1=Autor: Kendall; c2=Segunda mitad de exposición; c3=Grupo de adolescentes; c4=No deriva de Wells; c5=Padres que manejan sus emociones; c6=Pasa inadvertida
+a3>b1 se trata con 1; a1>b1 se trata con 2; a1>b2 se trata con 3; a2>b3 se previene con 5; a1>b4 se trata con 9; a1>b5 se parece a un 6; b1>c1 su 1; b1>c2 dedica la 13; b2>c3 puede darse en 3; b2>c4 es falso lo contrario: 4; b4>c5 busca 9; b5>c6 por eso 6
+T Edad|Rasgo
+r Adolescentes|Más síntomas totales|7
+r Mayores de 12 años|Más fobia simple comórbida|8
+@infantil-13|Aspecto|Hallazgo|Detalle
+a1=Síntomas; a2=Sexo; a3=Padres con depresión; a4=Frente a la ansiedad; a5=Desregulación disruptiva
+b1=Irritabilidad; b2=No ganar el peso esperable; b3=Más en chicas adolescentes; b4=Apego inseguro; b5=Afecto positivo bajo; b6=Accesos de cólera
+c1=Puede sustituir a la tristeza; c2=Igual antes de la pubertad; c3=Afecta a muchas áreas; c4=Afecto negativo alto en ambas; c5=Tres o más por semana; c6=Trastorno depresivo del DSM-5
+a1>b1 destaca la 1,2; a1>b2 cuenta 5; a2>b3 hay 6; a3>b4 transmiten por 9; a3>c3 su efecto 10; a4>b5 la depresión tiene 8; a5>b6 cursa con 17; a5>c6 es un 16; b1>c1 en menores 1; b3>c2 pero 20; b5>c4 con 8; b6>c5 aparecen 17
+T Cuestión|Dato
+r Hipomanía en menores|4 días|15
+r Acuerdo entre informadores|Bajo|7
+@infantil-14|Edad|Tratamiento|Apoyo o detalle
+a1=Niños; a2=Adolescentes; a3=Programas
+b1=Terapia interpersonal con la familia; b2=Terapia cognitivo-conductual; b3=Terapia interpersonal; b4=PEAC; b5=Curso de Lewinsohn; b6=Fluoxetina
+c1=Sin tratamientos de nivel 1 o 2; c2=Bien establecida; c3=Al menos 3 meses; c4=Emoción, acción y cognición; c5=Sin automodelado; c6=Se suma a la terapia
+a1>b1 NICE, a los 8 años 7; a1>c1 siguen 1,2; a2>b2 de elección 6,12; a2>b3 también 3; a2>b6 si es grave 13; a3>b4 en niños 8; a3>b5 en adolescentes 9; b2>c2 está 1; b2>c3 individual, 6; b3>c2 está 3; b4>c4 trabaja 8; b5>c5 se da 9; b6>c6 en ese caso 13
+T NICE por edad|Recomendación
+r De 5 a 11 años|Evidencia escasa|11
+r De 12 a 18 años|Cognitivo-conductual individual|6,12
+@infantil-15|Cuadro o modelo|Rasgo|Consecuencia
+a1=Negativista desafiante; a2=Trastorno de conducta; a3=Coerción de Patterson
+b1=Enfado, desafío y venganza; b2=Castigo y control en la familia; b3=Viola derechos y normas; b4=Inicio en la infancia; b5=Padres que ceden; b6=Niño que consigue lo que quiere
+c1=6 meses, sin violar derechos; c2=Persiste en la edad adulta; c3=Más conducta suicida; c4=Refuerzo negativo; c5=Refuerzo positivo; c6=Conducta desafiante mantenida
+a1>b1 reúne 3; a1>b2 se asocia a 7; a2>b3 es el que 1,17; a2>b4 peor si hay 12,18; a3>b5 describe 9; a3>b6 describe 19; b1>c1 dura 16; b4>c2 a menudo 12; a2>c3 presenta 13; b5>c4 reciben 9,20; b6>c5 recibe 19; c4>c6 explica la 10; c5>c6 explica la 10
+T Factor de riesgo|Dato
+r Severidad parental|Más asociada en chicas|6
+r Autoeficacia|Baja en la conducta antisocial|14
+@infantil-16|Programa|Rasgo propio|Problema o matiz
+a1=Los años increíbles; a2=PCIT; a3=Barkley; a4=Triple P; a5=Modelo de Patterson
+b1=Modelado en vídeo; b2=Juego como contexto central; b3=Atención positiva y tiempo fuera; b4=Nivel universal para toda la población; b5=Entrenamiento de padres
+c1=Trastornos de conducta; c2=No es transdiagnóstico; c3=No sirve para los trastornos alimentarios; c4=Niño negativista desafiante; c5=De elección en conductas oposicionistas; c6=Cinco niveles
+a1>b1 usa 7,15; a2>b2 usa el 9; a3>b3 empieza por la 18; a4>b4 tiene un 11; a5>b5 es la base del 3; b1>c1 trata los 6; a1>c2 el programa 8; b2>c1 trata los 10; a2>c3 en cambio 10; b3>c4 se dirige al 4; a4>c6 consta de 17; b5>c5 es 1
+T Programa|Autor
+r Los años increíbles|Webster-Stratton|15
+r PCIT|Eyberg|16
+r Triple P|Sanders|17
+@infantil-17|Objetivo|Técnica|Detalle
+a1=Reducir una conducta; a2=Crear una conducta; a3=Autocontrol
+b1=Tiempo fuera; b2=Sobrecorrección; b3=Retirar la atención; b4=Refuerzo de omisión; b5=Moldeamiento; b6=Modelado simbólico; b7=Autoinstrucciones; b8=Tortuga
+c1=Un minuto por año de edad; c2=Elemento educativo; c3=Niño desobediente; c4=Conducta agresiva; c5=Aproximaciones sucesivas; c6=Timidez; c7=Empieza por el modelado cognitivo; c8=Niños pequeños
+a1>b1 con 2; a1>b2 con 4; a1>b3 con 5; a1>b4 con 6,16; a2>b5 con 7; a2>b6 con 12; a3>b7 con 8; a3>b8 con 10; b1>c1 dura 1; b2>c2 contiene un 3; b3>c3 es útil en el 5; b4>c4 se usa en la 6; b5>c5 refuerza 7; b6>c6 eficaz en la 12; b7>c7 el entrenamiento 8,13; b8>c8 se indica en 10
+T Sobrecorrección|Qué se hace
+r Restitutiva|Reparar el daño|14
+r Práctica positiva|Repetir la conducta correcta|15
+@infantil-18|Aspecto|Elemento|Dato clave
+a1=Diagnóstico; a2=Método de alarma; a3=Cama seca; a4=Entrenamiento en retención; a5=Curso
+b1=Desde los 5 años; b2=Umbral de despertar alto; b3=Despertar programado; b4=Refuerzo antes de la micción; b5=Monosintomática nocturna; b6=Primer tercio de la noche
+c1=Bien establecido; c2=Exige mucho a la familia; c3=Lo logra el 20 %; c4=Mejor pronóstico; c5=Terrores nocturnos asociados; c6=Dos veces por semana, 3 meses
+a1>b1 se hace 1; b1>c6 frecuencia: 15; a2>b2 de elección con 3; a2>c1 está 2; a3>b3 incluye el 5; b3>c2 por eso 6; a4>b4 da el 7; a4>c3 solo 8; a5>b5 si es 10; b5>c4 tiene el 10; a5>b6 los escapes, en el 11; a5>c5 comorbilidad: 13
+T Tipo|Definición
+r Primaria|Nunca hubo continencia|17
+r Secundaria|Tras un período seco|17
+@infantil-19|Aspecto|Elemento|Dato clave
+a1=Diagnóstico; a2=Tipos; a3=Tratamiento mixto; a4=Valoración
+b1=Desde los 4 años; b2=Retentiva; b3=No retentiva; b4=Parte médica; b5=Hábitos defecatorios; b6=Entrenamiento gastroileal
+c1=Un episodio al mes, 3 meses; c2=La más frecuente; c3=Conductas oposicionistas; c4=Desimpactación; c5=Condicionamiento operante; c6=Estímulos fisiológicos; c7=Posible abuso o maltrato
+a1>b1 se hace 1; b1>c1 y exige 1; a2>b2 es una 9; a2>b3 es otra 10; b2>c2 es 2; b3>c3 se asocia a 10; a3>b4 incluye 3; a3>b5 incluye 3,5; a3>b6 puede usar el 7; b4>c4 empieza por la 4,11; b5>c5 se basa en el 5; b6>c6 maneja 7; a4>c7 vigilar 8
+T Pregunta|Respuesta
+r Castigo por mancharse|No forma parte|6
+r Momento para sentarse|Tras las comidas|11
+@infantil-20|Problema|Fase o causa|Tratamiento o rasgo
+a1=Pesadillas; a2=Terrores nocturnos; a3=Sonambulismo; a4=Insomnio antes de los 5 años
+b1=Sueño MOR; b2=Sueño lento profundo; b3=Hábitos incorrectos
+c1=Ensayo en imaginación; c2=Recuerda el sueño; c3=Apenas responde al despertarlo; c4=Despertares programados; c5=La parasomnia más frecuente
+a1>b1 aparecen en 1; a2>b2 aparecen en 2; a3>b2 aparece en 12; a4>b3 se debe a 8; a1>c1 se tratan con 5; a1>c5 son 4; a1>c2 el niño 10; a2>c3 el niño 3; a3>c4 se trata con 7
+T Cuadro|Momento de la noche|Recuerdo
+r Pesadilla|Segunda mitad|Sí|10
+r Terror nocturno|Primer tercio|No|11
+@infantil-21|Trastorno|Tratamiento o rasgo|Detalle
+a1=Tics; a2=Tourette; a3=TOC infantil; a4=Bruxismo
+b1=Inversión del hábito; b2=CBIT; b3=Exposición con prevención de respuesta; b4=Acomodación familiar; b5=Reaseguración; b6=Más de un año de tics
+c1=Respuesta competitiva; c2=Conciencia y apoyo social; c3=Relajación y análisis funcional; c4=Mantiene el problema; c5=Preguntar una y otra vez
+a1>b1 de elección 1; a1>b2 también 3; a4>b1 se trata con 4; a2>b6 exige 5; a2>b3 se ha tratado con 6; a3>b3 de elección 7; a3>b4 hay que valorar 8; a3>b5 puede haber 10; b1>c1 enseña una 2; b1>c2 incluye 2; b2>c3 añade 3; b4>c4 cuando existe 17; b5>c5 consiste en 10
+T No es|Por qué
+r Ritual evolutivo como TOC|No interfiere|11
+r Detención de pensamiento en el TOC|Resultó ineficaz|12
+@infantil-22|Aspecto|Elemento|Detalle
+a1=Menores de 6 años; a2=Desde los 6 años; a3=Abuso sexual; a4=Tratamiento; a5=Trauma grave
+b1=Intrusiones en el juego; b2=Pesadillas inespecíficas; b3=Conducta sexual inapropiada; b4=Deblinger y Heflin; b5=Terapia centrada en el trauma; b6=Claves traumáticas; b7=Disociación estructural
+c1=Pueden no angustiar; c2=No es criterio diagnóstico; c3=Afrontamiento y expresión emocional; c4=Mayor apoyo empírico; c5=Empieza con psicoeducación; c6=Exposición a estímulos clave; c7=Estabilizar, procesar, integrar
+a1>b1 muestran 5; b1>c1 y 5; a1>b2 pueden tener 6; a2>b1 también 7; a3>b3 puede causar 12; b3>c2 pero 12; a3>b4 se trata con 11; b4>c3 entrena 11; a4>b5 de elección 1; b5>c4 tiene el 1; b5>c5 la intervención 4; a4>b6 otra opción 13; b6>c6 usa la 13; a5>b7 se trata según 16; b7>c7 propone 16
+T Síntomas desde los 6 años|Mínimo
+r Intrusión y evitación|1 de cada uno|10
+r Cognitivos o de ánimo|2|10
+r Alerta|2|10
+@infantil-23|Origen o base|Trastorno o terapia|Rasgo
+a1=Negligencia grave; a2=Teoría del apego; a3=Vínculo entre padres e hijo
+b1=Apego reactivo; b2=Relación social desinhibida; b3=Mentalización para niños; b4=Padres-infante (PIP); b5=Padres-hijos de Lieberman
+c1=No busca consuelo; c2=Puede crear apegos selectivos; c3=Mejora con cuidados estables; c4=Se acerca a desconocidos; c5=Puede persistir; c6=Conflictos no resueltos de los padres; c7=Narrativa conjunta del trauma
+a1>b1 puede causar, rara vez, 2,5; a1>b2 puede causar 2; a2>b3 es la base de 6; a3>b4 se trabaja en 7; a3>b5 se trabaja en 8; b1>c1 el niño 9; b1>c2 el niño 4; b1>c3 a menudo 12; b2>c4 el niño 3,10; b2>c5 el cuadro 13; b4>c6 aborda 7; b5>c7 crea una 8
+T Criterio común|Dato
+r Edad de desarrollo mínima|9 meses|11
+r Grupo diagnóstico|Trauma y factores de estrés|1
+@infantil-24|Problema|Intervención o modelo|Detalle
+a1=Autolesiones; a2=Personalidad límite; a3=Conducta suicida; a4=Consumo de sustancias
+b1=DBT-A; b2=Modelo de Nock y Prinstein; b3=Participación familiar; b4=Terapia familiar funcional; b5=Absentismo y abandono escolar
+c1=Miller y Rathus; c2=Sendero del medio; c3=La desesperanza modera el efecto; c4=Cuatro funciones; c5=Avance más rápido en chicas; c6=La conducta tiene una función
+a1>b1 mayor evidencia 1; a2>b1 en grupo 6; a1>b2 se explican con el 8; a3>b3 exige 7; a3>b5 tiene como riesgo 9; a4>b4 se trata con 12; a4>c5 muestra un 10; b1>c1 la adaptaron 2; b1>c2 añade el 3; b1>c3 en ella 5; b2>c4 distingue 8; b4>c6 supone que 12
+T Función de la autolesión|Origen
+r Automática|En la propia persona|15,16
+r Social|En los demás|15
+@infantil-25|Trastorno|Intervención o rasgo|Detalle
+a1=Anorexia; a2=Bulimia; a3=Pica; a4=Rumiación
+b1=Terapia basada en la familia; b2=Tratamiento ambulatorio; b3=Ingreso hospitalario; b4=Exposición al espejo; b5=Terapia de Fairburn; b6=Práctica masiva; b7=Déficit de cinc
+c1=Control inicial de los padres; c2=Independencia saludable; c3=Índice de masa corporal de 14; c4=Imagen corporal distorsionada; c5=Pesarse una vez por semana; c6=Primera opción si no es grave
+a1>b1 se trata con 1; a1>b2 se trata con 4; a1>b3 a veces 3; a1>b4 se trata con 6; a2>b5 se trata con 7; a3>b7 se asocia a 9; a4>b6 se ha tratado con 8; b1>c1 empieza por 2,12; b1>c2 termina en 2; b2>c6 es la 4; b3>c3 en el examen, con 3; b4>c4 corrige la 6; b5>c5 incluye 7
+T Trastorno de la ingestión|Dato
+r Pica|No antes de los 2 años|14
+r Pica y rumiación|1 mes de duración|13
+@infantil-26|Aspecto|Elemento|Detalle
+a1=Duelo; a2=Esquizofrenia infantil; a3=Proceso terapéutico; a4=Enfoques modulares
+b1=De 6 a 9 años; b2=Duelo del cuidador; b3=Volver pronto al colegio; b4=Inicio antes de los 12-13 años; b5=Adultos significativos; b6=Confidencialidad limitada; b7=Chorpita y Weisz; b8=Protocolo Unificado
+c1=Irreversible, pero ajena; c2=Protege al menor; c3=Comienzo insidioso; c4=Aceptan mejor sumar lo positivo; c5=Módulos según gravedad; c6=Habilidades de detective
+a1>b1 en niños 12; b1>c1 la muerte es 12,19; a1>b2 importa el 11; b2>c2 bien elaborado 11; a1>b3 conviene 13; a2>b4 puede tener 16; b4>c3 con 16; a3>b5 implica a 1; b5>c4 los padres 3; a3>b6 exige explicar la 4,21; a4>b7 incluyen el de 8; b7>c5 eligen 8; a4>b8 incluyen el 9; b8>c6 enseña 9
+T Edad|Idea de la muerte
+r Antes de los 5 años|Reversible|18
+r De 6 a 9 años|Irreversible, pero ajena|19
+r Desde los 9 o 10 años|Universal|20

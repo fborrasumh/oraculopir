@@ -33,6 +33,38 @@
    "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
    "revisada": false,
    "aviso": ""
+  },
+  "2009-112": {
+   "estado": "desactualizada",
+   "nota": "La Ley Orgánica 8/2021 (artículo 11) considera el llamado síndrome de alienación parental un planteamiento sin aval científico y obliga a impedir que se tenga en cuenta.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2010-167": {
+   "estado": "desactualizada",
+   "nota": "La Ley Orgánica 8/2021 (artículo 11) considera el llamado síndrome de alienación parental un planteamiento sin aval científico y obliga a impedir que se tenga en cuenta.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2012-050": {
+   "estado": "discutible",
+   "nota": "El PIR 2026 recoge que ningún tratamiento alcanza hoy el nivel 1 o 2 de apoyo empírico en la depresión infantil; la terapia cognitivo-conductual está bien establecida en la adolescente.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2016-090": {
+   "estado": "discutible",
+   "nota": "El PIR 2026 recoge que ningún tratamiento alcanza hoy el nivel 1 o 2 de apoyo empírico en la depresión infantil; la terapia cognitivo-conductual está bien establecida en la adolescente.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
   }
  }
 }
