@@ -1,0 +1,1091 @@
+{
+ "asig": "psicofarmacologia",
+ "temas": [
+  {
+   "id": "psicofarmacologia-01",
+   "nombre": "Tolerancia, abstinencia y dependencia",
+   "resumen": "Cómo se adapta el organismo a una droga. El PIR pide la definición de tolerancia casi en cada bloque de años y sus variantes: cruzada, farmacológica e invertida.",
+   "hechos": [
+    {
+     "texto": "La tolerancia es la menor respuesta a la misma cantidad de droga, o la necesidad de más dosis para lograr el mismo efecto.",
+     "preguntas": [
+      "2012-079",
+      "2015-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tolerancia farmacológica aparece cuando las neuronas se adaptan a la droga, por ejemplo con receptores menos sensibles.",
+     "preguntas": [
+      "2009-047",
+      "2014-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tolerancia cruzada explica que una persona dependiente del alcohol no se sede con la dosis habitual de un barbitúrico.",
+     "preguntas": [
+      "2010-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potencial adictivo es la propensión de una sustancia a producir dependencia en quienes la consumen.",
+     "preguntas": [
+      "2017-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El temblor distal de las manos es característico de la abstinencia de alcohol.",
+     "preguntas": [
+      "2021-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la abstinencia de alcohol aumenta el sueño MOR.",
+     "preguntas": [
+      "2010-086"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de tolerancia",
+     "puntos": [
+      "Metabólica: el hígado elimina la droga más deprisa.",
+      "Farmacológica o funcional: el sistema nervioso responde menos a la misma concentración.",
+      "Conductual o condicionada: la persona aprende a compensar los efectos en un contexto conocido.",
+      "Invertida o sensibilización: el efecto crece con el consumo repetido.",
+      "Cruzada: la tolerancia a una sustancia se extiende a otra de efecto parecido."
+     ]
+    },
+    {
+     "titulo": "Abstinencia",
+     "puntos": [
+      "Sus síntomas suelen ser opuestos a los efectos de la droga.",
+      "La abstinencia grave de alcohol puede cursar con convulsiones y delirium tremens.",
+      "La abstinencia de alcohol y la de benzodiacepinas pueden ser mortales sin tratamiento."
+     ]
+    },
+    {
+     "titulo": "Trampas del PIR",
+     "puntos": [
+      "«Tolerancia» describe el efecto que baja; «abstinencia», lo que aparece al dejar la droga.",
+      "El DSM-5 ya no separa abuso y dependencia: usa un solo trastorno por consumo de sustancias con grados de gravedad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es la tolerancia a una droga?",
+     "r": "La menor respuesta a la misma dosis, o la necesidad de más dosis para el mismo efecto"
+    },
+    {
+     "p": "Las neuronas se adaptan a la presencia de la droga: ¿qué tolerancia es?",
+     "r": "Tolerancia farmacológica"
+    },
+    {
+     "p": "¿Por qué un barbitúrico seda poco a una persona dependiente del alcohol?",
+     "r": "Por tolerancia cruzada"
+    },
+    {
+     "p": "¿Qué le ocurre al sueño MOR en la abstinencia de alcohol?",
+     "r": "Aumenta"
+    },
+    {
+     "p": "Signo motor típico de la abstinencia de alcohol",
+     "r": "Temblor distal de las manos"
+    },
+    {
+     "p": "¿Qué es el potencial adictivo?",
+     "r": "La propensión de una sustancia a producir dependencia"
+    }
+   ]
+  },
+  {
+   "id": "psicofarmacologia-02",
+   "nombre": "Drogas: mecanismos y efectos",
+   "resumen": "Sobre qué receptores actúa cada droga y qué signos deja. Se repiten la cafeína, el alcohol y los opiáceos.",
+   "hechos": [
+    {
+     "texto": "Las anfetaminas son reforzantes porque son agonistas dopaminérgicos.",
+     "preguntas": [
+      "2015-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El alcohol es depresor: es agonista de los receptores GABA-A y antagonista de los receptores NMDA.",
+     "preguntas": [
+      "2015-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estreñimiento es frecuente en el consumo de heroína.",
+     "preguntas": [
+      "2015-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los fentanilos son de 50 a 100 veces más potentes que la morfina.",
+     "preguntas": [
+      "2021-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las xantinas incluyen la cafeína y la teofilina.",
+     "preguntas": [
+      "2015-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Más de 400 mg de cafeína al día tienen, en general, efectos negativos en adultos sanos.",
+     "preguntas": [
+      "2022-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un consumo cercano a un gramo diario de cafeína puede causar espasmos musculares, divagación del pensamiento, arritmia y agitación.",
+     "preguntas": [
+      "2021-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tabaco no produce por sí mismo síntomas psicóticos, al contrario que el cannabis, los inhalantes y los alucinógenos.",
+     "preguntas": [
+      "2017-090"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Grupos de drogas",
+     "puntos": [
+      "Depresoras: alcohol, benzodiacepinas, barbitúricos y opiáceos.",
+      "Estimulantes: cocaína, anfetaminas, nicotina y cafeína.",
+      "Perturbadoras: LSD, mescalina y, según el autor, cannabis."
+     ]
+    },
+    {
+     "titulo": "Mecanismos que conviene fijar",
+     "puntos": [
+      "La cocaína bloquea la recaptación de dopamina.",
+      "Las anfetaminas, además, liberan dopamina.",
+      "Los opiáceos activan sobre todo los receptores mu.",
+      "La nicotina activa los receptores nicotínicos de la acetilcolina.",
+      "La cafeína bloquea los receptores de adenosina.",
+      "El LSD actúa sobre los receptores 5-HT2A de la serotonina."
+     ]
+    },
+    {
+     "titulo": "Signos de intoxicación",
+     "puntos": [
+      "Opiáceos: miosis, sedación y depresión respiratoria.",
+      "Estimulantes: midriasis, taquicardia e hipertensión."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Mecanismo depresor del alcohol",
+     "r": "Agonista GABA-A y antagonista NMDA"
+    },
+    {
+     "p": "¿Por qué son reforzantes las anfetaminas?",
+     "r": "Porque son agonistas dopaminérgicos"
+    },
+    {
+     "p": "¿Cuánto más potente que la morfina es un fentanilo?",
+     "r": "De 50 a 100 veces"
+    },
+    {
+     "p": "¿Qué grupo forman la cafeína y la teofilina?",
+     "r": "Las xantinas"
+    },
+    {
+     "p": "¿A partir de qué cantidad diaria se considera perjudicial la cafeína en un adulto sano?",
+     "r": "A partir de 400 mg"
+    },
+    {
+     "p": "Droga que causa estreñimiento con frecuencia",
+     "r": "La heroína"
+    },
+    {
+     "p": "¿Qué droga legal no causa por sí misma síntomas psicóticos?",
+     "r": "El tabaco"
+    }
+   ]
+  },
+  {
+   "id": "psicofarmacologia-03",
+   "nombre": "Fármacos en el tratamiento de las adicciones",
+   "resumen": "El examen une fármaco y principio de aprendizaje: interdictores con condicionamiento aversivo y antagonistas con extinción.",
+   "hechos": [
+    {
+     "texto": "El disulfiram se usa en la terapia aversiva de las personas dependientes del alcohol.",
+     "preguntas": [
+      "2009-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El disulfiram y la cianamida cálcica producen un condicionamiento aversivo si la persona bebe alcohol.",
+     "preguntas": [
+      "2021-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los antagonistas opiáceos, como la naltrexona, bloquean los efectos subjetivos de la heroína y llevan a la extinción del consumo.",
+     "preguntas": [
+      "2010-122",
+      "2021-171"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Interdictores del alcohol",
+     "puntos": [
+      "Bloquean la aldehído-deshidrogenasa y el acetaldehído se acumula.",
+      "Si la persona bebe, aparecen rubor, náuseas, palpitaciones e hipotensión.",
+      "No reducen el deseo de beber ni la abstinencia."
+     ]
+    },
+    {
+     "titulo": "Opiáceos",
+     "puntos": [
+      "La metadona es un agonista: evita la abstinencia y sirve para el mantenimiento.",
+      "La buprenorfina es un agonista parcial.",
+      "La naltrexona exige desintoxicación previa: si queda opiáceo, precipita la abstinencia.",
+      "La naloxona revierte la sobredosis."
+     ]
+    },
+    {
+     "titulo": "Otras indicaciones",
+     "puntos": [
+      "La naltrexona y el acamprosato también se usan para prevenir la recaída en el alcohol.",
+      "En el tabaquismo se usan la terapia sustitutiva con nicotina, el bupropión y la vareniclina."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué principio de aprendizaje explica el efecto del disulfiram?",
+     "r": "El condicionamiento aversivo"
+    },
+    {
+     "p": "¿Por qué mecanismo reduce la naltrexona el consumo de heroína?",
+     "r": "Por extinción: bloquea los efectos subjetivos de la droga"
+    },
+    {
+     "p": "Dos interdictores del alcohol",
+     "r": "Disulfiram y cianamida cálcica"
+    },
+    {
+     "p": "¿Qué ocurre si se da naltrexona a quien aún consume opiáceos?",
+     "r": "Se precipita la abstinencia"
+    },
+    {
+     "p": "Agonista opiáceo usado como mantenimiento",
+     "r": "La metadona"
+    }
+   ]
+  },
+  {
+   "id": "psicofarmacologia-04",
+   "nombre": "Ansiolíticos y trastornos de ansiedad",
+   "resumen": "Mecanismo y límites de las benzodiacepinas, y qué fármaco corresponde a cada trastorno. El criterio ha cambiado: antes se daban por principales y hoy la primera línea son los antidepresivos.",
+   "hechos": [
+    {
+     "texto": "Las benzodiacepinas reducen la ansiedad porque actúan como agonistas de los receptores GABA.",
+     "preguntas": [
+      "2014-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No conviene usar las benzodiacepinas más allá de un período breve, de 2 a 4 semanas.",
+     "preguntas": [
+      "2025-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El insomnio de rebote aparece al suprimir el tratamiento con benzodiacepinas.",
+     "preguntas": [
+      "2010-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los inhibidores selectivos de la recaptación de serotonina (ISRS) son un tratamiento de primera línea en la ansiedad generalizada.",
+     "preguntas": [
+      "2016-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El alprazolam no está indicado a largo plazo en la ansiedad generalizada; sí lo están pregabalina, venlafaxina, escitalopram y duloxetina.",
+     "preguntas": [
+      "2014-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según las respuestas oficiales antiguas, las benzodiacepinas eran los fármacos más usados en la ansiedad.",
+     "preguntas": [
+      "2012-133",
+      "2013-042"
+     ],
+     "nota": "Criterio superado como recomendación. La guía NICE ofrece primero un ISRS y limita las benzodiacepinas a crisis breves."
+    },
+    {
+     "texto": "La fobia específica no tiene un tratamiento farmacológico de elección.",
+     "preguntas": [
+      "2014-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las fobias específicas, el fármaco aporta poco frente a la exposición.",
+     "preguntas": [
+      "2012-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la ansiedad por separación, los fármacos de elección son los antidepresivos.",
+     "preguntas": [
+      "2016-081"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Benzodiacepinas",
+     "puntos": [
+      "Son moduladores alostéricos positivos del receptor GABA-A: aumentan el efecto del GABA. El examen lo resume como «agonistas GABA».",
+      "Vida media corta, como alprazolam o lorazepam: más rebote y más dependencia.",
+      "Vida media larga, como diazepam: más acumulación, con riesgo de caídas en personas mayores.",
+      "El uso crónico se relaciona con dependencia, caídas y peor rendimiento cognitivo.",
+      "La retirada debe ser gradual."
+     ]
+    },
+    {
+     "titulo": "Otros fármacos",
+     "puntos": [
+      "La buspirona es agonista parcial 5-HT1A: tarda semanas en actuar y no crea dependencia.",
+      "La pregabalina reduce la entrada de calcio en la neurona.",
+      "Los betabloqueantes alivian los síntomas físicos en la ansiedad de actuación."
+     ]
+    },
+    {
+     "titulo": "Elección por trastorno",
+     "puntos": [
+      "Pánico, ansiedad social y ansiedad generalizada: ISRS o venlafaxina.",
+      "Fobia específica: exposición, sin fármaco."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía NICE de ansiedad generalizada solo admite benzodiacepinas como medida breve en una crisis. Si la persona prefiere medicación, se ofrece un ISRS.",
+     "fuente": "NICE CG113 · información para el público",
+     "url": "https://nice.org.uk/guidance/cg113/ifp/chapter/What-treatments-should-I-be-offered-for-GAD",
+     "anio": 2020
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Sobre qué receptores actúan las benzodiacepinas?",
+     "r": "Sobre los receptores GABA"
+    },
+    {
+     "p": "Duración máxima recomendada de las benzodiacepinas",
+     "r": "De 2 a 4 semanas"
+    },
+    {
+     "p": "¿Qué causa el insomnio de rebote?",
+     "r": "Suprimir el tratamiento con benzodiacepinas"
+    },
+    {
+     "p": "Primera línea farmacológica en la ansiedad generalizada",
+     "r": "Un ISRS"
+    },
+    {
+     "p": "¿Qué trastorno de ansiedad no tiene fármaco de elección?",
+     "r": "La fobia específica"
+    },
+    {
+     "p": "Fármacos de elección en la ansiedad por separación",
+     "r": "Los antidepresivos"
+    },
+    {
+     "p": "¿Está indicado el alprazolam a largo plazo en la ansiedad generalizada?",
+     "r": "No"
+    }
+   ]
+  },
+  {
+   "id": "psicofarmacologia-05",
+   "nombre": "Fármacos en el trastorno obsesivo-compulsivo",
+   "resumen": "Todo gira en torno a la serotonina: ISRS o clomipramina, a dosis más altas que en la depresión.",
+   "hechos": [
+    {
+     "texto": "El tratamiento farmacológico eficaz del TOC se basa en inhibir la recaptación de serotonina.",
+     "preguntas": [
+      "2009-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ISRS son el principal tratamiento farmacológico del TOC.",
+     "preguntas": [
+      "2014-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clomipramina está indicada en el TOC.",
+     "preguntas": [
+      "2014-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el TOC se usan dosis de antidepresivo más altas que en la depresión.",
+     "preguntas": [
+      "2011-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La medicación es especialmente útil en el TOC cuando hay un nivel alto de depresión.",
+     "preguntas": [
+      "2011-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ansiolíticos reducen la ansiedad en el TOC, pero no actúan sobre las obsesiones ni las compulsiones.",
+     "preguntas": [
+      "2013-140"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pauta",
+     "puntos": [
+      "Primera opción: un ISRS, como fluoxetina, fluvoxamina, paroxetina o sertralina.",
+      "La clomipramina es un tricíclico de acción sobre todo serotoninérgica. Se reserva por sus efectos anticolinérgicos y cardiacos.",
+      "La respuesta es lenta: se valora tras unas 12 semanas a dosis plena.",
+      "Si la respuesta es parcial, puede añadirse un antipsicótico a dosis baja."
+     ]
+    },
+    {
+     "titulo": "Relación con la terapia psicológica",
+     "puntos": [
+      "El tratamiento psicológico de elección es la exposición con prevención de respuesta.",
+      "Los ansiolíticos pueden interferir con la exposición, porque reducen la ansiedad que debe habituarse.",
+      "Al retirar el fármaco, las recaídas son más frecuentes que tras la exposición."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué recaptación hay que inhibir para tratar el TOC?",
+     "r": "La de serotonina"
+    },
+    {
+     "p": "Dosis de antidepresivo en el TOC frente a la depresión",
+     "r": "Más altas"
+    },
+    {
+     "p": "Antidepresivo tricíclico indicado en el TOC",
+     "r": "La clomipramina"
+    },
+    {
+     "p": "¿Qué hacen los ansiolíticos en el TOC?",
+     "r": "Reducen la ansiedad, sin efecto sobre obsesiones y compulsiones"
+    },
+    {
+     "p": "¿Cuándo es más útil la medicación en el TOC?",
+     "r": "Cuando hay un nivel alto de depresión"
+    }
+   ]
+  },
+  {
+   "id": "psicofarmacologia-06",
+   "nombre": "Antidepresivos",
+   "resumen": "Clases, eficacia comparada y efectos secundarios. La idea que más se repite: tricíclicos e ISRS son igual de eficaces, pero los ISRS se toleran mejor.",
+   "hechos": [
+    {
+     "texto": "Los tricíclicos son tan eficaces como los ISRS en la depresión mayor.",
+     "preguntas": [
+      "2017-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ventaja de los ISRS sobre los tricíclicos es que tienen menos efectos secundarios.",
+     "preguntas": [
+      "2014-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los efectos anticolinérgicos de los tricíclicos y tetracíclicos son sequedad de boca, visión borrosa y estreñimiento.",
+     "preguntas": [
+      "2011-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La imipramina es un antidepresivo clásico o de primera generación.",
+     "preguntas": [
+      "2017-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La venlafaxina inhibe la recaptación de serotonina y de noradrenalina.",
+     "preguntas": [
+      "2021-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los antidepresivos son eficaces en torno al 50 % de los pacientes, y el placebo, en torno al 30 %.",
+     "preguntas": [
+      "2015-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fluoxetina es el antidepresivo de elección en la depresión mayor de la infancia y la adolescencia.",
+     "preguntas": [
+      "2012-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la bulimia, los antidepresivos parecen actuar por mecanismos distintos sobre los síntomas depresivos y sobre los bulímicos.",
+     "preguntas": [
+      "2021-165"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clases",
+     "puntos": [
+      "Primera generación: tricíclicos (imipramina, clomipramina, amitriptilina) e IMAO (fenelzina, tranilcipromina).",
+      "ISRS: fluoxetina, paroxetina, sertralina, citalopram, escitalopram y fluvoxamina.",
+      "Duales o IRSN: venlafaxina y duloxetina.",
+      "Otros: mirtazapina, bupropión, trazodona y agomelatina."
+     ]
+    },
+    {
+     "titulo": "Efectos secundarios",
+     "puntos": [
+      "ISRS: náuseas, insomnio y disfunción sexual.",
+      "Tricíclicos: además de los anticolinérgicos, sedación, hipotensión ortostática y arritmias en sobredosis.",
+      "IMAO: crisis hipertensiva si se toman alimentos ricos en tiramina."
+     ]
+    },
+    {
+     "titulo": "Uso clínico",
+     "puntos": [
+      "El efecto antidepresivo tarda entre 2 y 4 semanas.",
+      "Hay que vigilar la ideación suicida en menores y jóvenes, sobre todo al empezar.",
+      "En la bulimia, la fluoxetina se usa a 60 mg diarios, más que en la depresión.",
+      "El efecto en la bulimia no depende de que haya depresión previa."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es más eficaz en la depresión, un tricíclico o un ISRS?",
+     "r": "Son igual de eficaces"
+    },
+    {
+     "p": "Ventaja principal de los ISRS",
+     "r": "Menos efectos secundarios que los tricíclicos"
+    },
+    {
+     "p": "Tres efectos anticolinérgicos",
+     "r": "Sequedad de boca, visión borrosa y estreñimiento"
+    },
+    {
+     "p": "Antidepresivo de elección en niños y adolescentes",
+     "r": "La fluoxetina"
+    },
+    {
+     "p": "¿Qué recaptaciones inhibe la venlafaxina?",
+     "r": "Serotonina y noradrenalina"
+    },
+    {
+     "p": "Eficacia aproximada de antidepresivo y placebo según el PIR",
+     "r": "50 % y 30 %"
+    },
+    {
+     "p": "Un antidepresivo de primera generación",
+     "r": "La imipramina"
+    }
+   ]
+  },
+  {
+   "id": "psicofarmacologia-07",
+   "nombre": "Litio y trastorno bipolar",
+   "resumen": "El litio es la respuesta en cinco exámenes. Lo demás consiste en reconocer qué fármaco no es para el trastorno bipolar.",
+   "hechos": [
+    {
+     "texto": "El litio es el tratamiento de mantenimiento con mejores resultados en el trastorno bipolar.",
+     "preguntas": [
+      "2009-141",
+      "2011-174",
+      "2015-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El litio está indicado en la fase aguda y en el mantenimiento del trastorno bipolar.",
+     "preguntas": [
+      "2010-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El litio es el fármaco más utilizado en el trastorno bipolar.",
+     "preguntas": [
+      "2017-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La venlafaxina no está indicada en el trastorno bipolar; sí lo están los estabilizadores, los antipsicóticos atípicos y los antiepilépticos.",
+     "preguntas": [
+      "2022-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El clordiazepóxido, una benzodiacepina, no es un fármaco para el trastorno bipolar.",
+     "preguntas": [
+      "2023-152"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Litio",
+     "puntos": [
+      "Tiene un margen terapéutico estrecho: exige controlar la litemia.",
+      "También se vigilan la función renal y la tiroidea.",
+      "Signos de intoxicación: temblor grueso, vómitos, ataxia y confusión.",
+      "Se le reconoce un efecto protector frente al suicidio."
+     ]
+    },
+    {
+     "titulo": "Alternativas",
+     "puntos": [
+      "Antiepilépticos: valproato, carbamazepina, oxcarbazepina y lamotrigina.",
+      "La lamotrigina previene sobre todo las fases depresivas.",
+      "El valproato es teratógeno: se evita en mujeres que pueden quedarse embarazadas.",
+      "Antipsicóticos atípicos: quetiapina, olanzapina y aripiprazol."
+     ]
+    },
+    {
+     "titulo": "Riesgo de los antidepresivos",
+     "puntos": [
+      "Un antidepresivo sin estabilizador puede provocar un viraje a manía.",
+      "El riesgo de viraje es mayor con los tricíclicos y con la venlafaxina."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Fármaco de mantenimiento de elección en el trastorno bipolar",
+     "r": "El litio"
+    },
+    {
+     "p": "¿En qué fases del trastorno bipolar se usa el litio?",
+     "r": "En la aguda y en el mantenimiento"
+    },
+    {
+     "p": "¿Por qué no se indica la venlafaxina en el trastorno bipolar?",
+     "r": "Es un antidepresivo y puede provocar un viraje a manía"
+    },
+    {
+     "p": "¿Qué control exige el litio por su margen estrecho?",
+     "r": "La litemia"
+    },
+    {
+     "p": "Antiepiléptico útil para prevenir las fases depresivas",
+     "r": "La lamotrigina"
+    }
+   ]
+  },
+  {
+   "id": "psicofarmacologia-08",
+   "nombre": "Antipsicóticos",
+   "resumen": "Diferencias entre típicos y atípicos, efectos motores y papel de la clozapina.",
+   "hechos": [
+    {
+     "texto": "Los antipsicóticos de segunda generación se recomiendan al inicio porque se toleran mejor y dan menos riesgo de discinesia tardía.",
+     "preguntas": [
+      "2016-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los atípicos suelen reducir tanto los síntomas positivos como los negativos.",
+     "preguntas": [
+      "2016-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clozapina es un antipsicótico.",
+     "preguntas": [
+      "2014-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clozapina es el más efectivo en los síntomas positivos resistentes y tiene un posible efecto antisuicida.",
+     "preguntas": [
+      "2021-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre el 30 y el 50 % de las personas tratadas con antipsicóticos siguen con dificultades por los síntomas.",
+     "preguntas": [
+      "2014-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras recuperarse de un primer episodio psicótico, la medicación se mantiene al menos dos años.",
+     "preguntas": [
+      "2016-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acatisia es la incapacidad de estar quieto, con deambulación y movimientos de las piernas.",
+     "preguntas": [
+      "2012-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La discinesia tardía puede aparecer tras un consumo prolongado de fenotiacinas.",
+     "preguntas": [
+      "2014-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para la plantilla de 2023, el efecto secundario más frecuente del aripiprazol en la esquizofrenia es la hipercolesterolemia.",
+     "preguntas": [
+      "2023-153"
+     ],
+     "nota": "Respuesta discutible. El aripiprazol destaca por su bajo riesgo metabólico y sus efectos típicos son la acatisia y otros síntomas extrapiramidales."
+    },
+    {
+     "texto": "La venlafaxina no se usa para los síntomas psicóticos: es un antidepresivo.",
+     "preguntas": [
+      "2015-190"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mecanismo",
+     "puntos": [
+      "Los típicos bloquean los receptores D2. Mejoran los síntomas positivos por la vía mesolímbica.",
+      "Los atípicos bloquean además los receptores 5-HT2A.",
+      "El aripiprazol es agonista parcial D2.",
+      "El bloqueo de la vía nigroestriada causa los síntomas extrapiramidales; el de la tuberoinfundibular, prolactina alta."
+     ]
+    },
+    {
+     "titulo": "Efectos motores por orden de aparición",
+     "puntos": [
+      "Distonía aguda: horas o días.",
+      "Acatisia y parkinsonismo: días o semanas.",
+      "Discinesia tardía: meses o años. Afecta a boca, lengua y cara."
+     ]
+    },
+    {
+     "titulo": "Riesgos graves",
+     "puntos": [
+      "Clozapina: agranulocitosis; exige hemogramas periódicos.",
+      "Olanzapina y clozapina: aumento de peso y síndrome metabólico.",
+      "Síndrome neuroléptico maligno: fiebre, rigidez y confusión."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Estados Unidos aprobó en 2024 xanomelina con trospio (Cobenfy) para la esquizofrenia en adultos. Es el primer antipsicótico dirigido a receptores colinérgicos y no a los de dopamina.",
+     "fuente": "FDA 2024",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-drug-new-mechanism-action-treatment-schizophrenia",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Antipsicótico de elección en la esquizofrenia resistente",
+     "r": "La clozapina"
+    },
+    {
+     "p": "¿Qué es la acatisia?",
+     "r": "Incapacidad de estar quieto, con deambulación y movimientos de las piernas"
+    },
+    {
+     "p": "Trastorno motor tras años de fenotiacinas",
+     "r": "La discinesia tardía"
+    },
+    {
+     "p": "Duración mínima del antipsicótico tras un primer episodio",
+     "r": "Dos años"
+    },
+    {
+     "p": "Ventaja de los antipsicóticos de segunda generación",
+     "r": "Mejor tolerancia y menos discinesia tardía"
+    },
+    {
+     "p": "¿Qué porcentaje sigue con dificultades pese al antipsicótico?",
+     "r": "Entre el 30 y el 50 %"
+    },
+    {
+     "p": "¿Qué riesgo hematológico obliga a vigilar la clozapina?",
+     "r": "La agranulocitosis"
+    }
+   ]
+  },
+  {
+   "id": "psicofarmacologia-09",
+   "nombre": "TDAH y demencias",
+   "resumen": "Estimulantes en el TDAH e inhibidores de la acetilcolinesterasa en el alzhéimer: mecanismo, efectos y límites.",
+   "hechos": [
+    {
+     "texto": "Los estimulantes son los psicofármacos más usados en el TDAH.",
+     "preguntas": [
+      "2011-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El metilfenidato bloquea los transportadores de dopamina: reduce su recaptación y aumenta la dopamina extraneuronal.",
+     "preguntas": [
+      "2024-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La medicación del TDAH puede causar efecto rebote a última hora del día e intensificar tics ya existentes.",
+     "preguntas": [
+      "2014-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que la OMS desaconseje el metilfenidato: no lo incluye en su lista de medicamentos esenciales, pero guías como la NICE lo recomiendan.",
+     "preguntas": [
+      "2021-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La galantamina inhibe la enzima acetilcolinesterasa.",
+     "preguntas": [
+      "2021-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los antipsicóticos producen efectos adversos muy notables en las personas con demencia.",
+     "preguntas": [
+      "2022-089"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "TDAH",
+     "puntos": [
+      "El metilfenidato también bloquea la recaptación de noradrenalina.",
+      "Su efecto desaparece al suspenderlo: no sustituye a la intervención psicológica.",
+      "Efectos frecuentes: menos apetito, insomnio y aumento de la frecuencia cardiaca.",
+      "La atomoxetina no es estimulante: inhibe la recaptación de noradrenalina."
+     ]
+    },
+    {
+     "titulo": "Demencia",
+     "puntos": [
+      "Inhibidores de la acetilcolinesterasa: donepezilo, rivastigmina y galantamina. Fases leve y moderada.",
+      "Memantina: antagonista NMDA del glutamato. Fases moderada y grave.",
+      "En la demencia por cuerpos de Lewy hay una sensibilidad extrema a los antipsicóticos."
+     ]
+    },
+    {
+     "titulo": "Trampas del PIR",
+     "puntos": [
+      "El examen intercambia las fases: memantina no es el fármaco de la fase leve."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La Unión Europea autorizó en abril de 2025 el lecanemab (Leqembi) para el deterioro cognitivo leve y la demencia leve por alzhéimer, en personas con una o ninguna copia de ApoE4. Actúa sobre el beta-amiloide.",
+     "fuente": "EMA 2025 · EPAR de Leqembi",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/leqembi",
+     "anio": 2025
+    },
+    {
+     "texto": "El comité de expertos de la OMS volvió a rechazar en 2025 la inclusión del metilfenidato en la lista de medicamentos esenciales.",
+     "fuente": "OMS 2025 · Lista de medicamentos esenciales",
+     "url": "https://list.essentialmeds.org/recommendations/1200",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Mecanismo del metilfenidato sobre la dopamina",
+     "r": "Bloquea su transportador y reduce la recaptación"
+    },
+    {
+     "p": "Psicofármacos más usados en el TDAH",
+     "r": "Los estimulantes"
+    },
+    {
+     "p": "Dos efectos adversos del tratamiento del TDAH que pregunta el PIR",
+     "r": "Efecto rebote al final del día e intensificación de tics"
+    },
+    {
+     "p": "Mecanismo de la galantamina",
+     "r": "Inhibe la acetilcolinesterasa"
+    },
+    {
+     "p": "¿Desaconseja la OMS el metilfenidato?",
+     "r": "No; no lo incluye en su lista de medicamentos esenciales"
+    },
+    {
+     "p": "¿En qué fases de la demencia se usa la memantina?",
+     "r": "En la moderada y la grave"
+    },
+    {
+     "p": "Riesgo de los antipsicóticos en la demencia",
+     "r": "Efectos adversos muy notables"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-047": "psicofarmacologia-01",
+  "2009-127": "psicofarmacologia-03",
+  "2009-141": "psicofarmacologia-07",
+  "2009-209": "psicofarmacologia-05",
+  "2010-077": "psicofarmacologia-04",
+  "2010-086": "psicofarmacologia-01",
+  "2010-088": "psicofarmacologia-01",
+  "2010-122": "psicofarmacologia-03",
+  "2010-139": "psicofarmacologia-07",
+  "2011-142": "psicofarmacologia-09",
+  "2011-167": "psicofarmacologia-05",
+  "2011-174": "psicofarmacologia-07",
+  "2011-179": "psicofarmacologia-05",
+  "2011-186": "psicofarmacologia-06",
+  "2012-022": "psicofarmacologia-08",
+  "2012-079": "psicofarmacologia-01",
+  "2012-113": "psicofarmacologia-06",
+  "2012-128": "psicofarmacologia-04",
+  "2012-133": "psicofarmacologia-04",
+  "2013-042": "psicofarmacologia-04",
+  "2013-140": "psicofarmacologia-05",
+  "2014-130": "psicofarmacologia-06",
+  "2014-138": "psicofarmacologia-09",
+  "2014-145": "psicofarmacologia-08",
+  "2014-146": "psicofarmacologia-08",
+  "2014-153": "psicofarmacologia-04",
+  "2014-157": "psicofarmacologia-05",
+  "2014-158": "psicofarmacologia-04",
+  "2014-161": "psicofarmacologia-04",
+  "2014-174": "psicofarmacologia-08",
+  "2014-183": "psicofarmacologia-01",
+  "2014-235": "psicofarmacologia-05",
+  "2015-009": "psicofarmacologia-02",
+  "2015-011": "psicofarmacologia-02",
+  "2015-091": "psicofarmacologia-02",
+  "2015-092": "psicofarmacologia-02",
+  "2015-128": "psicofarmacologia-01",
+  "2015-187": "psicofarmacologia-06",
+  "2015-189": "psicofarmacologia-07",
+  "2015-190": "psicofarmacologia-08",
+  "2016-081": "psicofarmacologia-04",
+  "2016-121": "psicofarmacologia-08",
+  "2016-124": "psicofarmacologia-08",
+  "2016-219": "psicofarmacologia-04",
+  "2016-220": "psicofarmacologia-08",
+  "2017-088": "psicofarmacologia-01",
+  "2017-090": "psicofarmacologia-02",
+  "2017-124": "psicofarmacologia-06",
+  "2017-126": "psicofarmacologia-06",
+  "2017-129": "psicofarmacologia-07",
+  "2021-029": "psicofarmacologia-09",
+  "2021-063": "psicofarmacologia-01",
+  "2021-064": "psicofarmacologia-02",
+  "2021-076": "psicofarmacologia-02",
+  "2021-165": "psicofarmacologia-06",
+  "2021-170": "psicofarmacologia-03",
+  "2021-171": "psicofarmacologia-03",
+  "2021-173": "psicofarmacologia-09",
+  "2021-176": "psicofarmacologia-06",
+  "2021-179": "psicofarmacologia-08",
+  "2022-081": "psicofarmacologia-02",
+  "2022-089": "psicofarmacologia-09",
+  "2022-170": "psicofarmacologia-07",
+  "2023-152": "psicofarmacologia-07",
+  "2023-153": "psicofarmacologia-08",
+  "2024-061": "psicofarmacologia-09",
+  "2025-151": "psicofarmacologia-04"
+ }
+}

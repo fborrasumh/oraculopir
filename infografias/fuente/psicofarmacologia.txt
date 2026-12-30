@@ -1,0 +1,83 @@
+@psicofarmacologia-01|Proceso|Tipo|Mecanismo|Señal
+a1=Tolerancia; a2=Abstinencia de alcohol; a3=Potencial adictivo
+b1=Metabólica; b2=Farmacológica; b3=Conductual; b4=Cruzada; b5=Invertida; b6=Grave
+c1=Eliminación hepática más rápida; c2=Receptores menos sensibles; c3=Compensación aprendida; c4=Otra sustancia parecida
+d1=Más dosis para el mismo efecto; d2=Barbitúrico que no seda; d3=Efecto creciente; d4=Temblor de manos; d5=Más sueño MOR; d6=Convulsiones y delirium tremens; d7=Dependencia
+a1>b1 puede ser 7; b1>c1 se debe a 7; a1>b2 puede ser 2,8; b2>c2 se debe a 2; a1>b3 puede ser 9; b3>c3 se debe a 9; a1>b4 puede ser 3,11; b4>c4 se extiende a 11; c4>d2 explica el 3; a1>b5 puede ser 10; b5>d3 da un 10; c2>d1 obliga a 1,2; a2>d4 causa 5; a2>d5 causa 6; a2>b6 puede ser 13; b6>d6 cursa con 13; a3>d7 es la propensión a 4
+T Tolerancia y abstinencia|Qué cambia
+r Tolerancia|El efecto baja|1,15
+r Abstinencia|Síntomas opuestos a la droga|12,15
+@psicofarmacologia-02|Grupo|Droga|Diana|Efecto o dato
+a1=Depresoras; a2=Estimulantes; a3=Perturbadoras
+b1=Alcohol; b2=Heroína y opiáceos; b3=Fentanilos; b4=Anfetaminas; b5=Cocaína; b6=Nicotina; b7=Cafeína; b8=LSD
+c1=GABA-A y NMDA; c2=Receptores mu; c3=Dopamina; c4=Receptores nicotínicos; c5=Adenosina; c6=5-HT2A
+d1=Estreñimiento; d2=50 a 100 veces la morfina; d3=Refuerzo; d4=Sin síntomas psicóticos; d5=Límite de 400 mg al día; d6=Miosis y depresión respiratoria
+a1>b1 incluyen 9; b1>c1 activa y bloquea 2; a1>b2 incluyen 9; b2>c2 activan 14; b2>d1 causan 3; b2>d6 causan 18; b3>d2 tienen una potencia de 4; b3>c2 activan 14; a2>b4 incluyen 10; b4>c3 liberan 1,13; a2>b5 incluyen 10; b5>c3 frena la recaptación de 12; c3>d3 explica el 1; a2>b6 incluyen 10; b6>c4 activa 15; b6>d4 el tabaco, por sí mismo 8; a2>b7 incluyen 10; b7>c5 bloquea 16; b7>d5 tiene un 6; a3>b8 incluyen 11; b8>c6 actúa sobre 17
+T Signos de intoxicación|Pupila|Otros signos
+r Opiáceos|Miosis|Sedación y depresión respiratoria|18
+r Estimulantes|Midriasis|Taquicardia e hipertensión|19
+@psicofarmacologia-03|Adicción|Fármaco|Acción|Resultado
+a1=Alcohol; a2=Opiáceos; a3=Tabaco
+b1=Disulfiram y cianamida; b2=Acamprosato; b3=Naltrexona; b4=Metadona; b5=Buprenorfina; b6=Naloxona; b7=Vareniclina y bupropión
+c1=Acumulan acetaldehído; c2=Antagonista opiáceo; c3=Agonista opiáceo; c4=Agonista parcial
+d1=Condicionamiento aversivo; d2=Menos recaídas; d3=Extinción del consumo; d4=Mantenimiento sin abstinencia; d5=Revertir la sobredosis
+a1>b1 se trata con 1,2; b1>c1 bloquean la enzima y 4; c1>d1 al beber produce 2,5; a1>b2 se trata con 11; b2>d2 busca 11; a1>b3 también con 11; a2>b3 se trata con 3; b3>c2 es 3; c2>d3 lleva a la 3; a2>b4 se trata con 7; b4>c3 es 7; c3>d4 permite el 7; a2>b5 se trata con 8; b5>c4 es 8; a2>b6 en la sobredosis 10; b6>d5 sirve para 10; a3>b7 se trata con 12
+T Fármaco|Límite
+r Disulfiram|No quita el deseo de beber|6
+r Naltrexona|Exige desintoxicación previa|9
+@psicofarmacologia-04|Trastorno|Fármaco|Acción|Consecuencia
+a1=Ansiedad generalizada; a2=Ansiedad por separación; a3=Fobia específica; a4=Ansiedad de actuación
+b1=Benzodiacepinas; b2=ISRS; b3=Pregabalina; b4=Exposición, sin fármaco; b5=Betabloqueantes; b6=Buspirona
+c1=Receptor GABA-A; c2=Menos entrada de calcio; c3=5-HT1A, agonista parcial; c4=Síntomas físicos
+d1=Solo 2 a 4 semanas; d2=Insomnio de rebote; d3=Dependencia y caídas; d4=Sin dependencia
+a1>b2 primera línea 4,18; a1>b3 a largo plazo 5; a1>b1 no a largo plazo 5; a2>b2 de elección 9; a3>b4 se trata con 7,8,19; a4>b5 se alivia con 17; b1>c1 potencian el GABA en 1,10; b1>d1 se usan 2; b1>d2 al retirarlas 3; b1>d3 uso crónico 13; b3>c2 produce 16; b6>c3 actúa sobre 15; b6>d4 tarda semanas, pero 15; b5>c4 reducen 17
+T Benzodiacepina|Ejemplo|Problema
+r Vida media corta|Alprazolam o lorazepam|Más rebote y dependencia|11
+r Vida media larga|Diazepam|Acumulación y caídas|12
+@psicofarmacologia-05|Fármaco|Acción|Efecto en el TOC|Decisión
+a1=ISRS; a2=Clomipramina; a3=Ansiolíticos; a4=Antipsicótico a dosis baja
+b1=Inhibir la recaptación de serotonina; b2=Reducir la ansiedad
+c1=Menos obsesiones y compulsiones; c2=Sin efecto en obsesiones y compulsiones; c3=Interferencia con la exposición; c4=Respuesta parcial
+d1=Dosis más altas que en la depresión; d2=Más útil con depresión alta; d3=Valorar a las 12 semanas; d4=Exposición con prevención de respuesta
+a1>b1 principal opción para 2,7; a2>b1 indicada para 3,8; b1>c1 logra 1; c1>d1 exige 4; c1>d2 la medicación es 5; c1>d3 es lenta: 9; a3>b2 sirven para 6; b2>c2 pero queda 6; b2>c3 puede causar 12; a4>c4 se añade si hay 10; c3>d4 perjudica la 11,12
+T Opción|Papel|Límite
+r ISRS|Primera opción|Respuesta lenta|7,9
+r Clomipramina|Se reserva|Efectos anticolinérgicos y cardiacos|8
+@psicofarmacologia-06|Clase|Fármaco|Acción o efecto|Uso o dato
+a1=Tricíclicos; a2=ISRS; a3=IRSN; a4=IMAO
+b1=Imipramina; b2=Fluoxetina; b3=Venlafaxina; b4=Fenelzina
+c1=Efectos anticolinérgicos; c2=Menos efectos secundarios; c3=Serotonina y noradrenalina; c4=Crisis hipertensiva con tiramina
+d1=Boca seca, visión borrosa, estreñimiento; d2=Eficacia igual entre clases; d3=Depresión infantil y adolescente; d4=Bulimia, a 60 mg
+a1>b1 incluyen la 4,9; a1>c1 producen 3; c1>d1 son 3; a1>d2 frente a los ISRS 1; a2>d2 frente a los tricíclicos 1; a2>b2 incluyen la 10; a2>c2 su ventaja: 2; b2>d3 de elección en 7; b2>d4 se usa en 18; a3>b3 incluyen la 11; b3>c3 frena la recaptación de 5; a4>b4 incluyen la 9; a4>c4 riesgo de 15
+T Clase|Efectos secundarios
+r ISRS|Náuseas, insomnio, disfunción sexual|13
+r Tricíclicos|Sedación, hipotensión, arritmias|14
+r IMAO|Crisis hipertensiva|15
+@psicofarmacologia-07|Fármaco|Papel en el trastorno bipolar|Riesgo o control
+a1=Litio; a2=Antiepilépticos; a3=Antipsicóticos atípicos; a4=Venlafaxina; a5=Clordiazepóxido; a6=Lamotrigina; a7=Valproato
+b1=Fase aguda; b2=Mantenimiento; b3=Previene fases depresivas; b4=No indicado
+c1=Controlar la litemia; c2=Vigilar riñón y tiroides; c3=Viraje a manía; c4=Protección frente al suicidio; c5=Teratógeno
+a1>b1 indicado en 2; a1>b2 de elección en 1,2; a1>c1 margen estrecho: 6; a1>c2 obliga a 7; a1>c4 aporta 9; a2>a6 incluyen la 10; a2>a7 incluyen el 10; a3>b2 alternativa en el 4,13; a6>b3 sobre todo 11; a4>b4 es 4; a4>c3 riesgo de 14,15; a5>b4 es 5; a7>c5 es 12
+T Signos de intoxicación por litio|Tipo
+r Temblor grueso y ataxia|Neurológico|8
+r Vómitos|Digestivo|8
+r Confusión|Mental|8
+@psicofarmacologia-08|Grupo|Fármaco|Receptor o vía|Efecto
+a1=Típicos; a2=Atípicos
+b1=Fenotiacinas; b2=Clozapina; b3=Aripiprazol; b4=Olanzapina
+c1=Bloqueo D2; c2=Bloqueo 5-HT2A; c3=Agonismo parcial D2; c4=Vía nigroestriada
+d1=Discinesia tardía; d2=Síntomas extrapiramidales; d3=Mejoran positivos y negativos; d4=Eficaz en casos resistentes; d5=Agranulocitosis; d6=Síndrome metabólico
+a1>c1 actúan por 11; a2>c2 añaden el 12; a2>d3 a la vez 2; a1>b1 incluyen 8; b1>d1 uso prolongado: 8; a2>b2 incluyen la 3,4; b2>d4 es el más 4; b2>d5 riesgo de 18; b2>d6 riesgo de 19; a2>b4 incluyen la 19; b4>d6 riesgo de 19; a2>b3 incluyen el 13; b3>c3 actúa por 13; c1>c4 llega a la 14; c4>d2 causa 14
+T Efecto motor|Aparición
+r Distonía aguda|Horas o días|15
+r Acatisia y parkinsonismo|Días o semanas|16
+r Discinesia tardía|Meses o años|17
+@psicofarmacologia-09|Trastorno|Fármaco|Mecanismo|Efecto o límite
+a1=TDAH; a2=Alzhéimer leve o moderado; a3=Demencia moderada o grave; a4=Demencia por cuerpos de Lewy
+b1=Metilfenidato; b2=Atomoxetina; b3=Galantamina; b4=Memantina; b5=Antipsicóticos
+c1=Bloquea el transportador de dopamina; c2=Inhibe la recaptación de noradrenalina; c3=Inhibe la acetilcolinesterasa; c4=Antagonista NMDA
+d1=Más dopamina extraneuronal; d2=Rebote y más tics; d3=Fuera de la lista esencial de la OMS; d4=Efectos adversos muy notables
+a1>b1 se trata con 1,2; a1>b2 se trata con 10; a2>b3 se trata con 11; a3>b4 se trata con 12; a4>b5 sensibilidad extrema a 13; b1>c1 actúa así: 2; c1>d1 produce 2; b1>d2 puede causar 3; b1>d3 sigue 4; b1>c2 también 7; b2>c2 actúa así: 10; b3>c3 actúa así: 5; b4>c4 actúa como 12; b5>d4 en demencia, 6
+T Fármaco del TDAH|Tipo
+r Metilfenidato|Estimulante|1,2
+r Atomoxetina|No estimulante|10

@@ -9,5 +9,30 @@
   "  origen: quién la ha propuesto (IA, aviso de usuario, profesor…) · revisada: true cuando la ha confirmado una persona · aviso: enlace a la incidencia de GitHub, si la hay",
   "Para quitar una nota, borra su entrada. Las pruebas de datos comprueban que cada id existe y que los campos son válidos."
  ],
- "notas": {}
+ "notas": {
+  "2012-133": {
+   "estado": "discutible",
+   "nota": "Hoy las benzodiacepinas no son la primera opción en la ansiedad generalizada: la guía NICE CG113 ofrece antes un ISRS y las limita a crisis breves. El propio PIR lo recoge en 2016.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2013-042": {
+   "estado": "discutible",
+   "nota": "Las benzodiacepinas ya no se consideran el tratamiento principal de los trastornos de ansiedad: la primera línea farmacológica son los antidepresivos y las benzodiacepinas se limitan a períodos breves.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2023-153": {
+   "estado": "discutible",
+   "nota": "El aripiprazol destaca por su bajo riesgo metabólico; sus efectos más característicos son la acatisia y otros síntomas extrapiramidales.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  }
+ }
 }

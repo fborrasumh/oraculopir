@@ -249,7 +249,7 @@ function ficha(id) {
   $('ficha').innerHTML = `<article class="card">
     <p class="meta">${esc(a.nombre)}</p>
     <h2>${esc(t.nombre)}</h2>
-    <p class="meta"><span class="chip">${t.prevision.toFixed(1)} previstas en 2027</span><span class="chip ${t.tendencia}">${t.tendencia}</span><span class="chip">${t.preguntas} preguntas en ${t.anios_con_pregunta} de 18 exámenes</span>${(t.desarrollo || []).length ? '<span class="chip sube">Con desarrollo y novedades</span>' : ''}${d ? `<span class="chip">Tu acierto: ${Math.round(d.p * 100)} % (${d.n})</span>` : ''}</p>
+    <p class="meta"><span class="chip">${t.prevision.toFixed(1)} previstas en 2027</span><span class="chip ${t.tendencia}">${t.tendencia}</span><span class="chip">${t.preguntas} preguntas en ${t.anios_con_pregunta} de 15 exámenes</span>${(t.desarrollo || []).length ? '<span class="chip sube">Con desarrollo y novedades</span>' : ''}${d ? `<span class="chip">Tu acierto: ${Math.round(d.p * 100)} % (${d.n})</span>` : ''}</p>
     <div class="tira">${tira(t.por_anio)}</div>
     <p>${esc(t.resumen)}</p>
     <h3>Resumen: lo que pregunta el PIR</h3>
