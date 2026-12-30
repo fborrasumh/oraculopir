@@ -1,0 +1,92 @@
+@psicoterapias-01|Autor|Concepto|Idea
+a1=Freud; a2=Adler; a3=Alexander; a4=Winnicott; a5=Kohut
+b1=Conflicto intrapsíquico; b2=Contratransferencia; b3=Psicología individual; b4=Experiencia correctora; b5=Holding; b6=Psicología del self
+c1=Origen del síntoma; c2=Sentimientos del analista; c3=Cara a cara y breve; c4=Revivir el vínculo y corregirlo; c5=Sostén emocional; c6=Corriente intersubjetiva
+a1>b1 parte del 1; a1>b2 describe la 3; a2>b3 creó la de 4; a3>b4 propuso la 5; a4>b5 propuso el 6; a5>b6 creó la 7; b1>c1 explica el 1; b2>c2 son los 3; b3>c3 trabajaba 4; b4>c4 permite 5; b5>c5 da 6; b6>c6 antecede a la 7
+T Técnica|Meta
+r Interpretación|Hacer consciente el conflicto|2
+r Confrontación|Mostrar la contradicción|2
+@psicoterapias-02|Autor o escuela|Técnica|Idea
+a1=Rogers; a2=Gestalt; a3=Greenberg; a4=Kelly; a5=Guidano; a6=Gonçalves
+b1=Tres condiciones; b2=Silla vacía; b3=Transformar emociones; b4=Rol fijo; b5=Moviola; b6=Trabajo narrativo
+c1=Empatía y autenticidad; c2=Polaridades; c3=Emoción por emoción; c4=Ensayo de dos semanas; c5=Experiencia y explicación; c6=Sincrónico y diacrónico
+a1>b1 propuso las 2; a2>b2 usa la 3; a3>b3 busca 6; a4>b4 creó el 7; a5>b5 creó la 10; a6>b6 usa el 14; b1>c1 incluyen 2; b2>c2 explora 4; b3>c3 cambia 6; b4>c4 pide un 7; b5>c5 une 10,11; b6>c6 tiene nivel 14
+T Relación|Propuesta por
+r De experto a experto|Constructivismo|9
+r Aceptación incondicional|Rogers|2
+@psicoterapias-03|Escuela|Concepto|Técnica
+a1=Estructural; a2=MRI; a3=Milán; a4=Soluciones
+b1=Jerarquías y límites; b2=Solución intentada; b3=Juego familiar; b4=Recursos
+c1=Desequilibración; c2=Escenificación; c3=Prescribir el síntoma; c4=Ficha telefónica; c5=Pregunta circular; c6=Buscar excepciones; c7=Pregunta milagro
+a1>b1 trabaja 2; a2>b2 critica la 7; a3>b3 cambia el 9; a4>b4 activa 12; b1>c1 se cambian con 4; b1>c2 se observan en la 5; b2>c3 se rompe al 11; b3>c4 se explora con la 8; b3>c5 se explora con 10,18; b4>c6 se hallan al 12; b4>c7 se buscan con la 19
+T Autor|Escuela
+r Minuchin|Estructural|2
+r Selvini-Palazzoli|Milán|8
+r De Shazer|Soluciones|12
+@psicoterapias-04|Modelo|Elemento|Contenido
+a1=Ellis; a2=Beck; a3=Autocontrol; a4=Implosión
+b1=Creencias irracionales; b2=Discusión; b3=Pensamientos automáticos; b4=Creencias intermedias; b5=Creencias nucleares
+c1=Exigencia; c2=Ansiedad del yo; c3=Letra D; c4=Los más accesibles; c5=Reglas y supuestos; c6=Déficit en el manejo propio; c7=Base psicoanalítica
+a1>b1 ataca las 2; a1>b2 usa la 2; a2>b3 trabaja 8; a2>b4 trabaja 7; a2>b5 trabaja 12; b1>c1 la principal es la 13; b1>c2 causan 3; b2>c3 es la 2; b3>c4 son 6; b4>c5 son 7; a3>c6 trata el 9; a4>c7 tiene 10
+T Letra|Sentido
+r A|Suceso activador|11
+r B|Creencia|11
+r C|Consecuencia|1
+@psicoterapias-05|Terapia|Foco|Técnica
+a1=ACT; a2=FAP; a3=Metacognitiva; a4=CBASP
+b1=Evitación experiencial; b2=Valores; b3=Conducta en sesión; b4=Creencias sobre pensar; b5=Efectos interpersonales
+c1=Defusión; c2=Acción comprometida; c3=Cinco reglas; c4=Tipo 3: interpretar; c5=Posponer la preocupación; c6=Tarea del tigre
+a1>b1 combate la 2; a1>b2 se guía por 2; a2>b3 usa la 13; a3>b4 cambia 6; a4>b5 enseña los 11; b1>c1 se reduce con 12; b2>c2 llevan a 12; b3>c3 se trabaja con 4; b3>c4 incluye el 5; b4>c5 se tratan al 7; b4>c6 y con la 8
+T Conducta relevante|Contenido
+r Tipo 1|Problema en sesión|13
+r Tipo 2|Mejoría en sesión|13
+@psicoterapias-06|Base|Componente|Meta
+a1=Teoría biosocial; a2=Dialéctica; a3=Grupo de habilidades; a4=Etapas
+b1=Ambiente invalidante; b2=Validación; b3=Regulación emocional; b4=Tolerancia al malestar; b5=Eficacia interpersonal; b6=Etapa 3
+c1=Desregulación; c2=Aceptar para cambiar; c3=Aceptar la realidad; c4=Sobrevivir a la crisis; c5=Mejores relaciones; c6=Problemas de la vida
+a1>b1 señala el 14; a2>b2 aporta la 4; a3>b3 enseña 5; a3>b4 enseña 7; a3>b5 enseña la 6; a4>b6 incluyen la 10; b1>c1 causa 14; b2>c2 permite 4; b4>c3 incluye 7; b4>c4 incluye 7; b5>c5 busca 6; b6>c6 reduce los 10; b3>c1 reduce la 5
+T Prioridad en la etapa 1|Conducta
+r Primera|La que amenaza la vida|13
+r Segunda|La que interfiere en la terapia|9,13
+@psicoterapias-07|Terapia|Concepto|Detalle
+a1=Esquemas; a2=Mentalización; a3=Transferencia; a4=Cognitivo-analítica; a5=Benjamin
+b1=Esquemas tempranos; b2=Adulto sano; b3=Modos prementalizadores; b4=Apego; b5=Organización límite; b6=Estados múltiples del self; b7=Conducta social
+c1=Desconexión y rechazo; c2=Modera los modos; c3=Discurso vacío; c4=Mentalizar; c5=Difusión de identidad; c6=Prueba de realidad conservada; c7=Enfoque interpersonal
+a1>b1 trabaja los 3; a1>b2 refuerza al 6; a2>b3 detecta 9; a2>b4 activa el 11; a3>b5 trata la 15; a4>b6 usa los 17; a5>b7 analiza la 18; b1>c1 incluyen 5; b2>c2 porque 6; b3>c3 en el simulado 10; b4>c4 permite 11; b5>c5 muestra 15; b5>c6 pero 15; b7>c7 desde un 18
+T Modo prementalizador|Idea
+r Equivalencia psíquica|Lo pensado es real|9
+r Teleológico|Solo valen los actos|9
+r Simulado|Palabras sin emoción|10
+@psicoterapias-08|Terapia|Elemento|Detalle
+a1=Interpersonal; a2=Ritmo social
+b1=Duelo; b2=Disputas; b3=Transición de rol; b4=Déficits; b5=Rutinas diarias; b6=Causas de recaída
+c1=Apego de Bowlby; c2=Expresar y aprender habilidades; c3=Abordaje en orden; c4=Trastorno bipolar; c5=Falta de adherencia; c6=Estrés vital
+a1>b1 incluye el 1; a1>b2 incluye las 1; a1>b3 incluye la 1; a1>b4 incluye los 1; a2>b5 regula las 10; a2>b6 explica las 11; a1>c1 se apoya en el 5; b3>c2 exige 6; b2>c3 si hay varias áreas 7; b5>c4 ayudan en el 9; b6>c5 incluyen la 11; b6>c6 incluyen el 11
+T Terapia|Base
+r Interpersonal|Apego|5
+r De Beck|Esquemas y pensamientos|5
+@psicoterapias-09|Terapia|Elemento|Detalle
+a1=EMDR; a2=Procesamiento cognitivo; a3=Centrada en el presente; a4=BASK; a5=Fine
+b1=Desensibilización; b2=Punto de estancamiento; b3=Relación terapéutica; b4=Cuatro ejes; b5=Disolución del afecto
+c1=Estimulación bilateral; c2=Culparse del trauma; c3=Mejores relaciones; c4=Conducta y afecto; c5=Sensación y conocimiento; c6=Trabajo abreactivo
+a1>b1 incluye la 1; a2>b2 busca el 2; a3>b3 usa la 3; a4>b4 propone 4; a5>b5 incluye la 5; b1>c1 aplica la 1; b2>c2 por ejemplo, 2; b3>c3 logra 3; b4>c4 incluye 4; b4>c5 incluye 4; b5>c6 incluye el 5
+T Terapia|Autora
+r EMDR|Shapiro|1
+r Procesamiento cognitivo|Resick|2
+@psicoterapias-10|Factor|Concepto|Detalle
+a1=Extraterapéutico; a2=Comunes; a3=Alianza; a4=Paciente
+b1=Mayor peso; b2=Explicación racional; b3=Emociones intensas; b4=Vínculo; b5=Metas y tareas; b6=Ruptura; b7=Agente activo
+c1=40 % del cambio; c2=30 % del cambio; c3=Modelo de Bordin; c4=Fallo de acuerdo o vínculo; c5=Mejor predictor
+a1>b1 tiene el 2; a2>b2 incluyen la 10; a2>b3 incluyen las 11; a3>b4 incluye el 4; a3>b5 incluye 4; a3>b6 puede sufrir una 6; a4>b7 es un 13; b1>c1 explica el 17; a2>c2 explican el 1; b4>c3 está en el 4; b5>c3 están en el 4; b6>c4 es un 6; a4>c5 es el 3
+T Factor de Lambert|Porcentaje
+r Extraterapéutico|40 %|17
+r Expectativa|15 %|17
+r Técnicas|15 %|17
+@psicoterapias-11|Quién|Variable|Recomendación
+a1=Paciente; a2=Terapeuta; a3=Modelo
+b1=Reactancia alta; b2=Evitación; b3=Preferencias; b4=Estilo personal; b5=Práctica deliberada; b6=Integración híbrida; b7=Integración metateórica
+c1=Menos directividad; c2=Paradoja; c3=Exposición a lo evitado; c4=Consciente de sus procesos; c5=Mentor y retroalimentación; c6=Autor: Wachtel; c7=Solo enfoques compatibles
+a1>b1 puede tener 2; a1>b2 puede mostrar 3; a1>b3 tiene 4; a2>b4 tiene un 6; a2>b5 mejora con la 10; a3>b6 puede ser una 12; a3>b7 puede ser una 11; b1>c1 pide 1,2; b1>c2 admite la 2; b2>c3 pide 3; b4>c4 conviene ser 8; b5>c5 exige 10; b6>c6 su 12; b7>c7 une 11
+T Integración|Autor
+r Eclecticismo técnico|Lazarus|16
+r Asimilativa|Messer|16

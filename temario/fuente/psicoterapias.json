@@ -1,0 +1,1702 @@
+{
+ "asig": "psicoterapias",
+ "temas": [
+  {
+   "id": "psicoterapias-01",
+   "nombre": "Psicoanálisis y terapias psicodinámicas",
+   "resumen": "De Freud a la intersubjetividad.",
+   "hechos": [
+    {
+     "texto": "Los modelos psicodinámicos ven el síntoma como expresión de un conflicto intrapsíquico.",
+     "preguntas": [
+      "2017-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las técnicas de cambio son clarificación, confrontación e interpretación.",
+     "preguntas": [
+      "2023-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La contratransferencia son los sentimientos que el paciente despierta en el analista.",
+     "preguntas": [
+      "2010-244"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Adler, autor de «La constitución neurótica», atendía cara a cara, una vez por semana y menos de un año.",
+     "preguntas": [
+      "2009-123",
+      "2014-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Alexander aportó a la medicina psicosomática y describió con French la experiencia emocional correctora.",
+     "preguntas": [
+      "2009-120",
+      "2017-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Winnicott propuso el sostenimiento emocional o holding.",
+     "preguntas": [
+      "2024-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La psicología del self de Kohut antecede a la corriente intersubjetiva.",
+     "preguntas": [
+      "2026-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La psicoterapia padres-bebé ayuda a la madre a ver cómo influye su propio vínculo.",
+     "preguntas": [
+      "2025-195"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Conceptos freudianos",
+     "puntos": [
+      "Transferencia, resistencia, asociación libre y elaboración."
+     ]
+    },
+    {
+     "titulo": "Otros autores",
+     "puntos": [
+      "Winnicott: madre suficientemente buena y objeto transicional. Klein: posiciones esquizoparanoide y depresiva. Bion: función contenedora."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autor del holding",
+     "r": "Winnicott"
+    },
+    {
+     "p": "Experiencia emocional correctora",
+     "r": "Alexander y French"
+    },
+    {
+     "p": "Sentimientos del analista hacia el paciente",
+     "r": "Contratransferencia"
+    },
+    {
+     "p": "Autor de la psicología del self",
+     "r": "Kohut"
+    },
+    {
+     "p": "Autor de «La constitución neurótica»",
+     "r": "Adler"
+    },
+    {
+     "p": "Posiciones esquizoparanoide y depresiva",
+     "r": "Klein"
+    }
+   ]
+  },
+  {
+   "id": "psicoterapias-02",
+   "nombre": "Humanistas y constructivistas",
+   "resumen": "Rogers, Gestalt, Kelly, Guidano y narrativa.",
+   "hechos": [
+    {
+     "texto": "Los modelos humanistas y existenciales se basan en la fenomenología y en el aquí y ahora.",
+     "preguntas": [
+      "2015-139",
+      "2025-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rogers propuso empatía, autenticidad y aceptación positiva incondicional.",
+     "preguntas": [
+      "2017-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La silla vacía es una técnica de la Gestalt.",
+     "preguntas": [
+      "2011-148",
+      "2012-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La Gestalt estudia el autoconcepto mediante polaridades.",
+     "preguntas": [
+      "2015-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia centrada en las emociones de Greenberg une la terapia centrada en el cliente y la Gestalt.",
+     "preguntas": [
+      "2022-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cambio central en ella es transformar una emoción desadaptativa con otra adaptativa.",
+     "preguntas": [
+      "2026-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rol fijo procede de la teoría de los constructos personales de Kelly: se escribe un nuevo rol y se ensaya dos semanas.",
+     "preguntas": [
+      "2011-147",
+      "2016-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Winter: una terapia extraspectiva conviene a quien tiene constructos rígidos.",
+     "preguntas": [
+      "2022-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El enfoque constructivista propone una relación de experto a experto.",
+     "preguntas": [
+      "2015-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La moviola es una técnica de Guidano.",
+     "preguntas": [
+      "2021-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fases de Guidano: experiencia inmediata, estilo afectivo y análisis evolutivo.",
+     "preguntas": [
+      "2025-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La organización narcisista no está en el modelo de Guidano.",
+     "preguntas": [
+      "2026-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mahoney empieza por recuperar el equilibrio y la calma.",
+     "preguntas": [
+      "2025-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Gonçalves trabaja en dos niveles: sincrónico y diacrónico.",
+     "preguntas": [
+      "2025-096"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Organizaciones de Guidano",
+     "puntos": [
+      "Depresiva, fóbica, obsesiva y de trastornos alimentarios (dápica)."
+     ]
+    },
+    {
+     "titulo": "Kelly",
+     "puntos": [
+      "Corolario básico: anticipamos los hechos con constructos bipolares. Lema: el hombre como científico."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Técnica de la silla vacía",
+     "r": "Gestalt"
+    },
+    {
+     "p": "Técnica de la moviola",
+     "r": "Guidano"
+    },
+    {
+     "p": "Técnica del rol fijo",
+     "r": "Kelly"
+    },
+    {
+     "p": "Tres condiciones de Rogers",
+     "r": "Empatía, autenticidad y aceptación incondicional"
+    },
+    {
+     "p": "Autor de la terapia centrada en las emociones",
+     "r": "Greenberg"
+    },
+    {
+     "p": "Cuatro organizaciones de Guidano",
+     "r": "Depresiva, fóbica, obsesiva y alimentaria"
+    }
+   ]
+  },
+  {
+   "id": "psicoterapias-03",
+   "nombre": "Terapia familiar y sistémica",
+   "resumen": "Estructural, MRI, Milán y soluciones.",
+   "hechos": [
+    {
+     "texto": "El síntoma expresa un sistema familiar disfuncional; el «paciente identificado» solo lo muestra.",
+     "preguntas": [
+      "2015-143",
+      "2017-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La escuela estructural de Minuchin trabaja jerarquías, límites y coaliciones.",
+     "preguntas": [
+      "2013-217",
+      "2023-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estructura familiar es un conjunto invisible de demandas funcionales.",
+     "preguntas": [
+      "2022-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la desequilibración, el terapeuta deja la neutralidad y apoya a un subsistema.",
+     "preguntas": [
+      "2021-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la escenificación, la familia interactúa en sesión.",
+     "preguntas": [
+      "2025-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Haley y Minuchin lideran la línea estructural y estratégica.",
+     "preguntas": [
+      "2014-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "MRI de Palo Alto: la solución intentada es el problema.",
+     "preguntas": [
+      "2015-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Milán, con Selvini-Palazzoli, recoge información desde la ficha telefónica para formular hipótesis.",
+     "preguntas": [
+      "2016-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para Milán, el cambio llega al sustituir un juego patológico por otro menos dañino; el concepto usa la metáfora de Crozier.",
+     "preguntas": [
+      "2014-127",
+      "2025-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una pregunta circular es: «¿quién se preocupa más por su depresión?».",
+     "preguntas": [
+      "2017-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las paradojas incluyen prescribir el síntoma, la más común, o el no cambio.",
+     "preguntas": [
+      "2011-185",
+      "2015-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia centrada en soluciones busca excepciones y activa recursos.",
+     "preguntas": [
+      "2023-193",
+      "2026-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las terapias breves buscan cambiar la situación presente.",
+     "preguntas": [
+      "2022-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ugazio une la semántica del poder a los trastornos alimentarios.",
+     "preguntas": [
+      "2025-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Procter combina a Kelly con la terapia sistémica.",
+     "preguntas": [
+      "2025-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diálogo abierto se creó para la psicosis.",
+     "preguntas": [
+      "2021-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un factor común sistémico es hacer circular emociones no compartidas.",
+     "preguntas": [
+      "2026-076"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Milán",
+     "puntos": [
+      "Hipótesis, circularidad y neutralidad. Prescripción invariable y connotación positiva."
+     ]
+    },
+    {
+     "titulo": "Soluciones",
+     "puntos": [
+      "Pregunta milagro, excepciones, escalas y elogios."
+     ]
+    },
+    {
+     "titulo": "Ugazio",
+     "puntos": [
+      "Libertad: fobias. Bondad: obsesión. Poder: trastornos alimentarios. Pertenencia: depresión."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "«La solución es el problema»",
+     "r": "MRI de Palo Alto"
+    },
+    {
+     "p": "Límites, jerarquías y coaliciones",
+     "r": "Escuela estructural"
+    },
+    {
+     "p": "Pregunta milagro",
+     "r": "Terapia centrada en soluciones"
+    },
+    {
+     "p": "Tres principios de Milán",
+     "r": "Hipótesis, circularidad y neutralidad"
+    },
+    {
+     "p": "Apoyar a un miembro para romper el equilibrio",
+     "r": "Desequilibración"
+    },
+    {
+     "p": "Semántica familiar de la depresión según Ugazio",
+     "r": "Pertenencia"
+    }
+   ]
+  },
+  {
+   "id": "psicoterapias-04",
+   "nombre": "Terapia cognitiva y racional emotiva",
+   "resumen": "Ellis, Beck y otras.",
+   "hechos": [
+    {
+     "texto": "En el modelo de Ellis, C son las consecuencias emocionales y conductuales.",
+     "preguntas": [
+      "2012-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La letra D es la discusión de las creencias irracionales.",
+     "preguntas": [
+      "2009-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ansiedad del yo surge de creencias de descalificación personal.",
+     "preguntas": [
+      "2016-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El terapeuta racional emotivo es activo, directivo y didáctico, y no fomenta la catarsis.",
+     "preguntas": [
+      "2014-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con dificultades intelectuales se usan autoinstrucciones.",
+     "preguntas": [
+      "2014-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los pensamientos automáticos son los más accesibles.",
+     "preguntas": [
+      "2011-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las creencias intermedias son reglas y supuestos del tipo «si… entonces».",
+     "preguntas": [
+      "2016-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de Beck para la depresión trabaja pensamientos automáticos y esquemas.",
+     "preguntas": [
+      "2011-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia de autocontrol trata déficits en el manejo de la propia conducta.",
+     "preguntas": [
+      "2011-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la implosión hay base experimental y psicoanalítica.",
+     "preguntas": [
+      "2010-126"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Letras de Ellis",
+     "puntos": [
+      "A: suceso. B: creencia. C: consecuencia. D: discusión. E: nueva filosofía."
+     ]
+    },
+    {
+     "titulo": "Niveles cognitivos de Beck",
+     "puntos": [
+      "Pensamientos automáticos, creencias intermedias y creencias nucleares."
+     ]
+    },
+    {
+     "titulo": "Creencias irracionales",
+     "puntos": [
+      "Exigencia, catastrofismo, baja tolerancia a la frustración y condena."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Letra de la creencia en Ellis",
+     "r": "B"
+    },
+    {
+     "p": "Letra de la discusión",
+     "r": "D"
+    },
+    {
+     "p": "Cognición más accesible en Beck",
+     "r": "El pensamiento automático"
+    },
+    {
+     "p": "«Si fallo, no valgo»",
+     "r": "Creencia intermedia"
+    },
+    {
+     "p": "Creencia irracional primaria de Ellis",
+     "r": "La exigencia"
+    },
+    {
+     "p": "Autor de la implosión",
+     "r": "Stampfl"
+    }
+   ]
+  },
+  {
+   "id": "psicoterapias-05",
+   "nombre": "Terapias contextuales",
+   "resumen": "ACT, FAP, metacognitiva y mindfulness.",
+   "hechos": [
+    {
+     "texto": "Las terapias contextuales atienden al contexto, a la conducta verbal y a la función.",
+     "preguntas": [
+      "2017-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "ACT gira en torno a la evitación experiencial y los valores.",
+     "preguntas": [
+      "2014-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la psicosis, ACT crea distancia con el lenguaje y desarrolla la voluntad.",
+     "preguntas": [
+      "2025-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cinco reglas de la FAP son observar, evocar, reforzar, observar el efecto e interpretar.",
+     "preguntas": [
+      "2024-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las conductas clínicamente relevantes de tipo 3 son interpretaciones del paciente sobre su conducta.",
+     "preguntas": [
+      "2024-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia metacognitiva de Wells trata creencias sobre los pensamientos.",
+     "preguntas": [
+      "2023-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Posponer la preocupación es una técnica de Wells.",
+     "preguntas": [
+      "2026-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tarea de la rana no es de Wells; sí la del tigre y la asociación libre.",
+     "preguntas": [
+      "2021-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mindfulness no es verbal, según Germer.",
+     "preguntas": [
+      "2013-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia dialéctica fue la primera en incluir mindfulness en un tratamiento con varios componentes.",
+     "preguntas": [
+      "2023-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El CBASP enseña a ver la relación entre la conducta y sus efectos interpersonales.",
+     "preguntas": [
+      "2017-128"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hexágono de ACT",
+     "puntos": [
+      "Aceptación, defusión, presente, yo como contexto, valores y acción comprometida."
+     ]
+    },
+    {
+     "titulo": "Conductas clínicamente relevantes",
+     "puntos": [
+      "Tipo 1: problema en sesión. Tipo 2: mejoría en sesión. Tipo 3: interpretación."
+     ]
+    },
+    {
+     "titulo": "Autores",
+     "puntos": [
+      "ACT: Hayes. FAP: Kohlenberg y Tsai. CBASP: McCullough. Activación conductual: Jacobson y Martell."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autor de ACT",
+     "r": "Hayes"
+    },
+    {
+     "p": "Autores de la FAP",
+     "r": "Kohlenberg y Tsai"
+    },
+    {
+     "p": "Conducta de mejoría en sesión",
+     "r": "Tipo 2"
+    },
+    {
+     "p": "Posponer la preocupación",
+     "r": "Terapia metacognitiva de Wells"
+    },
+    {
+     "p": "Seis procesos de ACT",
+     "r": "Aceptación, defusión, presente, yo contexto, valores y acción"
+    },
+    {
+     "p": "Autor del CBASP",
+     "r": "McCullough"
+    }
+   ]
+  },
+  {
+   "id": "psicoterapias-06",
+   "nombre": "Terapia dialéctica conductual",
+   "resumen": "Linehan y el trastorno límite: el tratamiento más preguntado.",
+   "hechos": [
+    {
+     "texto": "Es la terapia más respaldada para el trastorno límite de la personalidad.",
+     "preguntas": [
+      "2009-149",
+      "2011-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Nació para tratar a personas con conducta suicida crónica.",
+     "preguntas": [
+      "2021-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se apoya en la teoría dialéctica y en la biosocial.",
+     "preguntas": [
+      "2023-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Su novedad es aceptar y validar para poder cambiar.",
+     "preguntas": [
+      "2015-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Uno de sus módulos es regular las emociones.",
+     "preguntas": [
+      "2012-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Otro módulo es la eficacia interpersonal.",
+     "preguntas": [
+      "2022-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tolerancia al malestar incluye supervivencia a las crisis y aceptación de la realidad.",
+     "preguntas": [
+      "2023-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Introduce mindfulness en los trastornos de la personalidad.",
+     "preguntas": [
+      "2015-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Trabaja las conductas que interfieren en la terapia.",
+     "preguntas": [
+      "2017-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La etapa 3 busca una felicidad e infelicidad ordinarias y reducir los problemas de la vida.",
+     "preguntas": [
+      "2024-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "STEPPS es un tratamiento solo grupal para el trastorno límite.",
+     "preguntas": [
+      "2024-204"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cuatro módulos",
+     "puntos": [
+      "Mindfulness, tolerancia al malestar, regulación emocional y eficacia interpersonal."
+     ]
+    },
+    {
+     "titulo": "Jerarquía de metas de la etapa 1",
+     "puntos": [
+      "Conductas que amenazan la vida, las que interfieren en la terapia y las que dañan la calidad de vida."
+     ]
+    },
+    {
+     "titulo": "Teoría biosocial",
+     "puntos": [
+      "Vulnerabilidad emocional biológica más un ambiente invalidante."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autora de la terapia dialéctica",
+     "r": "Linehan"
+    },
+    {
+     "p": "Cuatro módulos",
+     "r": "Mindfulness, tolerancia al malestar, regulación emocional y eficacia interpersonal"
+    },
+    {
+     "p": "Dos factores de la teoría biosocial",
+     "r": "Vulnerabilidad emocional y ambiente invalidante"
+    },
+    {
+     "p": "Primera meta de la etapa 1",
+     "r": "Las conductas que amenazan la vida"
+    },
+    {
+     "p": "Tratamiento solo grupal del trastorno límite",
+     "r": "STEPPS"
+    }
+   ]
+  },
+  {
+   "id": "psicoterapias-07",
+   "nombre": "Otras terapias para la personalidad",
+   "resumen": "Esquemas, mentalización, transferencia y cognitivo-analítica.",
+   "hechos": [
+    {
+     "texto": "La terapia de esquemas de Young deriva de Beck.",
+     "preguntas": [
+      "2014-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Da más peso al origen, a la relación terapéutica y a las técnicas emocionales.",
+     "preguntas": [
+      "2009-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los esquemas tempranos desadaptativos no son funcionales.",
+     "preguntas": [
+      "2013-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los diálogos imaginarios son una técnica experiencial.",
+     "preguntas": [
+      "2021-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una de sus dimensiones es desconexión y rechazo.",
+     "preguntas": [
+      "2024-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modo adulto sano integra y modera a los modos disfuncionales.",
+     "preguntas": [
+      "2026-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia basada en la mentalización es psicodinámica.",
+     "preguntas": [
+      "2017-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mentalizar es comprender la conducta propia y ajena por estados mentales; falla en el trastorno límite.",
+     "preguntas": [
+      "2014-107",
+      "2024-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tres modos prementalizadores son equivalencia psíquica, teleológico y simulado.",
+     "preguntas": [
+      "2021-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el modo simulado, el discurso es vacío y circular.",
+     "preguntas": [
+      "2024-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para mentalizar se activa el sistema de apego.",
+     "preguntas": [
+      "2022-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El perfil mentalizador tiene cuatro ejes: automático-controlado, uno mismo-otro, interno-externo y cognitivo-afectivo.",
+     "preguntas": [
+      "2023-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Párate, escucha y mira» se usa en la fase media.",
+     "preguntas": [
+      "2026-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia focalizada en la transferencia es psicodinámica y tiene evidencia en el trastorno límite.",
+     "preguntas": [
+      "2022-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La organización límite: defensas primitivas, difusión de identidad y prueba de realidad conservada.",
+     "preguntas": [
+      "2023-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Vigila tres canales: lo verbal, lo no verbal y la contratransferencia.",
+     "preguntas": [
+      "2025-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia cognitivo-analítica usa el modelo de estados múltiples del self.",
+     "preguntas": [
+      "2021-156",
+      "2023-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Benjamin usa el análisis estructural de la conducta social, con enfoque interpersonal.",
+     "preguntas": [
+      "2010-153",
+      "2015-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La MERIT de Lysaker está pensada para la psicosis y el grupo A.",
+     "preguntas": [
+      "2025-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Livesley y otros: fomentar la autoobservación desarrolla la metacognición.",
+     "preguntas": [
+      "2021-146"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Dimensiones de Young",
+     "puntos": [
+      "Desconexión y rechazo; autonomía deteriorada; límites deteriorados; orientación hacia los otros; sobrevigilancia e inhibición."
+     ]
+    },
+    {
+     "titulo": "Autores",
+     "puntos": [
+      "Mentalización: Bateman y Fonagy. Transferencia: Kernberg. Cognitivo-analítica: Ryle."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autores de la mentalización",
+     "r": "Bateman y Fonagy"
+    },
+    {
+     "p": "Autor de la terapia focalizada en la transferencia",
+     "r": "Kernberg"
+    },
+    {
+     "p": "Autor de la terapia cognitivo-analítica",
+     "r": "Ryle"
+    },
+    {
+     "p": "«Si lo pienso, es verdad»",
+     "r": "Equivalencia psíquica"
+    },
+    {
+     "p": "«Solo cuentan los actos»",
+     "r": "Modo teleológico"
+    },
+    {
+     "p": "Modo que integra a los demás en Young",
+     "r": "Adulto sano"
+    }
+   ]
+  },
+  {
+   "id": "psicoterapias-08",
+   "nombre": "Terapia interpersonal",
+   "resumen": "Klerman y Weissman: cuatro áreas y su adaptación al trastorno bipolar.",
+   "hechos": [
+    {
+     "texto": "Trabaja cuatro áreas: duelo, disputas, transición de rol y déficits interpersonales.",
+     "preguntas": [
+      "2009-144",
+      "2014-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los sucesos traumáticos familiares no son una de sus áreas.",
+     "preguntas": [
+      "2015-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ve la depresión como una enfermedad que aparece con cambios interpersonales.",
+     "preguntas": [
+      "2023-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Parte del diagnóstico.",
+     "preguntas": [
+      "2025-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se basa en el apego de Bowlby, a diferencia de la terapia de Beck.",
+     "preguntas": [
+      "2014-131",
+      "2025-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la transición de rol se deja el rol antiguo, se expresan sentimientos y se aprenden habilidades.",
+     "preguntas": [
+      "2013-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si hay varias áreas, se abordan en orden.",
+     "preguntas": [
+      "2026-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Su foco es resolver un problema vital relacionado con la depresión.",
+     "preguntas": [
+      "2023-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia interpersonal y del ritmo social trata el trastorno bipolar.",
+     "preguntas": [
+      "2013-145",
+      "2014-121",
+      "2017-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Esa adaptación regula las rutinas diarias.",
+     "preguntas": [
+      "2023-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las recaídas bipolares se deben a ritmos alterados, estrés vital y falta de adherencia.",
+     "preguntas": [
+      "2026-145"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases",
+     "puntos": [
+      "Inicial: diagnóstico, rol de enfermo e inventario interpersonal. Media: área elegida. Final: cierre."
+     ]
+    },
+    {
+     "titulo": "Autores",
+     "puntos": [
+      "Klerman y Weissman: depresión. Frank: ritmo social."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Cuatro áreas de la terapia interpersonal",
+     "r": "Duelo, disputas, transición de rol y déficits"
+    },
+    {
+     "p": "Base teórica",
+     "r": "El apego de Bowlby"
+    },
+    {
+     "p": "Autora del ritmo social",
+     "r": "Frank"
+    },
+    {
+     "p": "Trastorno que trata el ritmo social",
+     "r": "El bipolar"
+    },
+    {
+     "p": "Tres causas de recaída bipolar",
+     "r": "Ritmos, estrés vital y adherencia"
+    }
+   ]
+  },
+  {
+   "id": "psicoterapias-09",
+   "nombre": "Trauma y disociación en terapia",
+   "resumen": "EMDR, CPT, terapia centrada en el presente y BASK.",
+   "hechos": [
+    {
+     "texto": "En la fase de desensibilización de EMDR se usa estimulación bilateral visual, auditiva o táctil.",
+     "preguntas": [
+      "2016-072",
+      "2023-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un punto de estancamiento de la terapia de procesamiento cognitivo es culparse del trauma.",
+     "preguntas": [
+      "2026-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia centrada en el presente usa la relación terapéutica para mejorar las relaciones.",
+     "preguntas": [
+      "2026-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo BASK separa conducta, afecto, sensación y conocimiento.",
+     "preguntas": [
+      "2026-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fine trabaja la abreacción en la etapa de disolución del afecto.",
+     "preguntas": [
+      "2021-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la identidad disociativa, la terapia cognitiva debe repetirse en cada estado del yo.",
+     "preguntas": [
+      "2012-156"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ocho fases de EMDR",
+     "puntos": [
+      "Historia, preparación, evaluación, desensibilización, instalación, exploración corporal, cierre y reevaluación."
+     ]
+    },
+    {
+     "titulo": "Cinco temas de la terapia de procesamiento cognitivo",
+     "puntos": [
+      "Seguridad, confianza, poder y control, estima e intimidad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autora de EMDR",
+     "r": "Shapiro"
+    },
+    {
+     "p": "Autora de la terapia de procesamiento cognitivo",
+     "r": "Resick"
+    },
+    {
+     "p": "Letras de BASK",
+     "r": "Conducta, afecto, sensación y conocimiento"
+    },
+    {
+     "p": "Fase de EMDR con movimientos oculares",
+     "r": "Desensibilización"
+    },
+    {
+     "p": "Autor del modelo BASK",
+     "r": "Braun"
+    }
+   ]
+  },
+  {
+   "id": "psicoterapias-10",
+   "nombre": "Factores comunes y alianza",
+   "resumen": "Lambert, Bordin, Norcross y Wampold.",
+   "hechos": [
+    {
+     "texto": "Lambert atribuye cerca del 30 % del cambio a los factores comunes.",
+     "preguntas": [
+      "2017-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor con más peso para Lambert es el cambio extraterapéutico.",
+     "preguntas": [
+      "2024-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La variable que mejor predice el resultado son las características del paciente.",
+     "preguntas": [
+      "2023-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bordin: la alianza es vínculo y acuerdo en metas y tareas.",
+     "preguntas": [
+      "2017-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El paciente predice mejor el resultado que el terapeuta al valorar la alianza.",
+     "preguntas": [
+      "2023-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ruptura de la alianza es un fallo en el acuerdo, la colaboración o el vínculo.",
+     "preguntas": [
+      "2025-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pedir y usar la opinión del paciente es uno de los factores con más eficacia demostrada.",
+     "preguntas": [
+      "2023-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La autenticidad se considera probablemente eficaz.",
+     "preguntas": [
+      "2025-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La relación real es genuina y sin distorsiones.",
+     "preguntas": [
+      "2024-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dar una explicación racional del problema y del tratamiento es un factor común.",
+     "preguntas": [
+      "2016-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Frank propuso como factor común la activación de emociones intensas.",
+     "preguntas": [
+      "2024-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Demostrar que una terapia funciona no explica cómo funciona.",
+     "preguntas": [
+      "2025-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los usuarios de terapia son agentes activos del cambio.",
+     "preguntas": [
+      "2025-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las preferencias y el estilo de afrontamiento son moderadores del paciente.",
+     "preguntas": [
+      "2026-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La metacomunicación es un tipo de autorrevelación.",
+     "preguntas": [
+      "2025-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dar retroalimentación sobre un momento concreto no es meta de la autorrevelación.",
+     "preguntas": [
+      "2021-151"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reparto de Lambert",
+     "puntos": [
+      "Extraterapéutico: 40 %. Factores comunes: 30 %. Expectativa o placebo: 15 %. Técnicas: 15 %."
+     ]
+    },
+    {
+     "titulo": "Factores comunes de Frank",
+     "puntos": [
+      "Relación de confianza, contexto de curación, explicación o mito, y ritual."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Reparto de Lambert",
+     "r": "40, 30, 15 y 15 %"
+    },
+    {
+     "p": "Tres componentes de la alianza",
+     "r": "Vínculo, metas y tareas"
+    },
+    {
+     "p": "¿Quién predice mejor con la alianza?",
+     "r": "El paciente"
+    },
+    {
+     "p": "Autor de la alianza en tres componentes",
+     "r": "Bordin"
+    },
+    {
+     "p": "Autores de las rupturas de la alianza",
+     "r": "Safran y Muran"
+    }
+   ]
+  },
+  {
+   "id": "psicoterapias-11",
+   "nombre": "Terapeuta, adaptación e integración",
+   "resumen": "Beutler, reactancia, pericia e integración.",
+   "hechos": [
+    {
+     "texto": "Beutler relaciona la resistencia del paciente con la directividad.",
+     "preguntas": [
+      "2017-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con reactancia alta, funciona mejor un terapeuta menos directivo y las intervenciones paradójicas.",
+     "preguntas": [
+      "2023-186",
+      "2024-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cambio es más probable si el paciente se expone a lo que evita.",
+     "preguntas": [
+      "2025-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pedir tareas entre sesiones es una preferencia de actividad.",
+     "preguntas": [
+      "2024-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Forzar al paciente a encajar en el método es el lecho de Procusto.",
+     "preguntas": [
+      "2025-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estilo personal del terapeuta son sus rasgos propios al ejercer.",
+     "preguntas": [
+      "2024-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dudar de uno mismo, con buena autoestima, se asocia a mejores resultados.",
+     "preguntas": [
+      "2024-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los terapeutas eficaces son conscientes de sus procesos y no los vuelcan en la terapia.",
+     "preguntas": [
+      "2025-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pericia clínica es el nivel más alto de habilidad y efectividad.",
+     "preguntas": [
+      "2024-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La práctica deliberada es un entrenamiento sistemático con mentor y retroalimentación.",
+     "preguntas": [
+      "2024-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La integración metateórica solo une enfoques compatibles en su epistemología.",
+     "preguntas": [
+      "2022-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La psicodinámica cíclica de Wachtel es una integración teórica híbrida.",
+     "preguntas": [
+      "2025-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El desmantelamiento compara el tratamiento completo con otro sin un componente.",
+     "preguntas": [
+      "2015-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Asimilación de Stiles: quien enuncia bien su problema está en la fase de clarificación.",
+     "preguntas": [
+      "2025-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante una creencia delirante, conviene explorar sin confirmar ni negar.",
+     "preguntas": [
+      "2013-147"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de integración",
+     "puntos": [
+      "Eclecticismo técnico: Lazarus. Integración teórica: Wachtel. Factores comunes: Frank. Integración asimilativa: Messer."
+     ]
+    },
+    {
+     "titulo": "Asimilación de Stiles",
+     "puntos": [
+      "Rechazo, pensamientos no deseados, conciencia vaga, clarificación, comprensión, aplicación, solución y dominio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Paciente con reactancia alta: ¿más o menos directivo?",
+     "r": "Menos directivo"
+    },
+    {
+     "p": "Autor del eclecticismo técnico",
+     "r": "Lazarus"
+    },
+    {
+     "p": "Entrenar con mentor y retroalimentación",
+     "r": "Práctica deliberada"
+    },
+    {
+     "p": "Adaptar el paciente al método",
+     "r": "Lecho de Procusto"
+    },
+    {
+     "p": "Autor de la asimilación de experiencias problemáticas",
+     "r": "Stiles"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-118": "psicoterapias-04",
+  "2009-120": "psicoterapias-01",
+  "2009-123": "psicoterapias-01",
+  "2009-144": "psicoterapias-08",
+  "2009-148": "psicoterapias-07",
+  "2009-149": "psicoterapias-06",
+  "2010-126": "psicoterapias-04",
+  "2010-153": "psicoterapias-07",
+  "2010-244": "psicoterapias-01",
+  "2011-147": "psicoterapias-02",
+  "2011-148": "psicoterapias-02",
+  "2011-169": "psicoterapias-06",
+  "2011-185": "psicoterapias-03",
+  "2011-192": "psicoterapias-04",
+  "2011-193": "psicoterapias-04",
+  "2011-204": "psicoterapias-04",
+  "2012-156": "psicoterapias-09",
+  "2012-206": "psicoterapias-06",
+  "2012-214": "psicoterapias-04",
+  "2012-215": "psicoterapias-02",
+  "2013-142": "psicoterapias-08",
+  "2013-145": "psicoterapias-08",
+  "2013-147": "psicoterapias-11",
+  "2013-176": "psicoterapias-07",
+  "2013-188": "psicoterapias-05",
+  "2013-217": "psicoterapias-03",
+  "2014-107": "psicoterapias-07",
+  "2014-108": "psicoterapias-07",
+  "2014-110": "psicoterapias-05",
+  "2014-120": "psicoterapias-08",
+  "2014-121": "psicoterapias-08",
+  "2014-124": "psicoterapias-04",
+  "2014-125": "psicoterapias-04",
+  "2014-127": "psicoterapias-03",
+  "2014-131": "psicoterapias-08",
+  "2014-159": "psicoterapias-03",
+  "2014-160": "psicoterapias-01",
+  "2015-139": "psicoterapias-02",
+  "2015-140": "psicoterapias-11",
+  "2015-141": "psicoterapias-03",
+  "2015-143": "psicoterapias-03",
+  "2015-144": "psicoterapias-03",
+  "2015-146": "psicoterapias-02",
+  "2015-148": "psicoterapias-02",
+  "2015-168": "psicoterapias-06",
+  "2015-169": "psicoterapias-06",
+  "2015-171": "psicoterapias-07",
+  "2015-182": "psicoterapias-08",
+  "2016-072": "psicoterapias-09",
+  "2016-104": "psicoterapias-10",
+  "2016-105": "psicoterapias-03",
+  "2016-108": "psicoterapias-02",
+  "2016-110": "psicoterapias-04",
+  "2016-117": "psicoterapias-04",
+  "2017-120": "psicoterapias-08",
+  "2017-128": "psicoterapias-05",
+  "2017-131": "psicoterapias-06",
+  "2017-132": "psicoterapias-07",
+  "2017-148": "psicoterapias-05",
+  "2017-151": "psicoterapias-01",
+  "2017-152": "psicoterapias-03",
+  "2017-153": "psicoterapias-11",
+  "2017-154": "psicoterapias-10",
+  "2017-155": "psicoterapias-10",
+  "2017-158": "psicoterapias-02",
+  "2017-160": "psicoterapias-03",
+  "2017-161": "psicoterapias-01",
+  "2021-134": "psicoterapias-09",
+  "2021-135": "psicoterapias-03",
+  "2021-143": "psicoterapias-03",
+  "2021-145": "psicoterapias-07",
+  "2021-146": "psicoterapias-07",
+  "2021-150": "psicoterapias-02",
+  "2021-151": "psicoterapias-10",
+  "2021-153": "psicoterapias-07",
+  "2021-155": "psicoterapias-06",
+  "2021-156": "psicoterapias-07",
+  "2021-157": "psicoterapias-05",
+  "2022-128": "psicoterapias-06",
+  "2022-159": "psicoterapias-02",
+  "2022-160": "psicoterapias-07",
+  "2022-161": "psicoterapias-02",
+  "2022-162": "psicoterapias-03",
+  "2022-163": "psicoterapias-03",
+  "2022-164": "psicoterapias-11",
+  "2022-175": "psicoterapias-07",
+  "2023-155": "psicoterapias-08",
+  "2023-157": "psicoterapias-08",
+  "2023-174": "psicoterapias-05",
+  "2023-178": "psicoterapias-09",
+  "2023-184": "psicoterapias-05",
+  "2023-186": "psicoterapias-11",
+  "2023-187": "psicoterapias-03",
+  "2023-188": "psicoterapias-01",
+  "2023-190": "psicoterapias-10",
+  "2023-191": "psicoterapias-10",
+  "2023-192": "psicoterapias-10",
+  "2023-193": "psicoterapias-03",
+  "2023-195": "psicoterapias-06",
+  "2023-197": "psicoterapias-06",
+  "2023-199": "psicoterapias-07",
+  "2023-200": "psicoterapias-07",
+  "2023-201": "psicoterapias-07",
+  "2023-207": "psicoterapias-08",
+  "2024-019": "psicoterapias-11",
+  "2024-095": "psicoterapias-05",
+  "2024-098": "psicoterapias-05",
+  "2024-112": "psicoterapias-01",
+  "2024-113": "psicoterapias-10",
+  "2024-114": "psicoterapias-07",
+  "2024-130": "psicoterapias-10",
+  "2024-131": "psicoterapias-11",
+  "2024-132": "psicoterapias-11",
+  "2024-133": "psicoterapias-11",
+  "2024-134": "psicoterapias-10",
+  "2024-140": "psicoterapias-07",
+  "2024-147": "psicoterapias-11",
+  "2024-148": "psicoterapias-07",
+  "2024-155": "psicoterapias-11",
+  "2024-203": "psicoterapias-06",
+  "2024-204": "psicoterapias-06",
+  "2025-079": "psicoterapias-02",
+  "2025-084": "psicoterapias-08",
+  "2025-085": "psicoterapias-11",
+  "2025-087": "psicoterapias-11",
+  "2025-088": "psicoterapias-10",
+  "2025-089": "psicoterapias-03",
+  "2025-090": "psicoterapias-03",
+  "2025-092": "psicoterapias-03",
+  "2025-093": "psicoterapias-03",
+  "2025-094": "psicoterapias-02",
+  "2025-095": "psicoterapias-02",
+  "2025-096": "psicoterapias-02",
+  "2025-097": "psicoterapias-07",
+  "2025-100": "psicoterapias-10",
+  "2025-103": "psicoterapias-10",
+  "2025-104": "psicoterapias-11",
+  "2025-105": "psicoterapias-07",
+  "2025-106": "psicoterapias-11",
+  "2025-107": "psicoterapias-10",
+  "2025-108": "psicoterapias-10",
+  "2025-115": "psicoterapias-08",
+  "2025-159": "psicoterapias-05",
+  "2025-167": "psicoterapias-11",
+  "2025-195": "psicoterapias-01",
+  "2026-076": "psicoterapias-03",
+  "2026-077": "psicoterapias-07",
+  "2026-078": "psicoterapias-10",
+  "2026-114": "psicoterapias-08",
+  "2026-119": "psicoterapias-03",
+  "2026-120": "psicoterapias-02",
+  "2026-121": "psicoterapias-09",
+  "2026-127": "psicoterapias-09",
+  "2026-141": "psicoterapias-05",
+  "2026-144": "psicoterapias-09",
+  "2026-145": "psicoterapias-08",
+  "2026-161": "psicoterapias-07",
+  "2026-162": "psicoterapias-02",
+  "2026-208": "psicoterapias-01"
+ }
+}
