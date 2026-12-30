@@ -89,4 +89,16 @@ check('año del examen: convocatoria 2025-2026 → 2026', F.anio_de('Convocatori
 check('tipo de documento', F.tipo_de('Cuaderno de examen') == 'cuaderno' and F.tipo_de('Plantilla de respuestas correctas') == 'plantilla' and F.tipo_de('Cuaderno de imágenes') == 'imagenes')
 check('titulación: Psicología sí, Medicina y Farmacia no', F.es_psicologia('PSICOLOGÍA cuaderno 2020') and not F.es_psicologia('MEDICINA cuaderno 2020') and not F.es_psicologia('FARMACIA cuaderno 2020'))
 c = []; F.anota(c, 'https://x/a.pdf', 'Plantilla provisional de respuestas PSICOLOGÍA 2024'); check('plantilla provisional se distingue de la definitiva', c and c[0]['tipo'] == 'plantilla_provisional')
+import json
+RAIZ = pathlib.Path(__file__).resolve().parent.parent
+_P = json.loads((RAIZ / 'data' / 'pir.json').read_text(encoding='utf-8'))['preguntas']
+# notas de vigencia / alegaciones: ids que existen y campos válidos
+_N = json.loads((RAIZ / 'data' / 'notas.json').read_text(encoding='utf-8'))['notas']; _ids = {q['id']: q for q in _P}; _mn = []
+for i, n in _N.items():
+    if i not in _ids: _mn.append((i, 'id inexistente')); continue
+    if n.get('estado') not in ('desactualizada', 'discutible', 'alegacion'): _mn.append((i, 'estado'))
+    if not str(n.get('nota', '')).strip(): _mn.append((i, 'nota vacía'))
+    if n.get('opcion_actual') not in (None, *range(1, len(_ids[i]['opciones']) + 1)) or n.get('opcion_actual') == _ids[i].get('correcta'): _mn.append((i, 'opcion_actual'))
+    if not isinstance(n.get('revisada'), bool): _mn.append((i, 'revisada'))
+check(f'notas de preguntas ({len(_N)}): ids existentes y campos válidos', not _mn, str(_mn[:5]))
 print('\nTODO OK' if ok else '\nHAY FALLOS'); sys.exit(0 if ok else 1)

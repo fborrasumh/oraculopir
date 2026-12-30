@@ -117,6 +117,10 @@ python3 build.py                   # monta index.html
 node tests/test_nucleo.js          # predicción, validación, muestreo, puntuación, comprobaciones del generador
 python3 tests/test_datos.py        # extracción de cuadernos y plantillas (textos de prueba)
 python3 tests/smoke_test.py        # app completa en Chromium con IA simulada
+python3 scripts/temario_build.py       # genera temario/ desde temario/fuente/*.json
+python3 scripts/infografias_build.py   # valida infografias/fuente/*.txt y genera las páginas y el índice
+python3 scripts/infografias_pdf.py     # hace el PDF completo (Chrome, poppler y pikepdf)
+python3 scripts/flyer_build.py         # flyer/index.html (qrcode); la imagen y el PDF, con scripts/flyer_render.py
 ```
 
 ## Autoría
@@ -136,3 +140,13 @@ Borrás Rocher, F. (2026). *OráculoPIR* (v1.0.0) [Software]. https://github.com
 ## Licencia
 
 Código: MIT. Véase [LICENSE](LICENSE). Las preguntas oficiales pertenecen a su fuente (Ministerio de Sanidad) y se reproducen citándola.
+
+### Infografías (`infografias/`)
+
+Los mapas se escriben en `infografias/fuente/<asignatura>.txt`: por cada tema, tres o cuatro columnas de nodos, relaciones `a1>b1 verbo 3,12` (los números son las frases de la ficha que la apoyan) y una tabla. `python3 scripts/infografias_build.py --frases <tema>` lista las frases numeradas. El generador se detiene si una cifra no está en la ficha, si una relación no tiene cita, si va hacia atrás o si queda un nodo suelto. No se editan a mano `infografias/temas/` ni `infografias/index.html`.
+
+### Preguntas con el criterio cambiado y alegaciones (`data/notas.json`)
+
+Algunas respuestas oficiales eran correctas en su año, pero las guías, las normas o el conocimiento han cambiado. `scripts/pir_vigencia.py` (paso `vigencia` de Actions) revisa todas las preguntas oficiales con IA en dos pasadas: un revisor marca las que cree desactualizadas y otro, independiente, intenta defender la respuesta oficial. Lo marcado se verifica después una a una antes de pasar a `data/notas.json`. Es una criba, no una revisión completa.
+
+Las notas viven en `data/notas.json`, que se edita a mano: id de la pregunta, `estado` (`desactualizada`, `discutible` o `alegacion`), `nota` para el estudiante, `opcion_actual`, `origen`, `revisada` y `aviso` (enlace a la incidencia). La app muestra la nota al corregir la pregunta y la tiene en cuenta en «¿Por qué? (IA)», pero **nunca cambia la respuesta oficial**, que es la que se puntuó. Las alegaciones que lleguen por «Avisar de un error» se añaden aquí.
