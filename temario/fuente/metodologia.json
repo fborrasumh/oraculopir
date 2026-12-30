@@ -1,0 +1,1558 @@
+{
+ "asig": "metodologia",
+ "temas": [
+  {
+   "id": "metodologia-01",
+   "nombre": "Fiabilidad",
+   "resumen": "Estabilidad, equivalencia y consistencia interna.",
+   "hechos": [
+    {
+     "texto": "Un test es fiable si sus puntuaciones son precisas, estables y libres de error de medida.",
+     "preguntas": [
+      "2011-237",
+      "2013-051",
+      "2014-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método de formas paralelas aplica una versión alternativa en una segunda ocasión.",
+     "preguntas": [
+      "2009-181",
+      "2014-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estabilidad es obtener la misma puntuación en momentos distintos.",
+     "preguntas": [
+      "2010-225",
+      "2011-239"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El alfa de Cronbach es el índice más usado de consistencia interna.",
+     "preguntas": [
+      "2011-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El alfa es un límite inferior de la fiabilidad.",
+     "preguntas": [
+      "2011-238"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La consistencia interna es el grado en que covarían los ítems.",
+     "preguntas": [
+      "2013-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los métodos de dos mitades miden consistencia interna.",
+     "preguntas": [
+      "2016-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con formas alternativas y aplicación diferida, el error viene del muestreo de contenidos y de tiempos.",
+     "preguntas": [
+      "2025-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La concordancia consensuada es una forma cualitativa de fiabilidad entre observadores.",
+     "preguntas": [
+      "2011-118"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fuentes de error",
+     "puntos": [
+      "Test-retest: tiempo. Formas paralelas: contenido. Dos mitades y alfa: contenido y homogeneidad."
+     ]
+    },
+    {
+     "titulo": "Longitud",
+     "puntos": [
+      "Spearman-Brown: más ítems paralelos, más fiabilidad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Índice de consistencia interna más usado",
+     "r": "Alfa de Cronbach"
+    },
+    {
+     "p": "¿Qué mide el test-retest?",
+     "r": "La estabilidad"
+    },
+    {
+     "p": "Fórmula que relaciona longitud y fiabilidad",
+     "r": "Spearman-Brown"
+    },
+    {
+     "p": "Método que necesita dos versiones",
+     "r": "Formas paralelas"
+    },
+    {
+     "p": "¿Qué miden las dos mitades?",
+     "r": "Consistencia interna"
+    }
+   ]
+  },
+  {
+   "id": "metodologia-02",
+   "nombre": "Validez de los tests y diagnóstico",
+   "resumen": "Contenido, constructo, criterio y precisión diagnóstica.",
+   "hechos": [
+    {
+     "texto": "La validez de contenido exige ítems relevantes y representativos.",
+     "preguntas": [
+      "2009-187",
+      "2010-214",
+      "2015-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La validez de constructo mide un rasgo hipotético y engloba a las demás.",
+     "preguntas": [
+      "2010-232",
+      "2013-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La validez convergente es la correlación alta con otra medida del mismo constructo.",
+     "preguntas": [
+      "2011-236"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La matriz multimétodo-multirrasgo da validez convergente y discriminante.",
+     "preguntas": [
+      "2013-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La validez de criterio es la más relevante para detectar trastornos.",
+     "preguntas": [
+      "2013-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fiabilidad no es una fuente de evidencia de validez en los estándares de 2014.",
+     "preguntas": [
+      "2026-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La relación con otras variables se puede estudiar desde la teoría clásica.",
+     "preguntas": [
+      "2022-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La correlación biserial puntual sirve con un test continuo y un criterio dicotómico.",
+     "preguntas": [
+      "2016-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sensibilidad es la capacidad de detectar los casos.",
+     "preguntas": [
+      "2015-052",
+      "2017-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un punto de corte muy alto aumenta los falsos negativos.",
+     "preguntas": [
+      "2015-051"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Evidencias de validez (2014)",
+     "puntos": [
+      "Contenido, procesos de respuesta, estructura interna, relación con otras variables y consecuencias."
+     ]
+    },
+    {
+     "titulo": "Precisión diagnóstica",
+     "puntos": [
+      "Sensibilidad: verdaderos positivos entre enfermos. Especificidad: verdaderos negativos entre sanos.",
+      "Valor predictivo positivo: enfermos entre los positivos; sube con la prevalencia."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Proporción de enfermos bien detectados",
+     "r": "Sensibilidad"
+    },
+    {
+     "p": "Proporción de sanos bien clasificados",
+     "r": "Especificidad"
+    },
+    {
+     "p": "Diseño de Campbell y Fiske",
+     "r": "Matriz multimétodo-multirrasgo"
+    },
+    {
+     "p": "Validez que engloba a las demás",
+     "r": "La de constructo"
+    },
+    {
+     "p": "Efecto de subir el punto de corte",
+     "r": "Más falsos negativos"
+    }
+   ]
+  },
+  {
+   "id": "metodologia-03",
+   "nombre": "Puntuaciones, baremos y teoría de respuesta al ítem",
+   "resumen": "Percentiles, T, z, test adaptativos y DIF.",
+   "hechos": [
+    {
+     "texto": "El percentil indica el porcentaje del grupo que queda por debajo.",
+     "preguntas": [
+      "2009-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los percentiles tienen distancias desiguales y no permiten calcular diferencias.",
+     "preguntas": [
+      "2013-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las puntuaciones típicas normalizadas permiten comparar pruebas; el 0 deja por debajo al 50 %.",
+     "preguntas": [
+      "2013-063",
+      "2016-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con media 50 y desviación 10, una z de 0,8 supera a una T de 55.",
+     "preguntas": [
+      "2021-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La interpretación criterial valora el dominio de un contenido sin comparar con otros.",
+     "preguntas": [
+      "2013-056",
+      "2015-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El último paso al construir un test son las normas de interpretación.",
+     "preguntas": [
+      "2012-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tests adaptativos eligen cada ítem según la respuesta anterior.",
+     "preguntas": [
+      "2015-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estrategia más usada en ellos es la ramificación variable.",
+     "preguntas": [
+      "2021-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La función de información equivale a la fiabilidad en la teoría clásica.",
+     "preguntas": [
+      "2021-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los modelos de 1 y 2 parámetros, la información es máxima cuando el nivel coincide con la dificultad.",
+     "preguntas": [
+      "2026-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La independencia local exige que un ítem no dependa de otro.",
+     "preguntas": [
+      "2022-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La teoría de respuesta al ítem permite comparar tests distintos sin que sean paralelos.",
+     "preguntas": [
+      "2025-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diseño de anclaje se usa para equiparar tests.",
+     "preguntas": [
+      "2023-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mantel-Haenszel detecta el funcionamiento diferencial de un ítem.",
+     "preguntas": [
+      "2026-009"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Escalas",
+     "puntos": [
+      "z: media 0 y desviación 1. T: 50 y 10. Cociente: 100 y 15. Eneatipos: 5 y 2."
+     ]
+    },
+    {
+     "titulo": "Modelos",
+     "puntos": [
+      "Un parámetro: dificultad. Dos: también discriminación. Tres: también pseudoazar."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Media y desviación de la escala T",
+     "r": "50 y 10"
+    },
+    {
+     "p": "Media y desviación de los eneatipos",
+     "r": "5 y 2"
+    },
+    {
+     "p": "Parámetro que añade el modelo de dos",
+     "r": "La discriminación"
+    },
+    {
+     "p": "Técnica para el funcionamiento diferencial",
+     "r": "Mantel-Haenszel"
+    },
+    {
+     "p": "Equivalente de la fiabilidad en la respuesta al ítem",
+     "r": "La función de información"
+    },
+    {
+     "p": "¿Se pueden restar percentiles?",
+     "r": "No"
+    }
+   ]
+  },
+  {
+   "id": "metodologia-04",
+   "nombre": "Diseños experimentales",
+   "resumen": "Aleatorización, bloques, factoriales y medidas repetidas.",
+   "hechos": [
+    {
+     "texto": "Lo que permite inferir causalidad es manipular la variable independiente y controlar las extrañas.",
+     "preguntas": [
+      "2011-243",
+      "2015-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aleatorización asigna al azar los sujetos a las condiciones y reduce el sesgo de selección.",
+     "preguntas": [
+      "2012-244",
+      "2017-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los grupos placebo son propios de los experimentos.",
+     "preguntas": [
+      "2009-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un diseño factorial estudia efectos principales e interacción; el de 2 × 4 tiene ocho tratamientos.",
+     "preguntas": [
+      "2009-230",
+      "2015-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los niveles son los valores de la variable independiente.",
+     "preguntas": [
+      "2009-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En bloques aleatorios se asignan los tratamientos dentro de cada bloque: baja el error y sube la potencia.",
+     "preguntas": [
+      "2017-048",
+      "2021-005",
+      "2022-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cuadrado latino es un diseño de bloques.",
+     "preguntas": [
+      "2014-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diseño jerárquico es estructuralmente incompleto.",
+     "preguntas": [
+      "2022-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diseño de covarianza usa control estadístico, no experimental.",
+     "preguntas": [
+      "2021-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los diseños intrasujeto son económicos y deben controlar el efecto de orden.",
+     "preguntas": [
+      "2009-229",
+      "2015-032",
+      "2024-015"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Control del orden",
+     "puntos": [
+      "Contrabalanceo, aleatorización del orden e intervalos entre tratamientos."
+     ]
+    },
+    {
+     "titulo": "Variables",
+     "puntos": [
+      "Independiente: se manipula. Dependiente: se mide. Extraña: se controla."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Efecto propio de los diseños intrasujeto",
+     "r": "El de orden"
+    },
+    {
+     "p": "Tratamientos en un factorial 2 × 4",
+     "r": "Ocho"
+    },
+    {
+     "p": "¿Qué gana un diseño de bloques?",
+     "r": "Menos error y más potencia"
+    },
+    {
+     "p": "Técnica que reduce el sesgo de selección",
+     "r": "La aleatorización"
+    },
+    {
+     "p": "Control propio del diseño de covarianza",
+     "r": "El estadístico"
+    }
+   ]
+  },
+  {
+   "id": "metodologia-05",
+   "nombre": "Diseños no experimentales y muestreo",
+   "resumen": "Cuasiexperimentos, caso único, encuestas y epidemiología.",
+   "hechos": [
+    {
+     "texto": "En los cuasiexperimentos no hay asignación aleatoria.",
+     "preguntas": [
+      "2012-247",
+      "2014-086",
+      "2015-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el diseño de cohortes, la cohorte anterior sirve de control no equivalente.",
+     "preguntas": [
+      "2016-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la discontinuidad de la regresión, la regla de asignación es no aleatoria pero conocida.",
+     "preguntas": [
+      "2017-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diseño de casos y controles es ex post facto y no demuestra causalidad.",
+     "preguntas": [
+      "2015-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diseño longitudinal mide a las mismas personas en varios momentos.",
+     "preguntas": [
+      "2010-202",
+      "2013-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estudios de panel son propios de las encuestas.",
+     "preguntas": [
+      "2009-253"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Comparar a pacientes y controles en un momento es un estudio transversal.",
+     "preguntas": [
+      "2013-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La línea base son las medidas anteriores al tratamiento en un caso único.",
+     "preguntas": [
+      "2015-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La línea base múltiple es un diseño de caso único.",
+     "preguntas": [
+      "2011-258"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estudios de caso generalizan poco.",
+     "preguntas": [
+      "2010-255"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una muestra representativa refleja las características de la población y tiene tamaño suficiente.",
+     "preguntas": [
+      "2009-234",
+      "2015-030",
+      "2016-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El muestreo por conglomerados usa agrupaciones naturales.",
+     "preguntas": [
+      "2014-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el estratificado, la afijación uniforme da el mismo tamaño a cada estrato, no uno proporcional.",
+     "preguntas": [
+      "2021-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las categorías observacionales codifican conductas.",
+     "preguntas": [
+      "2009-260"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La división en intervalos no pertenece al muestreo intersesional.",
+     "preguntas": [
+      "2022-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La expectativa del observador es anticipar conductas.",
+     "preguntas": [
+      "2011-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La incidencia cuenta los casos nuevos en un período.",
+     "preguntas": [
+      "2013-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los métodos mixtos integran datos cualitativos y cuantitativos.",
+     "preguntas": [
+      "2026-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el informe, el método describe cómo se hizo el estudio.",
+     "preguntas": [
+      "2011-240"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los resultados recogen los datos resumidos y los análisis.",
+     "preguntas": [
+      "2016-122"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Epidemiología",
+     "puntos": [
+      "Prevalencia: casos existentes. Incidencia: casos nuevos. Riesgo relativo: cohortes. Razón de probabilidades: casos y controles."
+     ]
+    },
+    {
+     "titulo": "Caso único",
+     "puntos": [
+      "A-B, A-B-A-B con retirada, línea base múltiple y cambio de criterio."
+     ]
+    },
+    {
+     "titulo": "Afijación",
+     "puntos": [
+      "Uniforme: igual en cada estrato. Proporcional: según la población. Óptima: también según la variabilidad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Casos nuevos en un período",
+     "r": "Incidencia"
+    },
+    {
+     "p": "Casos existentes",
+     "r": "Prevalencia"
+    },
+    {
+     "p": "Diferencia entre experimento y cuasiexperimento",
+     "r": "La asignación aleatoria"
+    },
+    {
+     "p": "Seguir a las mismas personas años",
+     "r": "Diseño longitudinal"
+    },
+    {
+     "p": "Diseño sin retirar el tratamiento en caso único",
+     "r": "Línea base múltiple"
+    },
+    {
+     "p": "Muestrear colegios enteros",
+     "r": "Conglomerados"
+    }
+   ]
+  },
+  {
+   "id": "metodologia-06",
+   "nombre": "Validez de la investigación y eficacia clínica",
+   "resumen": "Interna, externa, tamaño del efecto y metaanálisis.",
+   "hechos": [
+    {
+     "texto": "La validez interna permite concluir sobre causa y efecto al descartar otras explicaciones.",
+     "preguntas": [
+      "2011-242",
+      "2012-246",
+      "2014-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La validez externa de población permite generalizar.",
+     "preguntas": [
+      "2012-243"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto de la muestra puede reducir la validez externa de un cuasiexperimento.",
+     "preguntas": [
+      "2011-241"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tamaño del efecto es la diferencia de medias dividida por la desviación típica conjunta.",
+     "preguntas": [
+      "2016-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tamaño del efecto es la variable principal de los metaanálisis.",
+     "preguntas": [
+      "2015-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El metaanálisis combina estadísticamente estudios con la misma hipótesis.",
+     "preguntas": [
+      "2009-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estudios de efectividad prueban el tratamiento en la práctica real.",
+     "preguntas": [
+      "2016-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tratamiento paramétrico varía la cantidad de un ingrediente.",
+     "preguntas": [
+      "2016-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Eta cuadrado equivale al coeficiente de determinación.",
+     "preguntas": [
+      "2023-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Que F sea significativa no implica un efecto importante.",
+     "preguntas": [
+      "2021-002"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Amenazas a la validez interna",
+     "puntos": [
+      "Historia, maduración, regresión a la media, selección, mortalidad e instrumentación."
+     ]
+    },
+    {
+     "titulo": "Valores orientativos de Cohen",
+     "puntos": [
+      "d: 0,2 pequeño, 0,5 mediano y 0,8 grande."
+     ]
+    },
+    {
+     "titulo": "Ingredientes activos",
+     "puntos": [
+      "Desmantelamiento: quitar partes. Constructiva: añadir partes. Paramétrica: cambiar la dosis."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Validez que asegura la causa y el efecto",
+     "r": "La interna"
+    },
+    {
+     "p": "Validez que permite generalizar",
+     "r": "La externa"
+    },
+    {
+     "p": "Eficacia o efectividad: ¿cuál en la clínica real?",
+     "r": "La efectividad"
+    },
+    {
+     "p": "Valor grande de la d de Cohen",
+     "r": "0,8"
+    },
+    {
+     "p": "Estrategia que quita componentes",
+     "r": "Desmantelamiento"
+    }
+   ]
+  },
+  {
+   "id": "metodologia-07",
+   "nombre": "Estadística descriptiva y distribuciones",
+   "resumen": "Curva normal, gráficos y tipos de variables.",
+   "hechos": [
+    {
+     "texto": "En la distribución normal, la media es igual a la mediana.",
+     "preguntas": [
+      "2015-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distribución normal unitaria tiene media 0 y desviación 1, no 100 y 15.",
+     "preguntas": [
+      "2025-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una distribución con poca variabilidad es leptocúrtica.",
+     "preguntas": [
+      "2013-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El índice de asimetría de Fisher usa todas las puntuaciones.",
+     "preguntas": [
+      "2024-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El segundo cuartil es el percentil 50, no el 20.",
+     "preguntas": [
+      "2014-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La frecuencia acumulada cuenta un valor y todos los inferiores.",
+     "preguntas": [
+      "2014-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La caja de un diagrama de cajas recoge el 50 % central, la amplitud intercuartílica.",
+     "preguntas": [
+      "2017-045",
+      "2023-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un valor atípico está a más de 1,5 amplitudes intercuartílicas de la caja.",
+     "preguntas": [
+      "2012-257",
+      "2021-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiempo es una variable cuantitativa continua.",
+     "preguntas": [
+      "2013-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diagrama de dispersión muestra la relación entre variables cuantitativas.",
+     "preguntas": [
+      "2014-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La t de Student se acerca a la normal al aumentar los grados de libertad.",
+     "preguntas": [
+      "2015-025",
+      "2016-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distribución muestral de la media es normal si lo es la variable o si la muestra es grande.",
+     "preguntas": [
+      "2010-260"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A menor varianza del estimador, mayor eficiencia.",
+     "preguntas": [
+      "2016-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Kolmogorov-Smirnov comprueba el ajuste a una distribución teórica.",
+     "preguntas": [
+      "2026-012"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Curva normal",
+     "puntos": [
+      "±1 desviación: 68 %. ±2: 95 %. ±3: 99,7 %."
+     ]
+    },
+    {
+     "titulo": "Escalas de medida",
+     "puntos": [
+      "Nominal, ordinal, intervalo y razón."
+     ]
+    },
+    {
+     "titulo": "Asimetría",
+     "puntos": [
+      "Positiva: cola a la derecha y media mayor que mediana. Negativa: al revés."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Porcentaje entre ±1 desviación",
+     "r": "68 %"
+    },
+    {
+     "p": "Prueba de normalidad",
+     "r": "Kolmogorov-Smirnov"
+    },
+    {
+     "p": "Media mayor que mediana",
+     "r": "Asimetría positiva"
+    },
+    {
+     "p": "Límite de los valores atípicos",
+     "r": "1,5 amplitudes intercuartílicas"
+    },
+    {
+     "p": "Escala con cero absoluto",
+     "r": "La de razón"
+    }
+   ]
+  },
+  {
+   "id": "metodologia-08",
+   "nombre": "Contraste de hipótesis",
+   "resumen": "Errores, valor p, potencia y comparaciones múltiples.",
+   "hechos": [
+    {
+     "texto": "La hipótesis nula se da por verdadera hasta contrastarla.",
+     "preguntas": [
+      "2013-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El error de tipo I es rechazar una hipótesis nula verdadera.",
+     "preguntas": [
+      "2009-226",
+      "2012-242"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El error de tipo II es no rechazar una hipótesis nula falsa.",
+     "preguntas": [
+      "2015-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Alfa es la probabilidad de cometer el error de tipo I, por eso se fija muy pequeña.",
+     "preguntas": [
+      "2016-004",
+      "2024-016",
+      "2025-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El valor p es la probabilidad de un resultado igual o más extremo si la hipótesis nula es cierta.",
+     "preguntas": [
+      "2012-245",
+      "2017-043",
+      "2026-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La región crítica es la zona de rechazo.",
+     "preguntas": [
+      "2016-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un intervalo de confianza contiene el parámetro con alta probabilidad.",
+     "preguntas": [
+      "2013-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el intervalo de una diferencia no incluye el 0, se rechaza la hipótesis nula.",
+     "preguntas": [
+      "2015-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La potencia sube con un efecto grande, poca variabilidad y más muestra.",
+     "preguntas": [
+      "2024-011",
+      "2025-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tasa de error por familia es la probabilidad de algún error de tipo I en un conjunto de comparaciones.",
+     "preguntas": [
+      "2012-249"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bonferroni y Tukey reducen el error de tipo I.",
+     "preguntas": [
+      "2024-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para comparar un control con el resto no se usa Newman-Keuls, sino Dunnett.",
+     "preguntas": [
+      "2021-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tukey es la prueba para todos los pares de medias si se cumplen los supuestos.",
+     "preguntas": [
+      "2023-006"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Potencia",
+     "puntos": [
+      "Potencia = 1 − beta. Beta es la probabilidad del error de tipo II."
+     ]
+    },
+    {
+     "titulo": "Interpretar p",
+     "puntos": [
+      "No mide la probabilidad de que la hipótesis nula sea cierta ni el tamaño del efecto."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Rechazar la nula cuando es cierta",
+     "r": "Error de tipo I"
+    },
+    {
+     "p": "1 − beta",
+     "r": "Potencia"
+    },
+    {
+     "p": "Comparar todos los pares de medias",
+     "r": "Tukey"
+    },
+    {
+     "p": "Comparar varios grupos con un control",
+     "r": "Dunnett"
+    },
+    {
+     "p": "¿Mide p la importancia del efecto?",
+     "r": "No"
+    },
+    {
+     "p": "Qué hacer si el intervalo excluye el 0",
+     "r": "Rechazar la hipótesis nula"
+    }
+   ]
+  },
+  {
+   "id": "metodologia-09",
+   "nombre": "Pruebas de comparación",
+   "resumen": "t, ANOVA y alternativas cuando fallan los supuestos.",
+   "hechos": [
+    {
+     "texto": "La t compara dos medias y exige una variable medida al menos en escala de intervalo.",
+     "preguntas": [
+      "2009-231",
+      "2013-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para comparar tres medias se usa el ANOVA.",
+     "preguntas": [
+      "2011-259"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Homocedasticidad es igualdad de varianzas.",
+     "preguntas": [
+      "2013-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si fallan las varianzas, se usa Brown-Forsythe o Welch.",
+     "preguntas": [
+      "2022-032",
+      "2023-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mauchly comprueba la esfericidad en medidas repetidas.",
+     "preguntas": [
+      "2021-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las medidas repetidas no garantizan la independencia de las observaciones.",
+     "preguntas": [
+      "2017-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la interacción es significativa, se interpreta antes que los efectos principales implicados.",
+     "preguntas": [
+      "2012-248"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los efectos simples sirven para interpretar una interacción.",
+     "preguntas": [
+      "2021-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "McNemar compara antes y después en datos dicotómicos.",
+     "preguntas": [
+      "2025-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La chi cuadrado compara frecuencias observadas con las esperadas si la nula es cierta.",
+     "preguntas": [
+      "2009-259",
+      "2016-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La chi cuadrado admite como máximo un 20 % de frecuencias esperadas menores de 5.",
+     "preguntas": [
+      "2017-044",
+      "2023-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para datos ordinales de dos grupos se usa Mann-Whitney; para medias, la t.",
+     "preguntas": [
+      "2024-014"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "No paramétricas",
+     "puntos": [
+      "Dos grupos independientes: Mann-Whitney. Dos relacionados: Wilcoxon. Tres o más independientes: Kruskal-Wallis. Relacionados: Friedman."
+     ]
+    },
+    {
+     "titulo": "Supuestos del ANOVA",
+     "puntos": [
+      "Normalidad, homocedasticidad (Levene) e independencia. Con medidas repetidas, esfericidad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Alternativa no paramétrica al ANOVA",
+     "r": "Kruskal-Wallis"
+    },
+    {
+     "p": "Alternativa a la t relacionada",
+     "r": "Wilcoxon"
+    },
+    {
+     "p": "Prueba de homocedasticidad",
+     "r": "Levene"
+    },
+    {
+     "p": "Prueba de esfericidad",
+     "r": "Mauchly"
+    },
+    {
+     "p": "Antes y después con sí o no",
+     "r": "McNemar"
+    },
+    {
+     "p": "Límite de frecuencias esperadas bajas",
+     "r": "20 %"
+    }
+   ]
+  },
+  {
+   "id": "metodologia-10",
+   "nombre": "Correlación, regresión y multivariado",
+   "resumen": "Qué coeficiente usar y qué técnica elegir.",
+   "hechos": [
+    {
+     "texto": "Un coeficiente de Pearson de 0,60 indica relación lineal positiva.",
+     "preguntas": [
+      "2014-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Spearman se usa con variables ordinales.",
+     "preguntas": [
+      "2013-015",
+      "2015-028",
+      "2016-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La correlación biserial une una variable continua y otra dicotomizada de forma artificial.",
+     "preguntas": [
+      "2024-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La correlación semiparcial quita el efecto de Z solo de una de las dos variables.",
+     "preguntas": [
+      "2023-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La regresión predice una variable criterio a partir de otra.",
+     "preguntas": [
+      "2009-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La regresión múltiple usa varios predictores.",
+     "preguntas": [
+      "2013-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente no estandarizado indica el cambio por cada unidad del predictor.",
+     "preguntas": [
+      "2022-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tolerancia detecta multicolinealidad.",
+     "preguntas": [
+      "2022-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un predictor de cuatro categorías necesita tres variables ficticias.",
+     "preguntas": [
+      "2022-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El análisis factorial resume variables en factores latentes.",
+     "preguntas": [
+      "2014-082",
+      "2026-015"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Coeficientes",
+     "puntos": [
+      "Biserial puntual: dicotómica verdadera. Phi: dos dicotómicas. Tetracórica: dos dicotomizadas."
+     ]
+    },
+    {
+     "titulo": "Coeficiente de determinación",
+     "puntos": [
+      "Es la correlación al cuadrado: con 0,60 se explica el 36 % de la varianza."
+     ]
+    },
+    {
+     "titulo": "Otras técnicas",
+     "puntos": [
+      "Conglomerados: agrupa casos. Discriminante: clasifica en grupos. Logística: criterio categórico."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Varianza explicada con r = 0,60",
+     "r": "36 %"
+    },
+    {
+     "p": "Correlación para dos dicotómicas",
+     "r": "Phi"
+    },
+    {
+     "p": "Indicador de multicolinealidad",
+     "r": "Tolerancia"
+    },
+    {
+     "p": "Variables ficticias para cuatro categorías",
+     "r": "Tres"
+    },
+    {
+     "p": "Técnica que agrupa casos",
+     "r": "Conglomerados"
+    },
+    {
+     "p": "Técnica que resume variables",
+     "r": "Análisis factorial"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-181": "metodologia-01",
+  "2009-187": "metodologia-02",
+  "2009-192": "metodologia-03",
+  "2009-226": "metodologia-08",
+  "2009-227": "metodologia-06",
+  "2009-228": "metodologia-04",
+  "2009-229": "metodologia-04",
+  "2009-230": "metodologia-04",
+  "2009-231": "metodologia-09",
+  "2009-232": "metodologia-10",
+  "2009-233": "metodologia-04",
+  "2009-234": "metodologia-05",
+  "2009-253": "metodologia-05",
+  "2009-259": "metodologia-09",
+  "2009-260": "metodologia-05",
+  "2010-202": "metodologia-05",
+  "2010-214": "metodologia-02",
+  "2010-225": "metodologia-01",
+  "2010-232": "metodologia-02",
+  "2010-255": "metodologia-05",
+  "2010-260": "metodologia-07",
+  "2011-113": "metodologia-01",
+  "2011-118": "metodologia-01",
+  "2011-126": "metodologia-05",
+  "2011-236": "metodologia-02",
+  "2011-237": "metodologia-01",
+  "2011-238": "metodologia-01",
+  "2011-239": "metodologia-01",
+  "2011-240": "metodologia-05",
+  "2011-241": "metodologia-06",
+  "2011-242": "metodologia-06",
+  "2011-243": "metodologia-04",
+  "2011-258": "metodologia-05",
+  "2011-259": "metodologia-09",
+  "2012-199": "metodologia-03",
+  "2012-242": "metodologia-08",
+  "2012-243": "metodologia-06",
+  "2012-244": "metodologia-04",
+  "2012-245": "metodologia-08",
+  "2012-246": "metodologia-06",
+  "2012-247": "metodologia-05",
+  "2012-248": "metodologia-09",
+  "2012-249": "metodologia-08",
+  "2012-257": "metodologia-07",
+  "2013-014": "metodologia-01",
+  "2013-015": "metodologia-10",
+  "2013-016": "metodologia-07",
+  "2013-017": "metodologia-08",
+  "2013-018": "metodologia-09",
+  "2013-019": "metodologia-07",
+  "2013-020": "metodologia-08",
+  "2013-021": "metodologia-05",
+  "2013-046": "metodologia-10",
+  "2013-051": "metodologia-01",
+  "2013-056": "metodologia-03",
+  "2013-057": "metodologia-03",
+  "2013-059": "metodologia-02",
+  "2013-063": "metodologia-03",
+  "2013-066": "metodologia-02",
+  "2013-068": "metodologia-02",
+  "2013-114": "metodologia-05",
+  "2013-123": "metodologia-05",
+  "2013-229": "metodologia-09",
+  "2014-072": "metodologia-01",
+  "2014-076": "metodologia-01",
+  "2014-077": "metodologia-07",
+  "2014-078": "metodologia-07",
+  "2014-079": "metodologia-10",
+  "2014-080": "metodologia-05",
+  "2014-081": "metodologia-07",
+  "2014-082": "metodologia-10",
+  "2014-083": "metodologia-06",
+  "2014-084": "metodologia-04",
+  "2014-086": "metodologia-05",
+  "2015-025": "metodologia-07",
+  "2015-026": "metodologia-08",
+  "2015-027": "metodologia-08",
+  "2015-028": "metodologia-10",
+  "2015-029": "metodologia-05",
+  "2015-030": "metodologia-05",
+  "2015-031": "metodologia-05",
+  "2015-032": "metodologia-04",
+  "2015-033": "metodologia-05",
+  "2015-034": "metodologia-04",
+  "2015-035": "metodologia-04",
+  "2015-045": "metodologia-02",
+  "2015-051": "metodologia-02",
+  "2015-052": "metodologia-02",
+  "2015-053": "metodologia-03",
+  "2015-056": "metodologia-03",
+  "2015-142": "metodologia-06",
+  "2015-227": "metodologia-07",
+  "2016-001": "metodologia-05",
+  "2016-002": "metodologia-05",
+  "2016-003": "metodologia-09",
+  "2016-004": "metodologia-08",
+  "2016-005": "metodologia-07",
+  "2016-006": "metodologia-07",
+  "2016-007": "metodologia-08",
+  "2016-008": "metodologia-10",
+  "2016-009": "metodologia-03",
+  "2016-010": "metodologia-02",
+  "2016-011": "metodologia-01",
+  "2016-103": "metodologia-06",
+  "2016-107": "metodologia-06",
+  "2016-109": "metodologia-06",
+  "2016-122": "metodologia-05",
+  "2017-042": "metodologia-02",
+  "2017-043": "metodologia-08",
+  "2017-044": "metodologia-09",
+  "2017-045": "metodologia-07",
+  "2017-047": "metodologia-05",
+  "2017-048": "metodologia-04",
+  "2017-049": "metodologia-04",
+  "2017-230": "metodologia-09",
+  "2021-001": "metodologia-04",
+  "2021-002": "metodologia-06",
+  "2021-003": "metodologia-09",
+  "2021-004": "metodologia-05",
+  "2021-005": "metodologia-04",
+  "2021-006": "metodologia-09",
+  "2021-007": "metodologia-03",
+  "2021-008": "metodologia-08",
+  "2021-100": "metodologia-03",
+  "2021-130": "metodologia-03",
+  "2021-177": "metodologia-07",
+  "2022-029": "metodologia-10",
+  "2022-030": "metodologia-10",
+  "2022-031": "metodologia-10",
+  "2022-032": "metodologia-09",
+  "2022-033": "metodologia-03",
+  "2022-034": "metodologia-04",
+  "2022-055": "metodologia-02",
+  "2022-072": "metodologia-05",
+  "2022-208": "metodologia-04",
+  "2023-001": "metodologia-09",
+  "2023-002": "metodologia-07",
+  "2023-003": "metodologia-10",
+  "2023-004": "metodologia-03",
+  "2023-005": "metodologia-09",
+  "2023-006": "metodologia-08",
+  "2023-007": "metodologia-06",
+  "2024-010": "metodologia-10",
+  "2024-011": "metodologia-08",
+  "2024-012": "metodologia-08",
+  "2024-013": "metodologia-07",
+  "2024-014": "metodologia-09",
+  "2024-015": "metodologia-04",
+  "2024-016": "metodologia-08",
+  "2025-073": "metodologia-01",
+  "2025-075": "metodologia-08",
+  "2025-076": "metodologia-08",
+  "2025-077": "metodologia-07",
+  "2025-078": "metodologia-03",
+  "2025-202": "metodologia-09",
+  "2026-009": "metodologia-03",
+  "2026-010": "metodologia-03",
+  "2026-012": "metodologia-07",
+  "2026-013": "metodologia-05",
+  "2026-014": "metodologia-08",
+  "2026-015": "metodologia-10",
+  "2026-201": "metodologia-02"
+ }
+}

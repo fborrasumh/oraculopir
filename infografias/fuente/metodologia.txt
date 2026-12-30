@@ -1,0 +1,82 @@
+@metodologia-01|Tipo|Método|Fuente de error
+a1=Estabilidad; a2=Equivalencia; a3=Consistencia interna; a4=Entre observadores
+b1=Test-retest; b2=Formas paralelas; b3=Dos mitades; b4=Alfa de Cronbach; b5=Concordancia consensuada
+c1=Tiempo; c2=Contenido; c3=Covariación de ítems; c4=Límite inferior; c5=Forma cualitativa; c6=Contenido y tiempo si es diferida
+a1>b1 se mide con 10; a2>b2 se mide con 2; a3>b3 se mide con 7; a3>b4 se mide con el 4; a4>b5 se logra con la 9; b1>c1 el error está en el 10; b2>c2 el error está en el 10; b2>c6 cuando 8; b4>c3 refleja la 6; b4>c4 es un 5; b5>c5 es una 9; b3>c2 el error está en el 10
+T Cambio en el test|Efecto
+r Más ítems paralelos|Más fiabilidad|11
+r Más error de medida|Menos fiabilidad|1
+@metodologia-02|Evidencia|Concepto|Detalle
+a1=Contenido; a2=Constructo; a3=Criterio; a4=Diagnóstico
+b1=Ítems representativos; b2=Validez convergente; b3=Multimétodo-multirrasgo; b4=Biserial puntual; b5=Sensibilidad; b6=Especificidad; b7=Punto de corte alto
+c1=Mismo constructo; c2=También discriminante; c3=Criterio dicotómico; c4=Verdaderos positivos; c5=Verdaderos negativos; c6=Falsos negativos
+a1>b1 exige 1; a2>b2 incluye la 3; a2>b3 se estudia con la 4; a3>b4 se calcula con la 8; a4>b5 usa la 9; a4>b6 usa la 12; a4>b7 depende del 10; b2>c1 mide el 3; b3>c2 aporta la 4; b4>c3 requiere un 8; b5>c4 cuenta los 12; b6>c5 cuenta los 12; b7>c6 aumenta los 10
+T ¿Es evidencia de validez?|Respuesta
+r Procesos de respuesta|Sí|11
+r Fiabilidad|No|6
+@metodologia-03|Marco|Concepto|Detalle
+a1=Baremos; a2=Criterio; a3=Respuesta al ítem
+b1=Percentil; b2=Escala T; b3=Dominio de contenido; b4=Test adaptativo; b5=Función de información; b6=Independencia local; b7=Mantel-Haenszel
+c1=Distancias desiguales; c2=Media 50 y desviación 10; c3=Sin comparar con el grupo; c4=Ramificación variable; c5=Equivale a la fiabilidad; c6=Un ítem no depende de otro; c7=Funcionamiento diferencial
+a1>b1 usan el 1; a1>b2 usan la 15; a2>b3 valora el 5; a3>b4 permite el 7; a3>b5 usa la 9; a3>b6 supone la 11; a3>b7 usa 14; b1>c1 tiene 2; b2>c2 tiene 15; b3>c3 se interpreta 5; b4>c4 suele usar 8; b5>c5 porque 9; b6>c6 significa que 11; b7>c7 detecta el 14
+T Escala|Media y desviación
+r z|0 y 1|15
+r Cociente|100 y 15|15
+r Eneatipos|5 y 2|15
+@metodologia-04|Meta|Diseño|Rasgo
+a1=Causalidad; a2=Reducir el error; a3=Varios factores; a4=Ahorrar participantes
+b1=Experimento; b2=Bloques aleatorios; b3=Covarianza; b4=Factorial; b5=Intrasujeto; b6=Jerárquico
+c1=Manipula y aleatoriza; c2=Asigna dentro del bloque; c3=Control estadístico; c4=Interacción; c5=Efecto de orden; c6=Estructura incompleta
+a1>b1 pide un 1; a2>b2 se logra con 6; a2>b3 se logra con 9; a3>b4 se estudian con el 4; a3>b6 también en el 8; a4>b5 se logra con el 10; b1>c1 porque 1,2; b2>c2 porque 6; b3>c3 usa el 9; b4>c4 estudia la 4; b5>c5 debe controlar el 10; b6>c6 tiene 8
+T Variable|Papel
+r Independiente|Se manipula|1,12
+r Dependiente|Se mide|12
+@metodologia-05|Estrategia|Diseño|Rasgo
+a1=Cuasiexperimental; a2=Ex post facto; a3=Caso único; a4=Encuesta y muestreo
+b1=Cohortes; b2=Discontinuidad de la regresión; b3=Casos y controles; b4=Longitudinal; b5=Línea base múltiple; b6=Estratificado; b7=Conglomerados
+c1=Control no equivalente; c2=Asignación conocida; c3=Sin causalidad; c4=Mismas personas en el tiempo; c5=Medidas previas; c6=Afijación por estratos; c7=Grupos naturales
+a1>b1 incluye el de 2; a1>b2 incluye la 3; a2>b3 incluye el de 4; a4>b4 puede ser 5; a3>b5 incluye la 9; a4>b6 puede ser 13; a4>b7 puede ser por 12; b1>c1 usa un 2; b2>c2 con una 3; b3>c3 queda 4; b4>c4 mide a las 5; b5>c5 parte de 8; b6>c6 aplica la 13; b7>c7 usa 12
+T Tasa|Cuenta
+r Incidencia|Casos nuevos|17
+r Prevalencia|Casos existentes|21
+@metodologia-06|Pregunta|Concepto|Detalle
+a1=¿Es causal?; a2=¿Se generaliza?; a3=¿Cuánto cambia?; a4=¿Qué ingrediente actúa?
+b1=Validez interna; b2=Validez externa; b3=Tamaño del efecto; b4=Metaanálisis; b5=Tratamiento paramétrico; b6=Desmantelamiento
+c1=Descarta otras explicaciones; c2=Efectividad en la clínica real; c3=Diferencia entre desviación; c4=Combina estudios; c5=Varía la cantidad; c6=Quita partes
+a1>b1 depende de la 1; a2>b2 depende de la 2; a3>b3 lo dice el 4; a3>b4 lo resume el 6; a4>b5 lo estudia el 8; a4>b6 lo estudia el 13; b1>c1 porque 1; b2>c2 interesa en los de 7; b3>c3 es la 4; b4>c4 porque 6; b5>c5 porque 8; b6>c6 porque 13
+T d de Cohen|Tamaño
+r 0,2|Pequeño|12
+r 0,5|Mediano|12
+r 0,8|Grande|12
+@metodologia-07|Aspecto|Concepto|Detalle
+a1=Forma; a2=Gráficos; a3=Muestreo; a4=Normalidad
+b1=Curva normal; b2=Leptocúrtica; b3=Diagrama de cajas; b4=Dispersión; b5=t de Student; b6=Eficiencia; b7=Kolmogorov-Smirnov
+c1=Media igual a mediana; c2=Poca variabilidad; c3=50 % central; c4=Relación entre variables; c5=Se acerca a la normal; c6=Menor varianza; c7=Ajuste a la distribución teórica
+a1>b1 puede ser la 15; a1>b2 puede ser 3; a2>b3 incluyen el 7; a2>b4 incluyen el de 10; a3>b5 usa la 11; a3>b6 busca la 13; a4>b7 se prueba con 14; b1>c1 tiene la 1; b2>c2 indica 3; b3>c3 muestra el 7; b4>c4 muestra la 10; b5>c5 con más grados 11; b6>c6 exige 13; b7>c7 comprueba el 14
+T Desviaciones|Área
+r ±1|68 %|15
+r ±2|95 %|15
+@metodologia-08|Decisión|Concepto|Detalle
+a1=Rechazar la nula; a2=No rechazarla; a3=Comparaciones múltiples; a4=Estimar
+b1=Error de tipo I; b2=Potencia; b3=Error de tipo II; b4=Bonferroni; b5=Tukey; b6=Dunnett; b7=Intervalo de confianza
+c1=Probabilidad alfa; c2=Probabilidad beta; c3=Sube con la muestra; c4=Baja el error de tipo I; c5=Todos los pares; c6=Control frente al resto; c7=Si excluye el 0, se rechaza
+a1>b1 arriesga un 2; a1>b2 si es falsa depende de la 9,14; a2>b3 arriesga un 3; a3>b4 usan 11; a3>b5 usan 13; a3>b6 usan 12; a4>b7 da un 7; b1>c1 tiene 4; b3>c2 tiene 14; b2>c3 y 9; b4>c4 porque 11; b5>c5 compara 13; b6>c6 compara el 12; b7>c7 porque 8
+T Realidad|Error posible
+r La nula es verdadera|Tipo I|2
+r La nula es falsa|Tipo II|3
+@metodologia-09|Situación|Prueba|Condición
+a1=Dos medias; a2=Tres o más medias; a3=Frecuencias; a4=Datos ordinales
+b1=t de Student; b2=ANOVA; b3=Welch; b4=Chi cuadrado; b5=McNemar; b6=Mann-Whitney
+c1=Escala de intervalo; c2=Varianzas iguales; c3=Varianzas distintas; c4=20 % de esperadas bajas como máximo; c5=Antes y después; c6=Dos grupos independientes
+a1>b1 se comparan con 1; a2>b2 se comparan con 2; a2>b3 se comparan con 4; a3>b4 se comparan con 10; a3>b5 se comparan con 9; a4>b6 se comparan con 12; b1>c1 exige 1; b2>c2 exige 14; b3>c3 sirve con 4; b4>c4 admite 11; b5>c5 compara 9; b6>c6 compara 13
+T Supuesto|Prueba
+r Homocedasticidad|Levene|14
+r Esfericidad|Mauchly|5
+@metodologia-10|Objetivo|Técnica|Condición
+a1=Relacionar; a2=Predecir; a3=Reducir o agrupar
+b1=Pearson; b2=Spearman; b3=Biserial; b4=Regresión múltiple; b5=Regresión logística; b6=Análisis factorial; b7=Conglomerados
+c1=Relación lineal; c2=Variables ordinales; c3=Una dicotomizada; c4=Vigila la multicolinealidad; c5=Criterio categórico; c6=Factores latentes; c7=Agrupa casos
+a1>b1 se usa 1; a1>b2 se usa 2; a1>b3 se usa la 3; a2>b4 se usa la 6; a2>b5 se usa la 13; a3>b6 se usa el 10; a3>b7 se usa 13; b1>c1 mide la 1; b2>c2 pide 2; b3>c3 tiene 3; b4>c4 con la 8; b5>c5 tiene 13; b6>c6 busca 10; b7>c7 porque 13
+T Correlación|Quita el efecto de Z en
+r Parcial|Las dos variables|4
+r Semiparcial|Una variable|4
