@@ -1,0 +1,150 @@
+@evaluacion-01|Autor u origen|Aportación|Dato
+a1=Rorschach; a2=Darwin; a3=Binet; a4=Woodworth; a5=Ejército de EE. UU.; a6=Vygotski
+b1=Psicodiagnóstico; b2=Diferencias individuales; b3=Edad mental; b4=Cuestionario colectivo; b5=Army Alpha y Beta; b6=Evaluación dinámica
+c1=Modelo médico; c2=Mide el retraso; c3=De personalidad; c4=Aplicación masiva; c5=Factores socioculturales; c6=Test, entrenamiento y retest
+a1>b1 acuñó 1; a2>b2 aportó 2; a3>b3 usó la 4; a4>b4 creó un 5; a5>b5 encargó 6; a6>b6 anticipa la 9; b1>c1 viene del 1; b3>c2 así 4; b4>c3 el primero 5; b5>c4 fueron de 6; b6>c5 atiende a 10; b6>c6 sigue 13
+T Batería o término|Hito
+r DAT|Primera batería integrada|8
+r Test mental|Cattell, 1890|11
+@evaluacion-02|Modelo|Qué mide|Técnica o meta
+a1=Atributo; a2=Médico o dinámico; a3=Conductual; a4=Constructivista; a5=Cognitivo
+b1=Rasgos; b2=Síntomas; b3=Conducta y ambiente; b4=Significados; b5=Procesos
+c1=Tests psicométricos; c2=Pseudoexplicación; c3=Entidades nosológicas; c4=Observación y registros; c5=Técnicas subjetivas; c6=Intervenir en déficits
+a1>b1 estudia 14; a2>b2 estudia 14; a3>b3 estudia 14; a4>b4 estudia 3; a5>b5 estudia 14; b1>c1 se miden con 1; b1>c2 da una 2; b2>c3 forman 4; b3>c4 se mide con 6; b4>c5 se miden con 3; b5>c6 sirven para 9
+T Nivel de inferencia|Sentido
+r I|Muestra|11,13
+r II|Correlato|10,13
+r III|Signo|12,13
+@evaluacion-03|Etapa o criterio|Elemento|Detalle
+a1=Proceso; a2=Formulación de Haynes; a3=Informe; a4=Calidad del test
+b1=Hipótesis verificables; b2=Cuadrado; b3=Rombo; b4=Círculo; b5=Oral o escrito; b6=Eficacia; b7=Validez consecuencial
+c1=Segunda fase; c2=Problema; c3=Causa no modificable; c4=Causa modificable; c5=Contrastable; c6=Clasificaciones correctas; c7=Efectos no previstos
+a1>b1 incluye 2; a2>b2 usa el 21; a2>b3 usa el 21; a2>b4 usa el 21; a3>b5 puede ser 7; a4>b6 se mide con la 13; a4>b7 se mide con la 12; b1>c1 en la 2; b2>c2 es un 16,21; b3>c3 es una 17; b4>c4 es una 21; b5>c5 debe ser 6; b6>c6 cuenta 13; b7>c7 atiende a 12
+T Tipo de test|Interpretación
+r Referido al criterio|Absoluta|15
+r Rendimiento típico|Personalidad y actitudes|14
+@evaluacion-04|Aspecto|Tipo o fase|Detalle
+a1=Estructura; a2=Fases; a3=Buenas prácticas; a4=Errores
+b1=Libre; b2=Semiestructurada; b3=Estructurada; b4=Inicial; b5=Cierre; b6=Preguntar por el suicidio; b7=Efecto halo
+c1=Preguntas abiertas; c2=Esquema previo; c3=Más fiabilidad; c4=Aclarar la demanda; c5=Consolidar lo logrado; c6=De forma directa; c7=Influye otro atributo; c8=Hablar menos que el evaluado
+a1>b1 puede ser 15; a1>b2 puede ser 15; a1>b3 puede ser 15; a2>b4 empieza por la 6; a2>b5 acaba en el 7; a3>b6 incluyen 12; a4>b7 incluyen el 13; b1>c1 usa 3; b2>c2 sigue un 4; b3>c3 aporta 15; b4>c4 busca 6; b5>c5 sirve para 7; b6>c6 y 12; b7>c7 porque 13; a3>c8 incluyen 9
+T Rasgo|Valor
+r Ventaja|Flexibilidad|2
+r Con niños|Evitar «¿por qué?»|11
+@evaluacion-05|Grupo|Técnica|Qué hace
+a1=No directivas; a2=Directivas; a3=Relación
+b1=Reflejo; b2=Paráfrasis; b3=Encuadre; b4=Interpretación; b5=Sondeo; b6=Inmediatez; b7=Empatía
+c1=Devuelve el sentimiento; c2=Repite el contenido; c3=Ofrece otra perspectiva; c4=Propone un significado; c5=Anima a ampliar; c6=Habla del aquí y ahora; c7=Transmite comprensión
+a1>b1 incluyen 10; a1>b2 incluyen la 10; a2>b3 incluyen 11; a2>b4 incluyen la 11; a2>b5 incluyen 11; a3>b6 se trabaja con 7; a3>b7 se apoya en 1; b1>c1 porque 4; b2>c2 como técnica de 10; b3>c3 porque 5; b4>c4 porque 6; b5>c5 porque 8; b6>c6 porque 7; b7>c7 porque 1
+T Frase|Técnica
+r «Veo que te sientes frustrado»|Reflejo|4
+r Otra visión de la situación|Encuadre|5
+@evaluacion-06|Estructura|Entrevista|Uso
+a1=Estructurada; a2=Semiestructurada; a3=Personalidad
+b1=DIS; b2=CIDI; b3=SCID; b4=K-SADS; b5=CY-BOCS; b6=Estructural de Kernberg; b7=DIB-R
+c1=Criterios diagnósticos; c2=Niños y adolescentes; c3=TOC infantil; c4=Identidad; c5=Trastorno límite; c6=Más fiabilidad, no más utilidad clínica
+a1>b1 incluye la 2,11; a1>b2 incluye la 3,11; a2>b3 incluye la 11; a2>b4 incluye la 11; a2>b5 incluye la 9; a3>b6 se evalúa con la 6; a3>b7 se evalúa con la 8; b3>c1 parte de 1; b1>c1 parte de 1; b5>c3 evalúa el 9; b6>c4 evalúa la 6; b7>c5 evalúa el 8; a1>c6 da 4; b4>c2 se aplica a 11
+T Organización de Kernberg|Se decide por
+r Límite|Identidad y defensas|12
+r Psicótica|Prueba de realidad|12
+@evaluacion-07|Decisión|Opción|Rasgo
+a1=Qué observar; a2=Cuándo observar; a3=Cómo registrar; a4=Errores
+b1=Continuo del comportamiento; b2=Productos de conducta; b3=Muestreo intersesional; b4=Intervalo parcial; b5=Intervalo total; b6=Escalas de apreciación; b7=Reactividad; b8=Expectativa
+c1=Sin especificar antes; c2=Medidas no reactivas; c3=Período y número de sesiones; c4=Conductas breves y frecuentes; c5=Ocupa todo el intervalo; c6=Dimensiones previas; c7=Del observado; c8=Del observador
+a1>b1 puede ser el 5; a1>b2 pueden ser los 22; a2>b3 se decide con 14; a2>b4 se decide con 25,26; a2>b5 se decide con 25,26; a3>b6 se usan las 6; a4>b7 incluyen la 27; a4>b8 incluyen la 27; b1>c1 va 5; b2>c2 son 22; b3>c3 fija 14; b4>c4 sirve en 16; b5>c5 exige que 15; b6>c6 usan 6,7; b7>c7 viene 17; b8>c8 viene 18
+T Regla de las tres D|Significado
+r Delimitable|Se sabe dónde empieza y acaba|4
+r Denominable|Tiene un nombre|4
+r Definible|Se puede describir|4
+@evaluacion-08|Aspecto|Elemento|Detalle
+a1=Tipos; a2=Formatos; a3=Sesgos; a4=Construcción
+b1=Autorregistro; b2=Pensar en voz alta; b3=Cuestionario; b4=Respuesta escalar; b5=Aquiescencia; b6=Simulación; b7=Factorial
+c1=Sencillo y con entrenamiento; c2=Monólogo continuo; c3=MMPI y SCL-90-R; c4=3 o más puntos; c5=Responder que sí; c6=Falsear a propósito; c7=La estrategia más frecuente
+a1>b1 incluyen el 2; a1>b2 incluyen 6; a1>b3 incluyen el 7; a2>b4 incluyen la 12; a3>b5 incluyen la 8,18; a3>b6 incluyen la 9,18; a4>b7 puede ser 19; b1>c1 debe ser 4; b2>c2 por ejemplo, 6; b3>c3 por ejemplo, 7; b4>c4 usa 12; b5>c5 es 8; b6>c6 es 9; b7>c7 es 16
+T Mejora|Efecto
+r Preguntas específicas|Más veracidad|11
+r Tendencias de respuesta|Menos calidad|10
+@evaluacion-09|Autor o base|Técnica|Rasgo
+a1=Kelly; a2=Osgood; a3=Stephenson y otros; a4=Narrativa
+b1=Rejilla; b2=Test REP; b3=Diferencial semántico; b4=Clasificación Q; b5=Proyecto vital; b6=Flecha descendente
+c1=Personas significativas; c2=Dilemas implicativos; c3=Roles interpersonales; c4=Evaluación, potencia y actividad; c5=Elección forzosa; c6=No se limita al texto; c7=Significados profundos
+a1>b1 creó la 6; a1>b2 creó el 5; a1>b6 inspira la 9; a2>b3 creó el 13; a3>b4 usan la 2; a4>b5 incluye el 12; b1>c1 sus elementos son 7; b1>c2 detecta 8; b2>c3 estudia 5; b3>c4 mide 13; b4>c5 usa 3; b5>c6 porque 12; b6>c7 explora 9
+T Constructo|Yo actual e ideal
+r Congruente|En el mismo polo|8
+r Discrepante|En polos opuestos|15
+@evaluacion-10|Tipo|Prueba|Clave
+a1=Estructurales; a2=Temáticas; a3=Expresivas; a4=Asociativas
+b1=Rorschach; b2=TAT; b3=CAT; b4=Pata Negra; b5=Figura humana; b6=Dibujo de la familia; b7=Frases incompletas
+c1=Sistema comprensivo de Exner; c2=Color y afectos; c3=Autor: Murray; c4=Narrar una historia; c5=Emplazamiento y fantasía; c6=Psicograma
+a1>b1 incluyen el 16; a2>b2 incluyen el 4,16; a2>b3 incluyen el 16; a2>b4 incluyen el 7; a3>b5 incluyen la 9; a3>b6 incluyen el 9; a4>b7 incluyen las 17; b1>c1 se corrige con el 11; b1>c2 relaciona 13; b1>c6 se resume en el 12; b2>c3 es de 4; b2>c4 pide 4,6; b5>c5 interpreta 10
+T Rasgo|Proyectivas
+r Estructura|Poca|1
+r Baremos|No|2
+r Ambigüedad|Más proyección|3
+@evaluacion-11|Tipo|Instrumento|Qué mide
+a1=Cognitivas; a2=Motoras; a3=Psicofisiológicas
+b1=Taquistoscopio; b2=Marco y varilla; b3=Flicker; b4=CPT-II; b5=Omega; b6=Purdue; b7=Actividad electrodérmica; b8=Polisomnografía
+c1=Dependencia de campo; c2=Percepción visual; c3=Atención e impulsividad; c4=Coordinación entre manos; c5=Habilidad visomotora; c6=Activación autónoma; c7=Apnea del sueño
+a1>b1 incluyen el 4; a1>b2 incluyen el 3; a1>b3 incluyen el 7; a1>b4 incluyen el 15; a2>b5 incluyen el 5; a2>b6 incluyen el 6; a3>b7 incluyen la 9; a3>b8 incluyen la 14; b2>c1 mide 19; b3>c2 evalúa 7; b4>c3 mide 15; b5>c4 mide la 5; b6>c5 mide 6; b7>c6 mide 9; b8>c7 diagnostica 14
+T Marcador|Cuándo está
+r De vulnerabilidad|Antes, durante y después|18
+r Episódico|Solo en el episodio|13,18
+@evaluacion-12|Índice|Prueba|Dato
+a1=Comprensión verbal; a2=Razonamiento perceptivo; a3=Memoria de trabajo; a4=Velocidad de procesamiento
+b1=Comprensión; b2=Matrices; b3=Cubos; b4=Dígitos; b5=Claves; b6=Búsqueda de símbolos
+c1=Juicio práctico y normas; c2=Inteligencia fluida; c3=Común a las tres escalas; c4=Bajo en hiperactividad; c5=Índice de capacidad general
+a1>b1 incluye la 4; a2>b2 incluye la 8; a2>b3 incluye la 8; a3>b4 incluye la 6; a4>b5 incluye la 7; a4>b6 incluye la 7; b1>c1 evalúa 4; b2>c2 mide 5; b3>c3 es la 11; b4>c4 sale 16; b5>c4 sale 16; a1>c5 forma parte del 9; a2>c5 forma parte del 9
+T Escala|Edades
+r WPPSI-IV|De 2:6 a 7:7|20
+r WISC-V|De 6:0 a 16:11|20
+r WAIS-IV|De 16:0 a 89:11|20
+@evaluacion-13|Prueba|Qué mide|Dato
+a1=Raven; a2=K-ABC; a3=RIAS; a4=McCarthy; a5=PMA; a6=Kuder y Strong; a7=Peabody
+b1=Factor G; b2=Secuencial y simultáneo; b3=Inteligencia breve; b4=Índice general cognitivo; b5=Aptitudes primarias; b6=Intereses profesionales; b7=Lenguaje comprensivo
+c1=Modelo neuropsicológico; c2=Lectoescritura; c3=Índice de memoria; c4=Psicomotricidad; c5=Desde los 10 años; c6=Desde los 2 años y medio
+a1>b1 mide el 1; a2>b2 mide 2; a3>b3 mide la 6; a4>b4 calcula el 9; a5>b5 mide las 12; a6>b6 miden 15; a7>b7 mide el 14; b2>c1 se apoya en un 3; b2>c2 predice la 4; b3>c3 añade un 5; a4>c4 incluye 10; b5>c5 se miden 12; b7>c6 se aplica 14
+T Índice del BAS-II|Pruebas
+r Verbal|Comprensión verbal y nominación|7
+r Razonamiento perceptivo|Conceptos numéricos y semejanzas gráficas|8
+@evaluacion-14|Cuestionario|Construcción o medida|Detalle
+a1=MMPI-2; a2=MCMI; a3=PAI; a4=NEO-PI-R; a5=EPQ-R; a6=SCL-90-R
+b1=Estrategia empírica; b2=Modelo teórico; b3=Consideraciones de tratamiento; b4=Cinco grandes; b5=Modelo de Eysenck; b6=Síntomas
+c1=Puntuaciones T; c2=Escala F; c3=Tasa base; c4=18 omisiones lo invalidan; c5=Apertura; c6=Psicoticismo; c7=Nueve dimensiones
+a1>b1 usó una 1; a2>b2 sigue un 7; a3>b3 incluye 10; a4>b4 mide los 12; a5>b5 mide el 13; a6>b6 mide 14; a1>c1 usa 3; a1>c2 detecta azar con la 4; b2>c3 se expresa en 7; a3>c4 con 9; b4>c5 incluyen la 12; b5>c6 incluye el 13; b6>c7 en 14
+T Tasa base|Interpretación
+r Desde 75|Rasgos significativos|19
+r Desde 85|Patología prominente|8,19
+@evaluacion-15|Etapa o área|Prueba|Dato
+a1=Recién nacido; a2=Primeros años; a3=Madurez; a4=Escritura
+b1=Apgar; b2=Brazelton; b3=Bayley; b4=Battelle; b5=T2F; b6=Imitación de gestos; b7=Dictado de homófonos
+c1=Cinco signos vitales; c2=Hasta los 2 meses; c3=Sin ítems críticos; c4=De 0 a 8 años; c5=Dibujo de dos figuras; c6=Esquema corporal; c7=Ruta ortográfica
+a1>b1 se valora con 1; a1>b2 se valora con 2; a2>b3 se valoran con 3; a2>b4 se valoran con 5,15; a3>b5 se valora con 10; a3>b6 se valora con 8; a4>b7 se valora con 11; b1>c1 mide 14,1; b2>c2 se aplica 2; b3>c3 va 12; b4>c4 se aplica 15; b5>c5 usa el 10; b6>c6 mide el 8; b7>c7 mide la 11
+T Cribado|Sentido
+r Positivo|Alta probabilidad de retraso|4
+r Función|Identificar, no diagnosticar|4
+@evaluacion-16|Área|Instrumento|Rasgo
+a1=Conducta general; a2=Autismo; a3=Emociones; a4=Neuropsicología
+b1=ASEBA; b2=SENA; b3=ADOS-2; b4=CDI; b5=STAIC; b6=NEPSY-II; b7=Luria-DNI
+c1=Relación con el DSM; c2=Internalizados y externalizados; c3=Módulos por edad y lenguaje; c4=Forma abreviada; c5=Ansiedad infantil; c6=Teoría de la mente; c7=Discrimina el TDAH
+a1>b1 se mide con 1,2; a1>b2 se mide con 3; a2>b3 se mide con 4; a3>b4 se miden con 8; a3>b5 se miden con 6; a4>b6 usa la 13; a4>b7 usa la 12; b1>c1 establece la 2; b1>c2 separa 1; b2>c2 separa 3; b3>c3 tiene 4; b4>c4 tiene 8; b5>c5 mide la 6; b6>c6 incluye la 13; b7>c7 porque 12
+T Módulo del ADOS-2|Lenguaje
+r 1|Sin frases|14
+r 3|Fluido, edad de jugar|5,14
+r 4|Adolescentes y adultos fluidos|14
+@evaluacion-17|Función|Instrumento|Dato
+a1=Deterioro general; a2=Memoria; a3=Autonomía; a4=Esquizofrenia; a5=Sueño
+b1=MMSE; b2=WMS-IV; b3=Barthel; b4=Lawton y Brody; b5=MATRICS; b6=Epworth
+c1=Folstein; c2=BCSE opcional; c3=Actividades básicas; c4=Actividades instrumentales; c5=Trail Making, solo parte A; c6=Somnolencia diurna; c7=Falla primero la episódica
+a1>b1 se valora con 1; a2>b2 se valora con 5; a3>b3 se valora con 10; a3>b4 se valora con 7; a4>b5 se valora con 11; a5>b6 se valora con 9; b1>c1 es de 1; b2>c2 incluye el 5; b3>c3 mide 10; b4>c4 mide 7; b5>c5 usa 6,11; b6>c6 mide la 9; a2>c7 en el alzhéimer 3
+T Batería|Contenido
+r Luria-Christensen|Motricidad, visión, lenguaje y aritmética|2
+r Bedside|Cribado de lenguaje|4
+@evaluacion-18|Trastorno|Instrumento|Rasgo
+a1=Psicosis; a2=Alto riesgo; a3=Disociación; a4=Depresión; a5=Alimentación; a6=Adicciones
+b1=PANSS; b2=BAVQ-R; b3=SIPS y CAARMS; b4=DES; b5=BDI-II; b6=EDI-3; b7=AUDIT; b8=MULTICAGE
+c1=Positiva, negativa o mixta; c2=Resistencia y compromiso; c3=Entrevistas; c4=Porcentaje del tiempo; c5=Sueño y apetito, arriba o abajo; c6=Tres escalas de riesgo; c7=10 ítems de la OMS; c8=También videojuegos
+a1>b1 se mide con 3; a1>b2 se mide con 1; a2>b3 se mide con 5; a3>b4 se mide con 9; a4>b5 se mide con 14; a5>b6 se mide con 16; a6>b7 se miden con 17; a6>b8 se miden con 18; b1>c1 clasifica en 3; b2>c2 evalúa 1; b3>c3 son 20; b4>c4 puntúa el 9; b5>c5 recoge 14; b6>c6 tiene 16; b7>c7 tiene 17; b8>c8 explora 18
+T Escala|Quién la rellena
+r BDI-II|La persona|22
+r Hamilton|El clínico|22
+r PSYRATS|No es un autoinforme|2

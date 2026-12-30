@@ -1,0 +1,3102 @@
+{
+ "asig": "evaluacion",
+ "temas": [
+  {
+   "id": "evaluacion-01",
+   "nombre": "Historia de la evaluación",
+   "resumen": "Primeros tests y nombres propios.",
+   "hechos": [
+    {
+     "texto": "Rorschach acuñó el término «psicodiagnóstico», que procede de un modelo médico.",
+     "preguntas": [
+      "2009-190",
+      "2010-215",
+      "2010-216",
+      "2016-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Darwin aportó el interés por las diferencias individuales.",
+     "preguntas": [
+      "2009-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fisiognomía aristotélica influyó en Kretschmer y Sheldon.",
+     "preguntas": [
+      "2014-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Binet medía el retraso con la diferencia entre edad mental y edad cronológica.",
+     "preguntas": [
+      "2011-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Woodworth construyó el primer cuestionario colectivo de personalidad.",
+     "preguntas": [
+      "2009-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los Army Alpha y Beta fueron los primeros tests colectivos de inteligencia aplicados de forma masiva, en 1918.",
+     "preguntas": [
+      "2010-241"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El test Beta se puede aplicar a personas con un nivel cultural muy bajo.",
+     "preguntas": [
+      "2016-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DAT fue la primera batería integrada de aptitudes.",
+     "preguntas": [
+      "2009-200",
+      "2010-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Vygotski es un antecedente de la evaluación dinámica.",
+     "preguntas": [
+      "2015-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La evaluación del potencial de aprendizaje atiende a factores socioculturales.",
+     "preguntas": [
+      "2016-035"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Más nombres",
+     "puntos": [
+      "Galton: laboratorio antropométrico. Cattell: término «test mental», en 1890. Stern: cociente intelectual.",
+      "Terman: escala Stanford-Binet."
+     ]
+    },
+    {
+     "titulo": "Evaluación dinámica",
+     "puntos": [
+      "Sigue el esquema test, entrenamiento y retest. Autor clásico: Feuerstein."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Quién acuñó «psicodiagnóstico»?",
+     "r": "Rorschach"
+    },
+    {
+     "p": "Primer cuestionario colectivo de personalidad",
+     "r": "El de Woodworth"
+    },
+    {
+     "p": "Primeros tests colectivos de inteligencia",
+     "r": "Army Alpha y Army Beta"
+    },
+    {
+     "p": "Primera batería integrada de aptitudes",
+     "r": "DAT"
+    },
+    {
+     "p": "Autor del término «test mental»",
+     "r": "Cattell"
+    },
+    {
+     "p": "Antecedente de la evaluación dinámica",
+     "r": "Vygotski"
+    }
+   ]
+  },
+  {
+   "id": "evaluacion-02",
+   "nombre": "Modelos de evaluación",
+   "resumen": "Atributo, médico, conductual, constructivista y sus técnicas.",
+   "hechos": [
+    {
+     "texto": "El modelo del atributo o psicométrico usa tests y busca describir, clasificar, comparar y predecir.",
+     "preguntas": [
+      "2010-238",
+      "2014-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo del atributo usa estrategias correlacionales y da pseudoexplicaciones.",
+     "preguntas": [
+      "2023-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo constructivista usa técnicas subjetivas que evalúan significados.",
+     "preguntas": [
+      "2009-202",
+      "2010-239",
+      "2014-057",
+      "2015-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo médico usa entidades nosológicas como variables.",
+     "preguntas": [
+      "2010-240"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo clínico-dinámico supone que la conducta anormal depende de factores internos, biológicos o intrapsíquicos.",
+     "preguntas": [
+      "2014-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo conductual usa observación, autoinformes y registros psicofisiológicos.",
+     "preguntas": [
+      "2011-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La escala de Wechsler es un ejemplo de método psicométrico.",
+     "preguntas": [
+      "2014-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los modelos estructurales de inteligencia sitúan a la persona en un grupo normativo.",
+     "preguntas": [
+      "2016-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para intervenir en déficits cognitivos conviene el modelo del procesamiento de la información.",
+     "preguntas": [
+      "2013-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los niveles de inferencia, el nivel II supone que lo evaluado es correlato de otras conductas.",
+     "preguntas": [
+      "2022-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tomar el autoinforme de forma isomórfica es tratarlo como muestra de conducta.",
+     "preguntas": [
+      "2013-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Usarlo de forma indirecta es interpretarlo como indicador de un constructo.",
+     "preguntas": [
+      "2015-066"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Niveles de inferencia (Sundberg)",
+     "puntos": [
+      "I: muestra. II: correlato. III: signo de un constructo. IV: teoría explicativa."
+     ]
+    },
+    {
+     "titulo": "Variables según el modelo",
+     "puntos": [
+      "Atributo: rasgos. Médico: síntomas. Conductual: conductas y ambiente. Cognitivo: procesos. Constructivista: constructos personales."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Modelo que usa técnicas subjetivas",
+     "r": "El constructivista"
+    },
+    {
+     "p": "Modelo que da pseudoexplicaciones",
+     "r": "El del atributo"
+    },
+    {
+     "p": "Nivel de inferencia por correlato",
+     "r": "Nivel II"
+    },
+    {
+     "p": "Modelo de las entidades nosológicas",
+     "r": "El médico"
+    },
+    {
+     "p": "Técnicas del modelo conductual",
+     "r": "Observación, autoinformes y registros psicofisiológicos"
+    }
+   ]
+  },
+  {
+   "id": "evaluacion-03",
+   "nombre": "Proceso de evaluación e informe",
+   "resumen": "Fases, formulación del caso e índices de calidad.",
+   "hechos": [
+    {
+     "texto": "La evaluación psicológica estudia casos individuales mediante la toma de decisiones y varios instrumentos.",
+     "preguntas": [
+      "2013-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el proceso interventivo-valorativo, la segunda fase formula hipótesis y deduce enunciados verificables.",
+     "preguntas": [
+      "2012-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Preparar la situación y dar instrucciones pertenece a la recopilación de información.",
+     "preguntas": [
+      "2023-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las hipótesis se apoyan en supuestos de cuantificación, semejanza, asociación predictiva y asociación funcional.",
+     "preguntas": [
+      "2023-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La formulación del caso es una hipótesis explicativa que guía el tratamiento y evalúa el cambio.",
+     "preguntas": [
+      "2026-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El informe debe poder replicarse o contrastarse.",
+     "preguntas": [
+      "2014-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El informe puede ser oral o escrito; el verbal equivale a una entrevista de devolución.",
+     "preguntas": [
+      "2014-053",
+      "2017-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un informe basado en las técnicas se ordena por los resultados de los tests.",
+     "preguntas": [
+      "2010-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las medidas para valorar un tratamiento deben ser fiables, válidas y útiles.",
+     "preguntas": [
+      "2024-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estandarización fija normas para usar la técnica de forma constante.",
+     "preguntas": [
+      "2009-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La validez de contenido exige una muestra representativa de las conductas que se evalúan.",
+     "preguntas": [
+      "2017-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La validez consecuencial atiende a los efectos no previstos del uso legítimo de un test.",
+     "preguntas": [
+      "2021-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eficacia de un test es la proporción de clasificaciones correctas sobre el total.",
+     "preguntas": [
+      "2025-074",
+      "2026-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tests de rendimiento típico miden personalidad o actitudes.",
+     "preguntas": [
+      "2023-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tests referidos al criterio se interpretan en sentido absoluto, sin comparar con un grupo.",
+     "preguntas": [
+      "2014-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el modelo de Haynes, el cuadrado de línea gruesa es un problema muy importante.",
+     "preguntas": [
+      "2021-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el modelo de Haynes, el rombo es una causa original no modificable.",
+     "preguntas": [
+      "2022-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La evaluación por ordenador sirve para aplicar, corregir e interpretar.",
+     "preguntas": [
+      "2015-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el maltrato infantil, entrevistar a los cuidadores se decide según el caso.",
+     "preguntas": [
+      "2026-210"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases de la guía europea GAP",
+     "puntos": [
+      "Recogida de información; formulación y contraste de hipótesis; comunicación de resultados; planificación, tratamiento, valoración y seguimiento."
+     ]
+    },
+    {
+     "titulo": "Símbolos de Haynes",
+     "puntos": [
+      "Cuadrado: problema. Círculo: causa modificable. Rombo: causa no modificable.",
+      "El grosor indica la importancia y las flechas, la dirección causal."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Símbolo de la causa no modificable",
+     "r": "El rombo"
+    },
+    {
+     "p": "Proporción de clasificaciones correctas",
+     "r": "Eficacia del test"
+    },
+    {
+     "p": "Efectos no previstos del uso de un test",
+     "r": "Validez consecuencial"
+    },
+    {
+     "p": "Informe verbal",
+     "r": "Entrevista de devolución"
+    },
+    {
+     "p": "Tests que miden personalidad según Cronbach",
+     "r": "De rendimiento típico"
+    },
+    {
+     "p": "Hipótesis explicativa que guía el tratamiento",
+     "r": "Formulación del caso"
+    }
+   ]
+  },
+  {
+   "id": "evaluacion-04",
+   "nombre": "Entrevista: tipos y fases",
+   "resumen": "Estructura, objetivos y ajuste al entrevistado.",
+   "hechos": [
+    {
+     "texto": "La entrevista tiene un objetivo predeterminado.",
+     "preguntas": [
+      "2013-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Su ventaja frente a otros instrumentos es la flexibilidad.",
+     "preguntas": [
+      "2010-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La entrevista libre usa preguntas abiertas según las necesidades de la persona.",
+     "preguntas": [
+      "2010-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La semiestructurada sigue preguntas abiertas prefijadas o un esquema.",
+     "preguntas": [
+      "2017-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La entrevista puede no estar cuantificada ni tipificada.",
+     "preguntas": [
+      "2017-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La entrevista inicial busca identificar y aclarar la demanda.",
+     "preguntas": [
+      "2016-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cierre consolida lo logrado en las etapas anteriores.",
+     "preguntas": [
+      "2012-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La entrevista de orientación vocacional asesora sobre estudios o profesiones.",
+     "preguntas": [
+      "2014-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El evaluador debe hablar menos que el evaluado.",
+     "preguntas": [
+      "2016-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la primera entrevista se cuida el tono y la intensidad de la voz.",
+     "preguntas": [
+      "2014-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con un niño de 9 años conviene evitar los «¿por qué?».",
+     "preguntas": [
+      "2023-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El riesgo de suicidio se pregunta de forma directa y explícita.",
+     "preguntas": [
+      "2017-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto halo es dejarse influir por otro atributo conocido.",
+     "preguntas": [
+      "2009-162"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases",
+     "puntos": [
+      "Preentrevista; inicio, cuerpo y cierre; postentrevista."
+     ]
+    },
+    {
+     "titulo": "Según la estructura",
+     "puntos": [
+      "Libre, semiestructurada y estructurada. A más estructura, más fiabilidad y menos flexibilidad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Objetivo de la entrevista inicial",
+     "r": "Aclarar la demanda"
+    },
+    {
+     "p": "¿Quién debe hablar más en la entrevista?",
+     "r": "El evaluado"
+    },
+    {
+     "p": "¿Cómo se pregunta por el suicidio?",
+     "r": "De forma directa y explícita"
+    },
+    {
+     "p": "Un rasgo tiñe el juicio de los demás",
+     "r": "Efecto halo"
+    },
+    {
+     "p": "Pregunta que conviene evitar con niños",
+     "r": "«¿Por qué?»"
+    }
+   ]
+  },
+  {
+   "id": "evaluacion-05",
+   "nombre": "Entrevista: técnicas verbales",
+   "resumen": "Escucha activa: directivas y no directivas.",
+   "hechos": [
+    {
+     "texto": "La empatía es comprender al evaluado y transmitírselo.",
+     "preguntas": [
+      "2013-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La escucha activa muestra que se ha entendido cómo se siente y anima a seguir hablando.",
+     "preguntas": [
+      "2011-127",
+      "2017-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los comentarios confirmatorios y la retroalimentación mantienen la expresión verbal.",
+     "preguntas": [
+      "2011-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reflejo devuelve el sentimiento: «veo que te sientes frustrado».",
+     "preguntas": [
+      "2021-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El encuadre ofrece otra perspectiva de una situación o conducta.",
+     "preguntas": [
+      "2021-125",
+      "2021-144",
+      "2025-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La interpretación presenta una hipótesis sobre las relaciones o significados de la conducta.",
+     "preguntas": [
+      "2021-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inmediatez describe lo que ocurre en ese momento en la relación.",
+     "preguntas": [
+      "2023-123",
+      "2025-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los sondeos animan a ampliar lo que se ha dicho.",
+     "preguntas": [
+      "2026-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Muy pocas autorrevelaciones pueden añadir distancia.",
+     "preguntas": [
+      "2026-019"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Técnicas no directivas o de escucha",
+     "puntos": [
+      "Clarificación, paráfrasis, reflejo y síntesis."
+     ]
+    },
+    {
+     "titulo": "Técnicas directivas o de acción",
+     "puntos": [
+      "Sondeo, afirmación de capacidad, confrontación, interpretación, encuadre e instrucciones."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Devolver la emoción del paciente",
+     "r": "Reflejo"
+    },
+    {
+     "p": "Repetir el contenido con otras palabras",
+     "r": "Paráfrasis"
+    },
+    {
+     "p": "Ofrecer otro punto de vista",
+     "r": "Encuadre"
+    },
+    {
+     "p": "Señalar lo que pasa ahora entre los dos",
+     "r": "Inmediatez"
+    },
+    {
+     "p": "Mostrar una incongruencia",
+     "r": "Confrontación"
+    },
+    {
+     "p": "Proponer una hipótesis sobre el significado",
+     "r": "Interpretación"
+    }
+   ]
+  },
+  {
+   "id": "evaluacion-06",
+   "nombre": "Entrevistas diagnósticas y criterios",
+   "resumen": "SCID, DIS, CIDI, PRIME-MD y Kernberg.",
+   "hechos": [
+    {
+     "texto": "Las entrevistas estructuradas y semiestructuradas parten de criterios diagnósticos.",
+     "preguntas": [
+      "2015-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La DIS es una entrevista estructurada.",
+     "preguntas": [
+      "2017-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La CIDI es estructurada, no semiestructurada.",
+     "preguntas": [
+      "2022-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La entrevista estructurada no tiene mayor utilidad clínica que la semiestructurada.",
+     "preguntas": [
+      "2021-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El PRIME-MD, de Spitzer, evalúa los trastornos frecuentes en atención primaria.",
+     "preguntas": [
+      "2015-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La entrevista estructural de Kernberg evalúa la identidad en la terapia focalizada en la transferencia.",
+     "preguntas": [
+      "2021-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La STIPO-R no evalúa la inestabilidad afectiva.",
+     "preguntas": [
+      "2025-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inestabilidad no es un área de la DIB-R; sí impulsividad, afecto, relaciones y cognición.",
+     "preguntas": [
+      "2025-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La CY-BOCS es una entrevista semiestructurada para el TOC infantil.",
+     "preguntas": [
+      "2023-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la CGAS, de 31 a 40 indica deterioro importante en varias áreas.",
+     "preguntas": [
+      "2025-035"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Por estructura",
+     "puntos": [
+      "Estructuradas: DIS, CIDI y MINI. Semiestructuradas: SCID, SADS, K-SADS y SCAN."
+     ]
+    },
+    {
+     "titulo": "Kernberg",
+     "puntos": [
+      "Organización neurótica, límite y psicótica, según identidad, defensas y prueba de realidad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿La DIS es estructurada o semiestructurada?",
+     "r": "Estructurada"
+    },
+    {
+     "p": "¿Y la SCID?",
+     "r": "Semiestructurada"
+    },
+    {
+     "p": "Entrevista para atención primaria",
+     "r": "PRIME-MD"
+    },
+    {
+     "p": "Autor de la entrevista estructural",
+     "r": "Kernberg"
+    },
+    {
+     "p": "Entrevista semiestructurada del TOC infantil",
+     "r": "CY-BOCS"
+    }
+   ]
+  },
+  {
+   "id": "evaluacion-07",
+   "nombre": "Observación",
+   "resumen": "Unidades, muestreo, registros y errores.",
+   "hechos": [
+    {
+     "texto": "La observación es una técnica realizada por un experto.",
+     "preguntas": [
+      "2009-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sus unidades de medida son ocurrencia, frecuencia, duración, intensidad y adecuación.",
+     "preguntas": [
+      "2011-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La objetividad es su garantía básica de fiabilidad.",
+     "preguntas": [
+      "2013-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las unidades deben ser delimitables, denominables y definibles.",
+     "preguntas": [
+      "2022-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el continuo del comportamiento no se especifica antes qué observar.",
+     "preguntas": [
+      "2010-237"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las escalas de apreciación cuantifican o clasifican según dimensiones establecidas de antemano.",
+     "preguntas": [
+      "2010-236",
+      "2021-121",
+      "2023-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las escalas de apreciación y los protocolos recogen conductas y tiempos fijados de antemano.",
+     "preguntas": [
+      "2016-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los listados de rasgos sirven de base para crear instrumentos propios.",
+     "preguntas": [
+      "2021-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los catálogos son listas abiertas que ayudan a construir formatos de campo.",
+     "preguntas": [
+      "2025-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las matrices de interacción y los mapas de conducta son protocolos observacionales.",
+     "preguntas": [
+      "2024-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El registro holístico no analiza la relación entre conducta y ambiente.",
+     "preguntas": [
+      "2021-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un registro con niveles de respuesta en columnas y conductas en filas es semisistematizado.",
+     "preguntas": [
+      "2022-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los registros narrativos, el error está en usar descripciones distintas para la misma conducta.",
+     "preguntas": [
+      "2009-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El muestreo intersesional decide período, número y criterios de inicio y fin de las sesiones.",
+     "preguntas": [
+      "2015-046",
+      "2023-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el intervalo total solo se anota la conducta si ocupa todo el intervalo.",
+     "preguntas": [
+      "2014-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El intervalo parcial es el adecuado para conductas breves y frecuentes, como un tic.",
+     "preguntas": [
+      "2015-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reactividad procede del sujeto observado.",
+     "preguntas": [
+      "2014-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La expectativa y los errores mecánicos proceden del observador.",
+     "preguntas": [
+      "2015-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tipo de registro es una fuente de error del sistema de observación.",
+     "preguntas": [
+      "2023-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tests situacionales y los centros de evaluación observan la conducta en situaciones creadas.",
+     "preguntas": [
+      "2013-065",
+      "2016-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La observación en situación artificial es muy sensible para valorar un tratamiento.",
+     "preguntas": [
+      "2021-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los productos de conducta son medidas no reactivas, como las de erosión o huella.",
+     "preguntas": [
+      "2022-206",
+      "2023-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El análisis topográfico de la conducta agresiva pide frecuencia, intensidad y duración.",
+     "preguntas": [
+      "2016-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los trastornos de la eliminación se prefieren entrevistas y registros de observación.",
+     "preguntas": [
+      "2017-027"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Muestreo intrasesional",
+     "puntos": [
+      "Registro continuo, de tiempo o intervalos, y de acontecimientos.",
+      "Intervalo parcial: basta con que aparezca. Total: todo el intervalo. Momentáneo: al final del intervalo."
+     ]
+    },
+    {
+     "titulo": "Fuentes de error",
+     "puntos": [
+      "Del observado: reactividad. Del observador: deriva, expectativa y participación. Del sistema: categorías y registro."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿De dónde procede la reactividad?",
+     "r": "Del sujeto observado"
+    },
+    {
+     "p": "Intervalo para un tic",
+     "r": "Parcial"
+    },
+    {
+     "p": "Regla de las tres D",
+     "r": "Delimitable, denominable y definible"
+    },
+    {
+     "p": "Decidir número y duración de las sesiones",
+     "r": "Muestreo intersesional"
+    },
+    {
+     "p": "Desgaste del suelo de un museo como dato",
+     "r": "Medida de erosión, no reactiva"
+    },
+    {
+     "p": "Garantía de fiabilidad de la observación",
+     "r": "Objetividad"
+    }
+   ]
+  },
+  {
+   "id": "evaluacion-08",
+   "nombre": "Autoinformes y autorregistros",
+   "resumen": "Qué son, formatos y sesgos de respuesta.",
+   "hechos": [
+    {
+     "texto": "El autoinforme recoge lo que una persona dice o escribe sobre sí misma.",
+     "preguntas": [
+      "2017-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los autorregistros son un tipo de autoinforme.",
+     "preguntas": [
+      "2009-177",
+      "2014-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los autorregistros son instrumentos semiestructurados.",
+     "preguntas": [
+      "2016-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El autorregistro debe ser sencillo y exige entrenamiento previo.",
+     "preguntas": [
+      "2015-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El autorregistro sirve para la topografía de la conducta de comer.",
+     "preguntas": [
+      "2017-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pensar en voz alta es un autoinforme no estructurado; una forma es el monólogo continuo.",
+     "preguntas": [
+      "2013-076",
+      "2023-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El MMPI y el SCL-90-R son autoinformes.",
+     "preguntas": [
+      "2012-192",
+      "2014-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aquiescencia es la tendencia a responder que sí.",
+     "preguntas": [
+      "2011-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La simulación es falsear las respuestas a propósito.",
+     "preguntas": [
+      "2011-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las tendencias de respuesta reducen la calidad de los autoinformes.",
+     "preguntas": [
+      "2014-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las preguntas específicas y poco ambiguas aumentan su veracidad.",
+     "preguntas": [
+      "2014-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Puntuar una frase en 3 o más puntos es una respuesta escalar.",
+     "preguntas": [
+      "2010-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De «totalmente en desacuerdo» a «totalmente de acuerdo» es una escala de clasificación.",
+     "preguntas": [
+      "2014-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El asentimiento no se asocia al formato Likert; sí el error escalar, la severidad y la restricción de rango.",
+     "preguntas": [
+      "2021-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Decidir si cada adjetivo es aplicable o no es una escala acumulativa.",
+     "preguntas": [
+      "2022-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método más frecuente para construir cuestionarios de rasgos es el factorial.",
+     "preguntas": [
+      "2013-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La negación y la minimización dificultan evaluar los trastornos alimentarios.",
+     "preguntas": [
+      "2017-028"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sesgos de respuesta",
+     "puntos": [
+      "Simulación, deseabilidad social y tendencias de respuesta: aquiescencia, severidad y extremos."
+     ]
+    },
+    {
+     "titulo": "Estrategias de construcción",
+     "puntos": [
+      "Racional, empírica, factorial y mixta."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tendencia a decir que sí",
+     "r": "Aquiescencia"
+    },
+    {
+     "p": "¿Qué tipo de técnica es el autorregistro?",
+     "r": "Autoinforme"
+    },
+    {
+     "p": "Falsear a propósito",
+     "r": "Simulación"
+    },
+    {
+     "p": "Estrategia de construcción más frecuente",
+     "r": "La factorial"
+    },
+    {
+     "p": "¿Cómo debe ser un buen autorregistro?",
+     "r": "Sencillo y con entrenamiento previo"
+    }
+   ]
+  },
+  {
+   "id": "evaluacion-09",
+   "nombre": "Técnicas subjetivas y narrativas",
+   "resumen": "Kelly, Osgood y la clasificación Q.",
+   "hechos": [
+    {
+     "texto": "Las técnicas subjetivas evalúan significados y valoraciones sobre uno mismo o los demás.",
+     "preguntas": [
+      "2013-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clasificación Q y el diferencial semántico son técnicas subjetivas.",
+     "preguntas": [
+      "2010-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clasificación Q usa elección forzosa.",
+     "preguntas": [
+      "2021-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diferencial semántico distingue significado denotativo y connotativo.",
+     "preguntas": [
+      "2026-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El test REP de Kelly estudia cómo se construyen los roles interpersonales.",
+     "preguntas": [
+      "2010-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rejilla de Kelly es subjetiva y evalúa las dimensiones y la estructura del significado personal.",
+     "preguntas": [
+      "2011-125",
+      "2017-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la rejilla interpersonal, los elementos son personas significativas.",
+     "preguntas": [
+      "2023-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los dilemas implicativos unen un constructo congruente y otro discrepante.",
+     "preguntas": [
+      "2014-062",
+      "2021-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La flecha descendente explora los significados más profundos y sus emociones.",
+     "preguntas": [
+      "2023-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los nudos sistémicos son una técnica subjetiva.",
+     "preguntas": [
+      "2021-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El análisis textual narrativo no incluye detectar macroestructuras.",
+     "preguntas": [
+      "2022-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El análisis del proyecto vital de Mahoney no se limita al texto ni usa criterios hermenéuticos.",
+     "preguntas": [
+      "2023-120"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diferencial semántico (Osgood)",
+     "puntos": [
+      "Evalúa tres factores: evaluación, potencia y actividad."
+     ]
+    },
+    {
+     "titulo": "Rejilla",
+     "puntos": [
+      "Cruza elementos (personas) y constructos bipolares y pide puntuaciones.",
+      "Constructo discrepante: el yo actual y el yo ideal están en polos opuestos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Autor de la técnica de rejilla",
+     "r": "Kelly"
+    },
+    {
+     "p": "Autor del diferencial semántico",
+     "r": "Osgood"
+    },
+    {
+     "p": "Factores del diferencial semántico",
+     "r": "Evaluación, potencia y actividad"
+    },
+    {
+     "p": "Cambiar en algo deseado amenaza un rasgo valioso",
+     "r": "Dilema implicativo"
+    },
+    {
+     "p": "Elementos de la rejilla interpersonal",
+     "r": "Personas significativas"
+    }
+   ]
+  },
+  {
+   "id": "evaluacion-10",
+   "nombre": "Técnicas proyectivas",
+   "resumen": "Clasificación de Fernández-Ballesteros y ejemplos.",
+   "hechos": [
+    {
+     "texto": "Las técnicas proyectivas son enmascaradas, con estímulos y respuestas poco estructurados.",
+     "preguntas": [
+      "2013-047",
+      "2014-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No están baremadas.",
+     "preguntas": [
+      "2012-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuanto más ambiguo es el estímulo, más refleja la personalidad.",
+     "preguntas": [
+      "2023-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El TAT de Murray es una técnica proyectiva temática o interpretativa: se inventa una historia para cada lámina.",
+     "preguntas": [
+      "2009-199",
+      "2015-047",
+      "2016-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen de 2010, las láminas del TAT están muy estructuradas.",
+     "preguntas": [
+      "2010-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las técnicas temáticas usan láminas de contenido humano o parahumano para narrar una historia.",
+     "preguntas": [
+      "2010-233",
+      "2021-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El test de Pata Negra es temático.",
+     "preguntas": [
+      "2011-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el CAT no se analizan las preferencias e identificaciones.",
+     "preguntas": [
+      "2023-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las técnicas expresivas piden dibujar: la figura humana y la familia.",
+     "preguntas": [
+      "2015-060",
+      "2016-028",
+      "2017-023",
+      "2017-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los tests gráficos, el emplazamiento informa sobre la tendencia a la fantasía.",
+     "preguntas": [
+      "2022-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sistema comprensivo de Exner da base psicométrica al Rorschach.",
+     "preguntas": [
+      "2009-198",
+      "2010-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El psicograma es la base de la interpretación del Rorschach.",
+     "preguntas": [
+      "2017-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el Rorschach, las respuestas de color informan de los afectos.",
+     "preguntas": [
+      "2023-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La variable kinestésica se refiere al movimiento.",
+     "preguntas": [
+      "2012-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Koppitz considera indicador emocional en el Bender añadir elementos a las figuras.",
+     "preguntas": [
+      "2011-103"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clasificación",
+     "puntos": [
+      "Estructurales: Rorschach y Holtzman. Temáticas: TAT, CAT y Pata Negra. Expresivas: figura humana, árbol y familia.",
+      "Constructivas: test del pueblo. Asociativas: asociación de palabras, frases incompletas y fábulas de Düss."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Técnica en la que se cuentan historias",
+     "r": "Temática"
+    },
+    {
+     "p": "Técnica en la que se dibuja",
+     "r": "Expresiva"
+    },
+    {
+     "p": "Autor del sistema comprensivo del Rorschach",
+     "r": "Exner"
+    },
+    {
+     "p": "Respuestas del Rorschach ligadas al afecto",
+     "r": "Las de color"
+    },
+    {
+     "p": "¿Están baremadas las técnicas proyectivas?",
+     "r": "No"
+    },
+    {
+     "p": "Versión infantil del TAT",
+     "r": "CAT"
+    }
+   ]
+  },
+  {
+   "id": "evaluacion-11",
+   "nombre": "Técnicas objetivas y psicofisiológicas",
+   "resumen": "Aparatos, registros y marcadores.",
+   "hechos": [
+    {
+     "texto": "En las técnicas objetivas, la persona no puede modificar sus respuestas a voluntad.",
+     "preguntas": [
+      "2009-178",
+      "2013-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Suelen administrarse, registrarse y puntuarse con aparatos, sin mediación del evaluador.",
+     "preguntas": [
+      "2014-061",
+      "2017-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El test del marco y la varilla es una técnica objetiva.",
+     "preguntas": [
+      "2009-188",
+      "2016-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El taquistoscopio evalúa respuestas cognitivas.",
+     "preguntas": [
+      "2010-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aparato Omega mide la disociación de movimientos entre las manos y es una técnica motora.",
+     "preguntas": [
+      "2022-049",
+      "2023-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El test de precisión de Purdue mide la habilidad visomotora.",
+     "preguntas": [
+      "2009-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El punto de fusión o Flicker evalúa la percepción visual.",
+     "preguntas": [
+      "2022-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La perimetría explora el campo visual con un punto de luz.",
+     "preguntas": [
+      "2010-247"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La actividad electrodérmica mide la activación general del sistema nervioso autónomo.",
+     "preguntas": [
+      "2015-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Controlar los artefactos del ambiente y del organismo aumenta la fiabilidad.",
+     "preguntas": [
+      "2014-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La luz o la temperatura pueden afectar al registro.",
+     "preguntas": [
+      "2014-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La plasticidad incluye habituación, sensibilización, biofeedback y modulación refleja.",
+     "preguntas": [
+      "2021-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los marcadores episódicos no señalan a quién tiene más riesgo de enfermar.",
+     "preguntas": [
+      "2023-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La apnea del sueño se diagnostica con una polisomnografía nocturna.",
+     "preguntas": [
+      "2021-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El CPT-II de Conners mide atención e impulsividad.",
+     "preguntas": [
+      "2016-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tests de ejecución observan la respuesta a una tarea y atienden al proceso.",
+     "preguntas": [
+      "2009-182",
+      "2010-224"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de técnicas objetivas",
+     "puntos": [
+      "Cognitivas, motoras y psicofisiológicas."
+     ]
+    },
+    {
+     "titulo": "Marcadores",
+     "puntos": [
+      "De vulnerabilidad: antes, durante y después. Episódicos: solo durante el episodio."
+     ]
+    },
+    {
+     "titulo": "Dependencia de campo",
+     "puntos": [
+      "Witkin la mide con el marco y la varilla."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Test que mide la dependencia de campo",
+     "r": "El marco y la varilla"
+    },
+    {
+     "p": "Aparato de coordinación entre manos",
+     "r": "Omega"
+    },
+    {
+     "p": "Prueba diagnóstica de la apnea",
+     "r": "Polisomnografía"
+    },
+    {
+     "p": "Marcador que solo aparece en la crisis",
+     "r": "Episódico"
+    },
+    {
+     "p": "¿Qué mide la actividad electrodérmica?",
+     "r": "La activación autónoma"
+    }
+   ]
+  },
+  {
+   "id": "evaluacion-12",
+   "nombre": "Escalas de Wechsler",
+   "resumen": "Edades, índices y pruebas de cada uno.",
+   "hechos": [
+    {
+     "texto": "El WAIS evalúa la inteligencia general.",
+     "preguntas": [
+      "2009-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El WPPSI-III se aplica de los 2 años y medio a los 7 años y 3 meses.",
+     "preguntas": [
+      "2010-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A un niño de 10 años se le aplica el WISC.",
+     "preguntas": [
+      "2016-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Comprensión» evalúa el juicio práctico y las normas sociales.",
+     "preguntas": [
+      "2011-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Matrices» mide razonamiento abstracto no verbal y es una prueba de inteligencia fluida.",
+     "preguntas": [
+      "2009-180",
+      "2022-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Dígitos» forma parte de la memoria de trabajo.",
+     "preguntas": [
+      "2021-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Claves» y «búsqueda de símbolos» miden velocidad de procesamiento.",
+     "preguntas": [
+      "2016-167",
+      "2017-019",
+      "2023-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El razonamiento perceptivo del WISC-IV incluye cubos, matrices y conceptos.",
+     "preguntas": [
+      "2015-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El índice de capacidad general reúne comprensión verbal y razonamiento perceptivo.",
+     "preguntas": [
+      "2026-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El índice de memoria de trabajo está en WPPSI-IV, WISC-V y WAIS-IV.",
+     "preguntas": [
+      "2023-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Cubos» aparece en las tres escalas.",
+     "preguntas": [
+      "2026-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el WPPSI-IV de 2:6 a 3:11 se obtienen comprensión verbal, visoespacial y memoria de trabajo.",
+     "preguntas": [
+      "2022-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el WISC-V, una diferencia entre competencia y capacidad cognitiva orienta a dificultades de atención.",
+     "preguntas": [
+      "2025-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un cociente de 89 corresponde a un nivel medio bajo.",
+     "preguntas": [
+      "2017-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una puntuación directa de 0 indica que la prueba no puede determinar esa aptitud.",
+     "preguntas": [
+      "2025-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor de resistencia a la distracción son claves, dígitos y aritmética, donde puntúan bajo los niños con hiperactividad.",
+     "preguntas": [
+      "2011-104",
+      "2012-090",
+      "2014-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Su aplicación permite además una observación informal.",
+     "preguntas": [
+      "2013-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los rasgos cognitivos son más estables que los de personalidad.",
+     "preguntas": [
+      "2009-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La evaluación individual de la inteligencia es más útil en clínica que la colectiva.",
+     "preguntas": [
+      "2015-071"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Edades",
+     "puntos": [
+      "WPPSI-IV: de 2:6 a 7:7. WISC-V: de 6:0 a 16:11. WAIS-IV: de 16:0 a 89:11."
+     ]
+    },
+    {
+     "titulo": "Índices del WAIS-IV",
+     "puntos": [
+      "Comprensión verbal, razonamiento perceptivo, memoria de trabajo y velocidad de procesamiento."
+     ]
+    },
+    {
+     "titulo": "Índices del WISC-V",
+     "puntos": [
+      "Comprensión verbal, visoespacial, razonamiento fluido, memoria de trabajo y velocidad de procesamiento."
+     ]
+    },
+    {
+     "titulo": "Puntuaciones",
+     "puntos": [
+      "Cociente: media 100 y desviación 15. Pruebas: media 10 y desviación 3."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Prueba de memoria de trabajo del WAIS-IV",
+     "r": "Dígitos"
+    },
+    {
+     "p": "Pruebas de velocidad de procesamiento",
+     "r": "Claves y búsqueda de símbolos"
+    },
+    {
+     "p": "Índices que forman la capacidad general",
+     "r": "Comprensión verbal y razonamiento perceptivo"
+    },
+    {
+     "p": "Media y desviación del cociente de Wechsler",
+     "r": "100 y 15"
+    },
+    {
+     "p": "Prueba común a las tres escalas",
+     "r": "Cubos"
+    },
+    {
+     "p": "Perfil clásico del TDAH en el WISC",
+     "r": "Bajos en claves, dígitos y aritmética"
+    },
+    {
+     "p": "Edades del WISC-V",
+     "r": "De 6 a 16 años"
+    }
+   ]
+  },
+  {
+   "id": "evaluacion-13",
+   "nombre": "Otras pruebas de inteligencia y aptitudes",
+   "resumen": "Raven, Kaufman, RIAS, BAS-II, McCarthy y PMA.",
+   "hechos": [
+    {
+     "texto": "Las matrices de Raven son un test de factor G.",
+     "preguntas": [
+      "2012-196",
+      "2014-065",
+      "2015-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La K-ABC evalúa procesamiento secuencial, procesamiento simultáneo y conocimientos.",
+     "preguntas": [
+      "2009-206",
+      "2022-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La K-ABC se basa en modelos cognitivos y neuropsicológicos y ve la inteligencia como un estilo de resolver problemas.",
+     "preguntas": [
+      "2011-102",
+      "2012-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un procesamiento secuencial bajo en la K-ABC anticipa dificultades de lectoescritura y de memoria verbal y numérica.",
+     "preguntas": [
+      "2012-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El RIAS incluye un índice de memoria.",
+     "preguntas": [
+      "2021-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El RIAS mide de forma breve aspectos verbales y no verbales.",
+     "preguntas": [
+      "2024-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el BAS-II, el índice verbal sale de comprensión verbal y nominación.",
+     "preguntas": [
+      "2025-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el BAS-II, el razonamiento perceptivo sale de conceptos numéricos y semejanzas gráficas.",
+     "preguntas": [
+      "2022-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las escalas McCarthy, el índice general cognitivo suma verbal, perceptivo-manipulativa y numérica.",
+     "preguntas": [
+      "2011-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las escalas McCarthy incluyen psicomotricidad.",
+     "preguntas": [
+      "2016-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El BAT-7 estima capacidad general, inteligencia fluida y cristalizada.",
+     "preguntas": [
+      "2021-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El PMA se aplica desde los 10 años y mide verbal, espacial, razonamiento, numérica y fluidez.",
+     "preguntas": [
+      "2023-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El test de Columbia no se aplica a niños de 3 años en su adaptación española, según el examen.",
+     "preguntas": [
+      "2022-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Peabody mide lenguaje comprensivo desde los 2 años y medio.",
+     "preguntas": [
+      "2024-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Kuder y el Strong evalúan intereses profesionales.",
+     "preguntas": [
+      "2009-183",
+      "2010-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen de 2022, las pruebas de orientación amplia son las más específicas entre las de aprovechamiento de esa pregunta.",
+     "preguntas": [
+      "2022-053"
+     ],
+     "nota": "Es una pregunta poco intuitiva: conviene memorizar la respuesta oficial tal cual."
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Autores",
+     "puntos": [
+      "Raven: matrices. Kaufman: K-ABC. Reynolds: RIAS. Elliott: BAS. Thurstone: PMA."
+     ]
+    },
+    {
+     "titulo": "Edades",
+     "puntos": [
+      "McCarthy: de 2 y medio a 8 y medio. K-ABC: de 2 y medio a 12 y medio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Test de factor G",
+     "r": "Matrices de Raven"
+    },
+    {
+     "p": "Tres escalas de la K-ABC",
+     "r": "Secuencial, simultáneo y conocimientos"
+    },
+    {
+     "p": "Prueba breve de inteligencia con índice de memoria",
+     "r": "RIAS"
+    },
+    {
+     "p": "Dos inventarios de intereses",
+     "r": "Kuder y Strong"
+    },
+    {
+     "p": "Autor del PMA",
+     "r": "Thurstone"
+    },
+    {
+     "p": "¿Qué mide el Peabody?",
+     "r": "El lenguaje comprensivo"
+    }
+   ]
+  },
+  {
+   "id": "evaluacion-14",
+   "nombre": "Personalidad y psicopatología general",
+   "resumen": "MMPI, MCMI, PAI, 16PF, NEO y SCL-90-R.",
+   "hechos": [
+    {
+     "texto": "El MMPI se construyó con criterios empíricos.",
+     "preguntas": [
+      "2010-242"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El CPI de Gough también usó una estrategia empírica.",
+     "preguntas": [
+      "2009-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El MMPI-2 evalúa psicopatología general y usa puntuaciones T.",
+     "preguntas": [
+      "2014-056",
+      "2017-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una escala F alta puede indicar respuestas al azar o excentricidad.",
+     "preguntas": [
+      "2015-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "«Hostilidad» no es una de las diez escalas clínicas del MMPI-2.",
+     "preguntas": [
+      "2011-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El MMPI-A añade escalas de alcohol, drogas e inmadurez.",
+     "preguntas": [
+      "2023-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El MCMI de Millon sigue un modelo teórico y usa tasas base.",
+     "preguntas": [
+      "2009-197",
+      "2011-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una tasa base de 87 indica rasgos clínicamente significativos.",
+     "preguntas": [
+      "2026-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El PAI no es válido con 18 o más omisiones o respuestas dobles.",
+     "preguntas": [
+      "2022-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El PAI-A se puede aplicar a los 12 años y tiene cinco escalas de consideraciones de tratamiento.",
+     "preguntas": [
+      "2021-111",
+      "2025-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 16PF permite evaluar la vulnerabilidad al estrés y la baja estabilidad emocional.",
+     "preguntas": [
+      "2013-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El NEO-PI-R mide directamente la apertura a la experiencia.",
+     "preguntas": [
+      "2015-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El EPQ-R mide neuroticismo, extraversión, psicoticismo y sinceridad.",
+     "preguntas": [
+      "2011-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El SCL-90-R mide nueve dimensiones psicopatológicas.",
+     "preguntas": [
+      "2011-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El STAI mide la ansiedad como estado y como rasgo.",
+     "preguntas": [
+      "2011-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el inventario de adjetivos de Tous, «respetuosa» equivale al trastorno obsesivo-compulsivo.",
+     "preguntas": [
+      "2022-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El EPT-C evalúa el estilo personal del terapeuta con cinco factores.",
+     "preguntas": [
+      "2025-020"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Escalas clínicas del MMPI-2",
+     "puntos": [
+      "Hipocondría, depresión, histeria, desviación psicopática, masculinidad-feminidad, paranoia, psicastenia, esquizofrenia, hipomanía e introversión social."
+     ]
+    },
+    {
+     "titulo": "Tasas base de Millon",
+     "puntos": [
+      "Desde 75, rasgos significativos. Desde 85, patología prominente."
+     ]
+    },
+    {
+     "titulo": "Escalas de validez del MMPI-2",
+     "puntos": [
+      "L: buena imagen. F: infrecuencia. K: defensividad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Estrategia de construcción del MMPI",
+     "r": "Empírica"
+    },
+    {
+     "p": "Puntuación propia del MCMI",
+     "r": "Tasa base"
+    },
+    {
+     "p": "Cuestionario de los cinco grandes",
+     "r": "NEO-PI-R"
+    },
+    {
+     "p": "Escala del MMPI elevada si se responde al azar",
+     "r": "F"
+    },
+    {
+     "p": "Omisiones que invalidan el PAI",
+     "r": "18 o más"
+    },
+    {
+     "p": "Cuestionario de ansiedad estado y rasgo",
+     "r": "STAI"
+    }
+   ]
+  },
+  {
+   "id": "evaluacion-15",
+   "nombre": "Evaluación del desarrollo infantil",
+   "resumen": "Apgar, Brazelton, Bayley, Battelle y cribado.",
+   "hechos": [
+    {
+     "texto": "El Apgar valora ritmo cardiaco, respiración, tono, reflejos y color.",
+     "preguntas": [
+      "2010-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La escala de Brazelton evalúa al recién nacido, de los 3 días a los 2 meses.",
+     "preguntas": [
+      "2012-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las escalas Bayley se aplicaban en los primeros 2 años y medio.",
+     "preguntas": [
+      "2016-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cribado detecta a niños con alta probabilidad de retraso.",
+     "preguntas": [
+      "2011-116",
+      "2016-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Levinson no es una prueba de desarrollo; sí Battelle, Brunet-Lézine y Bayley.",
+     "preguntas": [
+      "2016-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La evaluación infantil depende de la edad, la plasticidad y la interpretación de los adultos.",
+     "preguntas": [
+      "2014-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los balbuceos se usan para evaluar el lenguaje en la primera infancia.",
+     "preguntas": [
+      "2015-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La imitación de gestos de Bergès y Lézine evalúa el esquema corporal.",
+     "preguntas": [
+      "2015-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El equilibrio evalúa el control postural.",
+     "preguntas": [
+      "2017-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El T2F valora el nivel madurativo mediante el dibujo de dos figuras.",
+     "preguntas": [
+      "2025-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dictado de homófonos evalúa la ruta ortográfica.",
+     "preguntas": [
+      "2016-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Bayley-III no tiene ítems críticos; sí el BASC-3, el M-CHAT y el PAI.",
+     "preguntas": [
+      "2021-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La nominación de pares se completa con la asociación de atributos perceptivos.",
+     "preguntas": [
+      "2012-190"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Apgar",
+     "puntos": [
+      "De 0 a 10, al minuto y a los 5 minutos. Por debajo de 7, vigilancia."
+     ]
+    },
+    {
+     "titulo": "Edades",
+     "puntos": [
+      "Battelle: de 0 a 8 años. Brunet-Lézine: hasta los 30 meses. Denver: hasta los 6 años."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Cinco signos del Apgar",
+     "r": "Ritmo cardiaco, respiración, tono, reflejos y color"
+    },
+    {
+     "p": "Escala del recién nacido",
+     "r": "Brazelton"
+    },
+    {
+     "p": "Objetivo del cribado",
+     "r": "Detectar probabilidad de retraso"
+    },
+    {
+     "p": "Prueba con dos figuras humanas",
+     "r": "T2F"
+    },
+    {
+     "p": "Tarea para evaluar la ruta ortográfica",
+     "r": "Dictado de homófonos"
+    }
+   ]
+  },
+  {
+   "id": "evaluacion-16",
+   "nombre": "Conducta y trastornos en la infancia",
+   "resumen": "ASEBA, SENA, ADOS-2 y cuestionarios infantiles.",
+   "hechos": [
+    {
+     "texto": "El CBCL de Achenbach evalúa síndromes internalizantes y externalizantes.",
+     "preguntas": [
+      "2016-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sistema ASEBA relaciona sus síndromes empíricos con los diagnósticos del DSM.",
+     "preguntas": [
+      "2012-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El SENA evalúa problemas internalizados y externalizados.",
+     "preguntas": [
+      "2021-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ADOS-2 es una observación estandarizada y semiestructurada, con módulos según edad y lenguaje.",
+     "preguntas": [
+      "2023-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El módulo 3 del ADOS-2 es para lenguaje fluido en edad de jugar.",
+     "preguntas": [
+      "2025-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El STAIC evalúa la ansiedad en niños.",
+     "preguntas": [
+      "2012-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La SASC-R evalúa el miedo a la evaluación negativa.",
+     "preguntas": [
+      "2009-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El CDI de Kovacs tiene una forma abreviada.",
+     "preguntas": [
+      "2023-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los padres que ven depresivo a su hijo tienden a inflar los problemas de conducta.",
+     "preguntas": [
+      "2012-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso centrar la evaluación de las fobias en el niño desde los cinco años.",
+     "preguntas": [
+      "2025-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la sospecha de TDAH con SENA, CARAS-R y ENFEN, conviene añadir razonamiento.",
+     "preguntas": [
+      "2026-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La regulación verbal del acto motor de la Luria-DNI discrimina mejor el TDAH.",
+     "preguntas": [
+      "2012-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La NEPSY-II evalúa reconocimiento de emociones, teoría de la mente y percepción social.",
+     "preguntas": [
+      "2022-073",
+      "2025-026"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Módulos del ADOS-2",
+     "puntos": [
+      "T: de 12 a 30 meses. 1: sin lenguaje de frases. 2: frases. 3: lenguaje fluido infantil. 4: adolescentes y adultos con fluidez."
+     ]
+    },
+    {
+     "titulo": "Combinación en autismo",
+     "puntos": [
+      "ADOS-2 (observación) y ADI-R (entrevista a los padres)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Observación estandarizada del autismo",
+     "r": "ADOS-2"
+    },
+    {
+     "p": "Entrevista a padres en el autismo",
+     "r": "ADI-R"
+    },
+    {
+     "p": "Cuestionario de depresión infantil de Kovacs",
+     "r": "CDI"
+    },
+    {
+     "p": "Sistema con CBCL, TRF y YSR",
+     "r": "ASEBA"
+    },
+    {
+     "p": "Batería neuropsicológica con teoría de la mente",
+     "r": "NEPSY-II"
+    }
+   ]
+  },
+  {
+   "id": "evaluacion-17",
+   "nombre": "Evaluación neuropsicológica y funcional",
+   "resumen": "MMSE, Luria-Christensen, memoria y autonomía.",
+   "hechos": [
+    {
+     "texto": "El MMSE de Folstein valora el deterioro cognitivo general.",
+     "preguntas": [
+      "2016-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen de Luria-Christensen incluye funciones motoras, acústico-motrices, visuales superiores, lenguaje receptivo y aritmética.",
+     "preguntas": [
+      "2010-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La memoria episódica es de las primeras funciones en fallar en la etapa preclínica del alzhéimer.",
+     "preguntas": [
+      "2021-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El «Bedside de lenguaje» es un cribado de lenguaje.",
+     "preguntas": [
+      "2024-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La escala de memoria WMS-IV incluye el BCSE como prueba opcional.",
+     "preguntas": [
+      "2026-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La batería MATRICS no incluye la parte B del Trail Making Test.",
+     "preguntas": [
+      "2026-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El índice de Lawton y Brody mide las actividades instrumentales de la vida diaria.",
+     "preguntas": [
+      "2022-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El CUBRECAVI de calidad de vida se administra como entrevista o autoaplicado.",
+     "preguntas": [
+      "2022-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La escala de Epworth mide la somnolencia diurna.",
+     "preguntas": [
+      "2022-121"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Autonomía",
+     "puntos": [
+      "Básica: índices de Barthel y de Katz. Instrumental: Lawton y Brody."
+     ]
+    },
+    {
+     "titulo": "MATRICS",
+     "puntos": [
+      "Evalúa la cognición en la esquizofrenia. Usa la parte A del Trail Making Test."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Índice de actividades instrumentales",
+     "r": "Lawton y Brody"
+    },
+    {
+     "p": "Índice de actividades básicas",
+     "r": "Barthel"
+    },
+    {
+     "p": "Escala de somnolencia",
+     "r": "Epworth"
+    },
+    {
+     "p": "Primera memoria afectada en el alzhéimer",
+     "r": "La episódica"
+    },
+    {
+     "p": "Batería cognitiva para la esquizofrenia",
+     "r": "MATRICS"
+    }
+   ]
+  },
+  {
+   "id": "evaluacion-18",
+   "nombre": "Instrumentos por trastorno",
+   "resumen": "Psicosis, disociación, ánimo, adicciones y alimentación.",
+   "hechos": [
+    {
+     "texto": "El BAVQ-R evalúa las creencias sobre las voces y el afrontamiento: resistencia y compromiso.",
+     "preguntas": [
+      "2023-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La PSYRATS no es un autoinforme.",
+     "preguntas": [
+      "2025-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La PANSS clasifica la esquizofrenia en positiva, negativa o mixta.",
+     "preguntas": [
+      "2022-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La escala de gravedad de psicosis del DSM-5 valora los 7 días anteriores.",
+     "preguntas": [
+      "2024-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La SIPS y la CAARMS son los instrumentos más usados en los estados de alto riesgo.",
+     "preguntas": [
+      "2025-030",
+      "2026-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ensayo de conducta simulado evalúa las habilidades sociales en la esquizofrenia.",
+     "preguntas": [
+      "2015-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La emoción expresada forma parte de la evaluación familiar.",
+     "preguntas": [
+      "2015-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tono de voz es un elemento paralingüístico de las habilidades sociales.",
+     "preguntas": [
+      "2017-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La DES mide la disociación como porcentaje del tiempo en que ocurren las experiencias.",
+     "preguntas": [
+      "2022-062",
+      "2026-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las alucinaciones visuales con crítica no indican disociación patológica en la DES.",
+     "preguntas": [
+      "2021-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sugestionabilidad ayuda en el diagnóstico diferencial de la disociación.",
+     "preguntas": [
+      "2016-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La EGEP-5 evalúa también síntomas postraumáticos ajenos al DSM-5.",
+     "preguntas": [
+      "2022-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ADNM no evalúa sucesos de los 3 años anteriores.",
+     "preguntas": [
+      "2025-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El BDI-II recoge aumentos y disminuciones de sueño y apetito.",
+     "preguntas": [
+      "2026-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gráfico vital del trastorno bipolar mejora la conciencia del problema.",
+     "preguntas": [
+      "2025-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El EDI-3 tiene tres escalas de riesgo: obsesión por la delgadez, bulimia e insatisfacción corporal.",
+     "preguntas": [
+      "2025-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El AUDIT es un cribado de alcohol de 10 ítems de la OMS.",
+     "preguntas": [
+      "2024-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El MULTICAGE CAD-4 explora sustancias, juego y videojuegos.",
+     "preguntas": [
+      "2026-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al evaluar la dependencia de sustancias hay que identificar los trastornos asociados.",
+     "preguntas": [
+      "2011-119"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Alto riesgo de psicosis",
+     "puntos": [
+      "SIPS y CAARMS son entrevistas semiestructuradas."
+     ]
+    },
+    {
+     "titulo": "Alcohol",
+     "puntos": [
+      "CAGE: 4 preguntas. AUDIT: 10. MAST: más largo."
+     ]
+    },
+    {
+     "titulo": "Depresión",
+     "puntos": [
+      "BDI-II: 21 ítems, autoinforme. Hamilton: la rellena el clínico."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Cribado de alcohol de la OMS",
+     "r": "AUDIT"
+    },
+    {
+     "p": "Escala de experiencias disociativas",
+     "r": "DES"
+    },
+    {
+     "p": "Dos entrevistas para el alto riesgo de psicosis",
+     "r": "SIPS y CAARMS"
+    },
+    {
+     "p": "Escala de síntomas positivos y negativos",
+     "r": "PANSS"
+    },
+    {
+     "p": "Cuestionario de creencias sobre las voces",
+     "r": "BAVQ-R"
+    },
+    {
+     "p": "Inventario de trastornos alimentarios",
+     "r": "EDI-3"
+    },
+    {
+     "p": "¿Es autoinforme la escala de Hamilton?",
+     "r": "No, la rellena el clínico"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-079": "evaluacion-16",
+  "2009-160": "evaluacion-12",
+  "2009-162": "evaluacion-04",
+  "2009-177": "evaluacion-08",
+  "2009-178": "evaluacion-11",
+  "2009-179": "evaluacion-12",
+  "2009-180": "evaluacion-12",
+  "2009-182": "evaluacion-11",
+  "2009-183": "evaluacion-13",
+  "2009-184": "evaluacion-03",
+  "2009-185": "evaluacion-14",
+  "2009-188": "evaluacion-11",
+  "2009-190": "evaluacion-01",
+  "2009-191": "evaluacion-01",
+  "2009-197": "evaluacion-14",
+  "2009-198": "evaluacion-10",
+  "2009-199": "evaluacion-10",
+  "2009-200": "evaluacion-01",
+  "2009-201": "evaluacion-01",
+  "2009-202": "evaluacion-02",
+  "2009-203": "evaluacion-07",
+  "2009-204": "evaluacion-07",
+  "2009-205": "evaluacion-11",
+  "2009-206": "evaluacion-13",
+  "2010-199": "evaluacion-15",
+  "2010-213": "evaluacion-04",
+  "2010-215": "evaluacion-01",
+  "2010-216": "evaluacion-01",
+  "2010-217": "evaluacion-09",
+  "2010-218": "evaluacion-10",
+  "2010-219": "evaluacion-09",
+  "2010-221": "evaluacion-08",
+  "2010-222": "evaluacion-03",
+  "2010-223": "evaluacion-13",
+  "2010-224": "evaluacion-11",
+  "2010-226": "evaluacion-04",
+  "2010-227": "evaluacion-10",
+  "2010-228": "evaluacion-01",
+  "2010-229": "evaluacion-17",
+  "2010-230": "evaluacion-12",
+  "2010-233": "evaluacion-10",
+  "2010-235": "evaluacion-11",
+  "2010-236": "evaluacion-07",
+  "2010-237": "evaluacion-07",
+  "2010-238": "evaluacion-02",
+  "2010-239": "evaluacion-02",
+  "2010-240": "evaluacion-02",
+  "2010-241": "evaluacion-01",
+  "2010-242": "evaluacion-14",
+  "2010-247": "evaluacion-11",
+  "2011-011": "evaluacion-01",
+  "2011-101": "evaluacion-13",
+  "2011-102": "evaluacion-13",
+  "2011-103": "evaluacion-10",
+  "2011-104": "evaluacion-12",
+  "2011-107": "evaluacion-14",
+  "2011-108": "evaluacion-14",
+  "2011-109": "evaluacion-14",
+  "2011-110": "evaluacion-12",
+  "2011-111": "evaluacion-08",
+  "2011-114": "evaluacion-05",
+  "2011-115": "evaluacion-02",
+  "2011-116": "evaluacion-15",
+  "2011-117": "evaluacion-14",
+  "2011-119": "evaluacion-18",
+  "2011-120": "evaluacion-14",
+  "2011-121": "evaluacion-08",
+  "2011-122": "evaluacion-07",
+  "2011-124": "evaluacion-10",
+  "2011-125": "evaluacion-09",
+  "2011-127": "evaluacion-05",
+  "2012-020": "evaluacion-16",
+  "2012-090": "evaluacion-12",
+  "2012-093": "evaluacion-16",
+  "2012-190": "evaluacion-15",
+  "2012-191": "evaluacion-16",
+  "2012-192": "evaluacion-08",
+  "2012-193": "evaluacion-03",
+  "2012-194": "evaluacion-10",
+  "2012-195": "evaluacion-13",
+  "2012-196": "evaluacion-13",
+  "2012-198": "evaluacion-16",
+  "2012-200": "evaluacion-15",
+  "2012-201": "evaluacion-13",
+  "2012-203": "evaluacion-10",
+  "2012-204": "evaluacion-04",
+  "2013-047": "evaluacion-10",
+  "2013-048": "evaluacion-07",
+  "2013-049": "evaluacion-08",
+  "2013-050": "evaluacion-03",
+  "2013-052": "evaluacion-11",
+  "2013-053": "evaluacion-05",
+  "2013-055": "evaluacion-09",
+  "2013-058": "evaluacion-02",
+  "2013-061": "evaluacion-12",
+  "2013-062": "evaluacion-14",
+  "2013-064": "evaluacion-02",
+  "2013-065": "evaluacion-07",
+  "2013-070": "evaluacion-04",
+  "2013-076": "evaluacion-08",
+  "2014-032": "evaluacion-12",
+  "2014-049": "evaluacion-11",
+  "2014-050": "evaluacion-11",
+  "2014-051": "evaluacion-07",
+  "2014-052": "evaluacion-03",
+  "2014-053": "evaluacion-03",
+  "2014-054": "evaluacion-02",
+  "2014-055": "evaluacion-08",
+  "2014-056": "evaluacion-14",
+  "2014-057": "evaluacion-02",
+  "2014-058": "evaluacion-02",
+  "2014-059": "evaluacion-02",
+  "2014-060": "evaluacion-01",
+  "2014-061": "evaluacion-11",
+  "2014-062": "evaluacion-09",
+  "2014-065": "evaluacion-13",
+  "2014-068": "evaluacion-07",
+  "2014-069": "evaluacion-08",
+  "2014-070": "evaluacion-04",
+  "2014-071": "evaluacion-04",
+  "2014-073": "evaluacion-10",
+  "2014-074": "evaluacion-08",
+  "2014-075": "evaluacion-03",
+  "2014-085": "evaluacion-08",
+  "2014-231": "evaluacion-08",
+  "2014-234": "evaluacion-15",
+  "2015-046": "evaluacion-07",
+  "2015-047": "evaluacion-10",
+  "2015-048": "evaluacion-14",
+  "2015-049": "evaluacion-14",
+  "2015-050": "evaluacion-11",
+  "2015-054": "evaluacion-13",
+  "2015-055": "evaluacion-07",
+  "2015-057": "evaluacion-06",
+  "2015-058": "evaluacion-08",
+  "2015-059": "evaluacion-06",
+  "2015-060": "evaluacion-10",
+  "2015-063": "evaluacion-12",
+  "2015-064": "evaluacion-07",
+  "2015-066": "evaluacion-02",
+  "2015-067": "evaluacion-03",
+  "2015-068": "evaluacion-01",
+  "2015-069": "evaluacion-15",
+  "2015-070": "evaluacion-15",
+  "2015-071": "evaluacion-12",
+  "2015-164": "evaluacion-18",
+  "2015-166": "evaluacion-18",
+  "2015-232": "evaluacion-02",
+  "2016-026": "evaluacion-10",
+  "2016-027": "evaluacion-08",
+  "2016-028": "evaluacion-10",
+  "2016-029": "evaluacion-01",
+  "2016-030": "evaluacion-01",
+  "2016-031": "evaluacion-04",
+  "2016-032": "evaluacion-12",
+  "2016-033": "evaluacion-13",
+  "2016-034": "evaluacion-15",
+  "2016-035": "evaluacion-01",
+  "2016-036": "evaluacion-15",
+  "2016-039": "evaluacion-17",
+  "2016-040": "evaluacion-11",
+  "2016-042": "evaluacion-04",
+  "2016-043": "evaluacion-11",
+  "2016-044": "evaluacion-07",
+  "2016-045": "evaluacion-07",
+  "2016-048": "evaluacion-02",
+  "2016-050": "evaluacion-18",
+  "2016-166": "evaluacion-16",
+  "2016-167": "evaluacion-12",
+  "2016-168": "evaluacion-15",
+  "2016-170": "evaluacion-07",
+  "2016-171": "evaluacion-15",
+  "2017-010": "evaluacion-03",
+  "2017-011": "evaluacion-04",
+  "2017-013": "evaluacion-09",
+  "2017-014": "evaluacion-04",
+  "2017-015": "evaluacion-05",
+  "2017-019": "evaluacion-12",
+  "2017-020": "evaluacion-08",
+  "2017-021": "evaluacion-11",
+  "2017-022": "evaluacion-06",
+  "2017-023": "evaluacion-10",
+  "2017-024": "evaluacion-14",
+  "2017-026": "evaluacion-04",
+  "2017-027": "evaluacion-07",
+  "2017-028": "evaluacion-08",
+  "2017-030": "evaluacion-15",
+  "2017-031": "evaluacion-10",
+  "2017-032": "evaluacion-03",
+  "2017-034": "evaluacion-08",
+  "2017-035": "evaluacion-12",
+  "2017-064": "evaluacion-18",
+  "2017-233": "evaluacion-10",
+  "2021-051": "evaluacion-17",
+  "2021-057": "evaluacion-11",
+  "2021-097": "evaluacion-18",
+  "2021-108": "evaluacion-09",
+  "2021-109": "evaluacion-05",
+  "2021-110": "evaluacion-07",
+  "2021-111": "evaluacion-14",
+  "2021-112": "evaluacion-13",
+  "2021-114": "evaluacion-09",
+  "2021-115": "evaluacion-05",
+  "2021-116": "evaluacion-09",
+  "2021-117": "evaluacion-13",
+  "2021-120": "evaluacion-12",
+  "2021-121": "evaluacion-07",
+  "2021-122": "evaluacion-03",
+  "2021-123": "evaluacion-16",
+  "2021-124": "evaluacion-10",
+  "2021-125": "evaluacion-05",
+  "2021-126": "evaluacion-03",
+  "2021-127": "evaluacion-07",
+  "2021-128": "evaluacion-11",
+  "2021-129": "evaluacion-08",
+  "2021-131": "evaluacion-15",
+  "2021-132": "evaluacion-06",
+  "2021-144": "evaluacion-05",
+  "2021-154": "evaluacion-06",
+  "2021-183": "evaluacion-07",
+  "2022-047": "evaluacion-02",
+  "2022-049": "evaluacion-11",
+  "2022-050": "evaluacion-13",
+  "2022-051": "evaluacion-07",
+  "2022-053": "evaluacion-13",
+  "2022-054": "evaluacion-10",
+  "2022-056": "evaluacion-08",
+  "2022-057": "evaluacion-07",
+  "2022-058": "evaluacion-09",
+  "2022-060": "evaluacion-12",
+  "2022-061": "evaluacion-11",
+  "2022-062": "evaluacion-18",
+  "2022-063": "evaluacion-18",
+  "2022-065": "evaluacion-14",
+  "2022-066": "evaluacion-14",
+  "2022-067": "evaluacion-17",
+  "2022-068": "evaluacion-17",
+  "2022-069": "evaluacion-18",
+  "2022-073": "evaluacion-16",
+  "2022-075": "evaluacion-13",
+  "2022-076": "evaluacion-12",
+  "2022-077": "evaluacion-13",
+  "2022-121": "evaluacion-17",
+  "2022-140": "evaluacion-06",
+  "2022-204": "evaluacion-03",
+  "2022-206": "evaluacion-07",
+  "2023-110": "evaluacion-18",
+  "2023-111": "evaluacion-07",
+  "2023-112": "evaluacion-07",
+  "2023-113": "evaluacion-12",
+  "2023-114": "evaluacion-06",
+  "2023-115": "evaluacion-04",
+  "2023-116": "evaluacion-10",
+  "2023-117": "evaluacion-14",
+  "2023-119": "evaluacion-16",
+  "2023-120": "evaluacion-09",
+  "2023-121": "evaluacion-07",
+  "2023-122": "evaluacion-08",
+  "2023-123": "evaluacion-05",
+  "2023-124": "evaluacion-03",
+  "2023-125": "evaluacion-11",
+  "2023-126": "evaluacion-12",
+  "2023-127": "evaluacion-07",
+  "2023-129": "evaluacion-03",
+  "2023-130": "evaluacion-13",
+  "2023-131": "evaluacion-10",
+  "2023-132": "evaluacion-02",
+  "2023-133": "evaluacion-03",
+  "2023-134": "evaluacion-10",
+  "2023-135": "evaluacion-09",
+  "2023-136": "evaluacion-09",
+  "2023-137": "evaluacion-11",
+  "2023-144": "evaluacion-16",
+  "2024-020": "evaluacion-07",
+  "2024-021": "evaluacion-18",
+  "2024-022": "evaluacion-03",
+  "2024-026": "evaluacion-13",
+  "2024-028": "evaluacion-13",
+  "2024-029": "evaluacion-17",
+  "2024-065": "evaluacion-18",
+  "2025-013": "evaluacion-05",
+  "2025-014": "evaluacion-18",
+  "2025-015": "evaluacion-16",
+  "2025-016": "evaluacion-06",
+  "2025-017": "evaluacion-18",
+  "2025-018": "evaluacion-12",
+  "2025-020": "evaluacion-14",
+  "2025-021": "evaluacion-07",
+  "2025-022": "evaluacion-18",
+  "2025-023": "evaluacion-18",
+  "2025-025": "evaluacion-05",
+  "2025-026": "evaluacion-16",
+  "2025-027": "evaluacion-12",
+  "2025-028": "evaluacion-15",
+  "2025-030": "evaluacion-18",
+  "2025-031": "evaluacion-13",
+  "2025-033": "evaluacion-14",
+  "2025-034": "evaluacion-06",
+  "2025-035": "evaluacion-06",
+  "2025-074": "evaluacion-03",
+  "2025-192": "evaluacion-16",
+  "2026-011": "evaluacion-03",
+  "2026-019": "evaluacion-05",
+  "2026-020": "evaluacion-03",
+  "2026-021": "evaluacion-05",
+  "2026-022": "evaluacion-17",
+  "2026-023": "evaluacion-14",
+  "2026-024": "evaluacion-12",
+  "2026-025": "evaluacion-18",
+  "2026-026": "evaluacion-18",
+  "2026-027": "evaluacion-12",
+  "2026-029": "evaluacion-09",
+  "2026-030": "evaluacion-17",
+  "2026-031": "evaluacion-18",
+  "2026-033": "evaluacion-16",
+  "2026-207": "evaluacion-18",
+  "2026-210": "evaluacion-03"
+ }
+}
