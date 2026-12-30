@@ -1,0 +1,1037 @@
+{
+ "asig": "evolutiva",
+ "temas": [
+  {
+   "id": "evolutiva-01",
+   "nombre": "Piaget",
+   "resumen": "Estadios, reacciones circulares y limitaciones del preoperatorio.",
+   "hechos": [
+    {
+     "texto": "Los esquemas son las estructuras que se organizan y reorganizan.",
+     "preguntas": [
+      "2011-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Heredamos dos funciones: organización y adaptación.",
+     "preguntas": [
+      "2014-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adaptación une asimilación y acomodación.",
+     "preguntas": [
+      "2011-214",
+      "2012-221",
+      "2025-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La asimilación encaja lo nuevo en lo que ya se tiene, como llamar «pájaro» a un avión.",
+     "preguntas": [
+      "2026-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acomodación cambia los esquemas para integrar lo nuevo.",
+     "preguntas": [
+      "2009-252",
+      "2013-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el período sensoriomotor se logra la permanencia del objeto.",
+     "preguntas": [
+      "2010-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen sitúa en ese período la noción de número.",
+     "preguntas": [
+      "2025-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reacción circular secundaria: repetir una acción sobre un objeto por su efecto, como agitar un sonajero.",
+     "preguntas": [
+      "2016-066",
+      "2024-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reacción circular terciaria: probar conductas nuevas para ver qué pasa, entre los 12 y los 18 meses.",
+     "preguntas": [
+      "2014-008",
+      "2023-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La función simbólica abre la etapa preoperacional; la imitación diferida es una señal.",
+     "preguntas": [
+      "2011-215",
+      "2012-218",
+      "2013-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El lenguaje marca el paso a la etapa preoperacional.",
+     "preguntas": [
+      "2012-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pensamiento preoperacional es egocéntrico: no adopta el punto de vista ajeno.",
+     "preguntas": [
+      "2011-251"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El razonamiento transductivo va de lo particular a lo particular.",
+     "preguntas": [
+      "2010-198",
+      "2012-254"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El artificialismo cree que las personas han hecho la naturaleza.",
+     "preguntas": [
+      "2014-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Animismo, realismo y finalismo son egocentrismo; la reversibilidad y la conservación, no.",
+     "preguntas": [
+      "2024-034",
+      "2025-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La comprensión de identidades es preoperacional.",
+     "preguntas": [
+      "2012-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las operaciones concretas se usan conceptos y se resuelven problemas de conservación.",
+     "preguntas": [
+      "2012-224",
+      "2022-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las operaciones formales permiten el razonamiento hipotético-deductivo.",
+     "preguntas": [
+      "2013-234",
+      "2015-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una crítica a Piaget es su falta de rigor experimental.",
+     "preguntas": [
+      "2011-217"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Edades",
+     "puntos": [
+      "Sensoriomotor: 0-2 años. Preoperacional: 2-7. Operaciones concretas: 7-11. Formales: desde los 11 o 12."
+     ]
+    },
+    {
+     "titulo": "Reacciones circulares",
+     "puntos": [
+      "Primarias: el propio cuerpo, 1-4 meses. Secundarias: los objetos, 4-8. Terciarias: experimentar, 12-18."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Llamar «pájaro» a un avión",
+     "r": "Asimilación"
+    },
+    {
+     "p": "Creer que el sol está vivo",
+     "r": "Animismo"
+    },
+    {
+     "p": "Creer que alguien hizo las montañas",
+     "r": "Artificialismo"
+    },
+    {
+     "p": "Logro central del sensoriomotor",
+     "r": "La permanencia del objeto"
+    },
+    {
+     "p": "Pensamiento de las operaciones formales",
+     "r": "Hipotético-deductivo"
+    },
+    {
+     "p": "Repetir para oír el sonajero",
+     "r": "Reacción circular secundaria"
+    }
+   ]
+  },
+  {
+   "id": "evolutiva-02",
+   "nombre": "Vygotski, lenguaje y mente",
+   "resumen": "Zona de desarrollo próximo, holofrases y teoría de la mente.",
+   "hechos": [
+    {
+     "texto": "La zona de desarrollo próximo es lo que el niño logra con ayuda y aún no solo.",
+     "preguntas": [
+      "2013-031",
+      "2015-023",
+      "2021-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El andamiaje es la ayuda temporal de un experto.",
+     "preguntas": [
+      "2017-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El lenguaje interno planifica y regula la conducta.",
+     "preguntas": [
+      "2024-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para Vygotski, pensamiento y lenguaje tienen orígenes separados y se unen a través del habla egocéntrica.",
+     "preguntas": [
+      "2026-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La holofrase es una palabra que vale por una frase.",
+     "preguntas": [
+      "2013-030",
+      "2015-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sobreextensión aplica una palabra a demasiados objetos.",
+     "preguntas": [
+      "2016-062",
+      "2023-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sobrerregularización aplica la regla a los irregulares, como «sabo».",
+     "preguntas": [
+      "2017-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La comunicación triádica aparece en el estadio de coordinación de personas y objetos.",
+     "preguntas": [
+      "2026-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Premack y Woodruff acuñaron «teoría de la mente».",
+     "preguntas": [
+      "2010-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La falsa creencia se entiende hacia los 4 o 5 años.",
+     "preguntas": [
+      "2009-242",
+      "2015-022",
+      "2025-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Comprender la intencionalidad es un precursor de la teoría de la mente.",
+     "preguntas": [
+      "2026-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La metacognición es evaluar y supervisar cómo se hace una tarea.",
+     "preguntas": [
+      "2023-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El juego funcional repite movimientos amplios.",
+     "preguntas": [
+      "2024-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Luquet: en el realismo frustrado falla el control motor, la atención y la síntesis.",
+     "preguntas": [
+      "2026-043"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Autores",
+     "puntos": [
+      "Andamiaje: Wood, Bruner y Ross. Falsa creencia: tarea de Wimmer y Perner, y de Sally y Ana."
+     ]
+    },
+    {
+     "titulo": "Fases del dibujo de Luquet",
+     "puntos": [
+      "Realismo fortuito, frustrado, intelectual y visual."
+     ]
+    },
+    {
+     "titulo": "Lenguaje temprano",
+     "puntos": [
+      "Balbuceo: 6 meses. Primeras palabras: 12 meses. Frases de dos palabras: 18-24 meses."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "«Aba» para decir «quiero agua»",
+     "r": "Holofrase"
+    },
+    {
+     "p": "«Se ha rompido»",
+     "r": "Sobrerregularización"
+    },
+    {
+     "p": "Llamar «coche» a todo vehículo",
+     "r": "Sobreextensión"
+    },
+    {
+     "p": "Edad de la falsa creencia",
+     "r": "4 o 5 años"
+    },
+    {
+     "p": "Autores de «andamiaje»",
+     "r": "Wood, Bruner y Ross"
+    },
+    {
+     "p": "Distancia entre lo que hago solo y con ayuda",
+     "r": "Zona de desarrollo próximo"
+    }
+   ]
+  },
+  {
+   "id": "evolutiva-03",
+   "nombre": "Apego y desarrollo emocional",
+   "resumen": "Bowlby, Ainsworth y primeras emociones.",
+   "hechos": [
+    {
+     "texto": "La teoría del apego más aceptada es la de Bowlby.",
+     "preguntas": [
+      "2011-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El apego se relaciona con el troquelado de la etología.",
+     "preguntas": [
+      "2014-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La situación extraña de Ainsworth evalúa la calidad del apego.",
+     "preguntas": [
+      "2013-235",
+      "2021-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El apego seguro es el más frecuente.",
+     "preguntas": [
+      "2014-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El apego evitativo, de tipo A, no llora, explora y no busca contacto al reencuentro.",
+     "preguntas": [
+      "2009-238",
+      "2023-018",
+      "2024-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El niño evitativo se frustra con la madre y elude su proximidad.",
+     "preguntas": [
+      "2011-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la segunda fase, hasta los 6 o 7 meses, prefiere a sus cuidadores, pero acepta a los extraños.",
+     "preguntas": [
+      "2009-237"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la tercera fase mantiene la proximidad y rechaza a los extraños.",
+     "preguntas": [
+      "2026-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Referencia social: mirar al cuidador ante algo ambiguo.",
+     "preguntas": [
+      "2022-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cara inmóvil de Tronick mide la regulación mutua.",
+     "preguntas": [
+      "2024-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según Field, los bebés responden más cuando la madre los imita.",
+     "preguntas": [
+      "2026-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El primer aprendizaje es emocional.",
+     "preguntas": [
+      "2012-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tristeza y el enfado aparecen en la cara a los 3-4 meses.",
+     "preguntas": [
+      "2009-240"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Desde los 5-6 meses se reconocen las expresiones de emoción.",
+     "preguntas": [
+      "2011-252"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Watson propuso tres emociones básicas al nacer: amor, ira y miedo.",
+     "preguntas": [
+      "2012-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El miedo a las relaciones sociales no baja en la adolescencia.",
+     "preguntas": [
+      "2013-207"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de apego",
+     "puntos": [
+      "A: evitativo. B: seguro. C: ambivalente o resistente. D: desorganizado, descrito por Main."
+     ]
+    },
+    {
+     "titulo": "Al reencuentro",
+     "puntos": [
+      "Seguro: se calma. Ambivalente: busca y rechaza a la vez. Desorganizado: conductas contradictorias."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Tipo de apego B",
+     "r": "Seguro"
+    },
+    {
+     "p": "Tipo de apego A",
+     "r": "Evitativo"
+    },
+    {
+     "p": "Autora de la situación extraña",
+     "r": "Ainsworth"
+    },
+    {
+     "p": "Autora del apego desorganizado",
+     "r": "Main"
+    },
+    {
+     "p": "Paradigma de Tronick",
+     "r": "La cara inmóvil"
+    },
+    {
+     "p": "Mirar a la madre ante algo dudoso",
+     "r": "Referencia social"
+    }
+   ]
+  },
+  {
+   "id": "evolutiva-04",
+   "nombre": "Reflejos, primer desarrollo y género",
+   "resumen": "Moro, Babinski, búsqueda, esfínteres e identidad de género.",
+   "hechos": [
+    {
+     "texto": "El reflejo de Moro aparece ante un ruido fuerte o una caída: extiende brazos, piernas y dedos.",
+     "preguntas": [
+      "2009-255",
+      "2011-213",
+      "2022-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reflejo de Babinski abre los dedos del pie en abanico al tocar la planta.",
+     "preguntas": [
+      "2009-241",
+      "2012-222",
+      "2024-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reflejo de búsqueda gira la cabeza cuando se roza la mejilla.",
+     "preguntas": [
+      "2017-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vista es el sentido menos maduro al nacer.",
+     "preguntas": [
+      "2016-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El orden habitual es continencia fecal nocturna, fecal diurna, urinaria diurna y urinaria nocturna.",
+     "preguntas": [
+      "2021-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mielinización va por zonas y a brotes.",
+     "preguntas": [
+      "2025-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La identidad de género se desarrolla entre los 2 y los 4 años.",
+     "preguntas": [
+      "2015-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los esquemas de género organizan lo que cada cultura considera apropiado.",
+     "preguntas": [
+      "2025-041"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Kohlberg y el género",
+     "puntos": [
+      "Identidad, estabilidad y constancia de género."
+     ]
+    },
+    {
+     "titulo": "Otros reflejos",
+     "puntos": [
+      "Prensión palmar, succión, marcha automática y tónico del cuello."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Reflejo ante un ruido repentino",
+     "r": "Moro"
+    },
+    {
+     "p": "Dedos del pie en abanico",
+     "r": "Babinski"
+    },
+    {
+     "p": "Última continencia que se logra",
+     "r": "La urinaria nocturna"
+    },
+    {
+     "p": "Autora de los esquemas de género",
+     "r": "Bem"
+    },
+    {
+     "p": "Sentido menos maduro al nacer",
+     "r": "La vista"
+    }
+   ]
+  },
+  {
+   "id": "evolutiva-05",
+   "nombre": "Desarrollo moral y adolescencia",
+   "resumen": "Kohlberg, Marcia, Elkind y Coleman.",
+   "hechos": [
+    {
+     "texto": "El nivel preconvencional obedece por premio o castigo.",
+     "preguntas": [
+      "2009-239",
+      "2016-063",
+      "2022-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el estadio 3 se juzga por la intención y se busca la aprobación de los demás.",
+     "preguntas": [
+      "2026-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estadio 5 ve las normas como acuerdos flexibles; es posconvencional.",
+     "preguntas": [
+      "2010-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El nivel posconvencional sigue principios éticos universales.",
+     "preguntas": [
+      "2023-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Audiencia imaginaria: creer que todos te miran.",
+     "preguntas": [
+      "2015-021",
+      "2025-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fábula personal: creerse único y especial.",
+     "preguntas": [
+      "2016-065",
+      "2021-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Difusión de identidad: sin crisis ni compromiso.",
+     "preguntas": [
+      "2017-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Moratoria: en crisis, buscando un compromiso.",
+     "preguntas": [
+      "2025-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la teoría focal de Coleman, cada foco es una relación o tema, no una dimensión de la identidad.",
+     "preguntas": [
+      "2026-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La autoestima baja al empezar la escuela y al entrar en la adolescencia.",
+     "preguntas": [
+      "2009-164",
+      "2011-007"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estados de identidad de Marcia",
+     "puntos": [
+      "Difusión: sin crisis ni compromiso. Hipoteca: compromiso sin crisis. Moratoria: crisis sin compromiso. Logro: las dos cosas."
+     ]
+    },
+    {
+     "titulo": "Estadios de Kohlberg",
+     "puntos": [
+      "1, castigo. 2, interés propio. 3, buena persona. 4, ley y orden. 5, contrato social. 6, principios universales."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "«No robo porque me pueden pillar»",
+     "r": "Preconvencional"
+    },
+    {
+     "p": "Compromiso sin haber pasado una crisis",
+     "r": "Identidad hipotecada"
+    },
+    {
+     "p": "Crisis sin compromiso",
+     "r": "Moratoria"
+    },
+    {
+     "p": "«A nadie le ha pasado algo así»",
+     "r": "Fábula personal"
+    },
+    {
+     "p": "«Todos se fijan en mi grano»",
+     "r": "Audiencia imaginaria"
+    },
+    {
+     "p": "Autor de la audiencia imaginaria",
+     "r": "Elkind"
+    }
+   ]
+  },
+  {
+   "id": "evolutiva-06",
+   "nombre": "Erikson, ciclo vital y métodos",
+   "resumen": "Ocho crisis, vejez y diseños.",
+   "hechos": [
+    {
+     "texto": "Erikson estudia el desarrollo psicosocial.",
+     "preguntas": [
+      "2011-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De los 2 a los 3 años: autonomía frente a vergüenza y duda.",
+     "preguntas": [
+      "2009-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre los 4 y los 5 años: iniciativa frente a culpa.",
+     "preguntas": [
+      "2010-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al empezar la edad adulta: intimidad frente a aislamiento.",
+     "preguntas": [
+      "2012-253",
+      "2023-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la vejez: integridad frente a desesperación; se revisa la vida.",
+     "preguntas": [
+      "2017-222",
+      "2021-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pensamiento posformal integra elementos contradictorios.",
+     "preguntas": [
+      "2021-022",
+      "2022-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Baltes: selección, optimización y compensación.",
+     "preguntas": [
+      "2022-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La edad psicológica es la capacidad de adaptarse al ambiente.",
+     "preguntas": [
+      "2009-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las influencias normativas de la edad pesan más en la infancia.",
+     "preguntas": [
+      "2013-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una leucemia a los 5 años es un suceso no normativo.",
+     "preguntas": [
+      "2010-256"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de Bronfenbrenner es contextual.",
+     "preguntas": [
+      "2010-251"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las teorías sociobiológicas ven mecanismos de adaptación que interactúan con el ambiente.",
+     "preguntas": [
+      "2025-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen atribuye a Lamarck la idea de que el ambiente impone desafíos.",
+     "preguntas": [
+      "2012-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diseño longitudinal muestra el cambio dentro de cada persona.",
+     "preguntas": [
+      "2009-236"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El yo empieza a desarrollarse poco después de nacer, según Freud.",
+     "preguntas": [
+      "2011-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La negación suele ser la primera reacción ante la muerte, según Kübler-Ross.",
+     "preguntas": [
+      "2015-217"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ocho crisis de Erikson",
+     "puntos": [
+      "Confianza, autonomía, iniciativa, laboriosidad, identidad, intimidad, generatividad e integridad."
+     ]
+    },
+    {
+     "titulo": "Bronfenbrenner",
+     "puntos": [
+      "Cinco sistemas: microsistema (familia, escuela), mesosistema, exosistema (trabajo de los padres), macrosistema y cronosistema."
+     ]
+    },
+    {
+     "titulo": "Diseños",
+     "puntos": [
+      "Longitudinal: mismas personas. Transversal: distintas edades a la vez; confunde edad y cohorte. Secuencial: combina los dos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Crisis de la adolescencia",
+     "r": "Identidad frente a confusión"
+    },
+    {
+     "p": "Crisis de la edad adulta media",
+     "r": "Generatividad frente a estancamiento"
+    },
+    {
+     "p": "Crisis de la vejez",
+     "r": "Integridad frente a desesperación"
+    },
+    {
+     "p": "Tres procesos de Baltes",
+     "r": "Selección, optimización y compensación"
+    },
+    {
+     "p": "Trabajo de los padres en Bronfenbrenner",
+     "r": "Exosistema"
+    },
+    {
+     "p": "Defecto del diseño transversal",
+     "r": "Confunde edad y cohorte"
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2009-164": "evolutiva-05",
+  "2009-175": "evolutiva-06",
+  "2009-235": "evolutiva-06",
+  "2009-236": "evolutiva-06",
+  "2009-237": "evolutiva-03",
+  "2009-238": "evolutiva-03",
+  "2009-239": "evolutiva-05",
+  "2009-240": "evolutiva-03",
+  "2009-241": "evolutiva-04",
+  "2009-242": "evolutiva-02",
+  "2009-252": "evolutiva-01",
+  "2009-255": "evolutiva-04",
+  "2010-197": "evolutiva-05",
+  "2010-198": "evolutiva-01",
+  "2010-201": "evolutiva-06",
+  "2010-203": "evolutiva-01",
+  "2010-204": "evolutiva-02",
+  "2010-251": "evolutiva-06",
+  "2010-256": "evolutiva-06",
+  "2011-006": "evolutiva-03",
+  "2011-007": "evolutiva-05",
+  "2011-211": "evolutiva-06",
+  "2011-212": "evolutiva-06",
+  "2011-213": "evolutiva-04",
+  "2011-214": "evolutiva-01",
+  "2011-215": "evolutiva-01",
+  "2011-216": "evolutiva-01",
+  "2011-217": "evolutiva-01",
+  "2011-218": "evolutiva-03",
+  "2011-251": "evolutiva-01",
+  "2011-252": "evolutiva-03",
+  "2012-003": "evolutiva-03",
+  "2012-182": "evolutiva-06",
+  "2012-218": "evolutiva-01",
+  "2012-219": "evolutiva-01",
+  "2012-220": "evolutiva-03",
+  "2012-221": "evolutiva-01",
+  "2012-222": "evolutiva-04",
+  "2012-223": "evolutiva-01",
+  "2012-224": "evolutiva-01",
+  "2012-253": "evolutiva-06",
+  "2012-254": "evolutiva-01",
+  "2013-030": "evolutiva-02",
+  "2013-031": "evolutiva-02",
+  "2013-032": "evolutiva-06",
+  "2013-033": "evolutiva-01",
+  "2013-034": "evolutiva-01",
+  "2013-207": "evolutiva-03",
+  "2013-234": "evolutiva-01",
+  "2013-235": "evolutiva-03",
+  "2014-008": "evolutiva-01",
+  "2014-009": "evolutiva-01",
+  "2014-010": "evolutiva-03",
+  "2014-011": "evolutiva-01",
+  "2014-227": "evolutiva-03",
+  "2015-020": "evolutiva-01",
+  "2015-021": "evolutiva-05",
+  "2015-022": "evolutiva-02",
+  "2015-023": "evolutiva-02",
+  "2015-024": "evolutiva-02",
+  "2015-100": "evolutiva-04",
+  "2015-217": "evolutiva-06",
+  "2016-062": "evolutiva-02",
+  "2016-063": "evolutiva-05",
+  "2016-064": "evolutiva-04",
+  "2016-065": "evolutiva-05",
+  "2016-066": "evolutiva-01",
+  "2017-222": "evolutiva-06",
+  "2017-223": "evolutiva-02",
+  "2017-224": "evolutiva-04",
+  "2017-225": "evolutiva-05",
+  "2017-226": "evolutiva-02",
+  "2021-020": "evolutiva-02",
+  "2021-021": "evolutiva-03",
+  "2021-022": "evolutiva-06",
+  "2021-023": "evolutiva-06",
+  "2021-045": "evolutiva-04",
+  "2021-178": "evolutiva-05",
+  "2022-023": "evolutiva-04",
+  "2022-024": "evolutiva-03",
+  "2022-025": "evolutiva-05",
+  "2022-026": "evolutiva-01",
+  "2022-027": "evolutiva-06",
+  "2022-028": "evolutiva-06",
+  "2023-015": "evolutiva-02",
+  "2023-016": "evolutiva-01",
+  "2023-017": "evolutiva-02",
+  "2023-018": "evolutiva-03",
+  "2023-020": "evolutiva-06",
+  "2023-021": "evolutiva-05",
+  "2024-033": "evolutiva-01",
+  "2024-034": "evolutiva-01",
+  "2024-035": "evolutiva-04",
+  "2024-036": "evolutiva-02",
+  "2024-037": "evolutiva-03",
+  "2024-038": "evolutiva-03",
+  "2024-039": "evolutiva-02",
+  "2025-004": "evolutiva-05",
+  "2025-036": "evolutiva-01",
+  "2025-037": "evolutiva-02",
+  "2025-038": "evolutiva-01",
+  "2025-039": "evolutiva-06",
+  "2025-040": "evolutiva-01",
+  "2025-041": "evolutiva-04",
+  "2025-057": "evolutiva-04",
+  "2025-206": "evolutiva-05",
+  "2026-041": "evolutiva-02",
+  "2026-042": "evolutiva-02",
+  "2026-043": "evolutiva-02",
+  "2026-044": "evolutiva-05",
+  "2026-045": "evolutiva-03",
+  "2026-046": "evolutiva-03",
+  "2026-047": "evolutiva-01",
+  "2026-048": "evolutiva-02",
+  "2026-209": "evolutiva-05"
+ }
+}

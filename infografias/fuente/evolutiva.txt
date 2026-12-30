@@ -1,0 +1,50 @@
+@evolutiva-01|Estadio|Logro o límite|Ejemplo
+a1=Sensoriomotor; a2=Preoperacional; a3=Operaciones concretas; a4=Operaciones formales
+b1=Permanencia del objeto; b2=Reacción secundaria; b3=Reacción terciaria; b4=Función simbólica; b5=Egocentrismo; b6=Conservación; b7=Hipotético-deductivo
+c1=Agitar el sonajero; c2=Probar qué pasa; c3=Imitación diferida; c4=Artificialismo; c5=Animismo; c6=Reversibilidad
+a1>b1 logra la 6; a1>b2 incluye la 8; a1>b3 incluye la 9; a2>b4 empieza con la 10; a2>b5 está limitado por el 12; a3>b6 resuelven la 17; a4>b7 logran el 18; b2>c1 por ejemplo, 8; b3>c2 consiste en 9; b4>c3 se ve en la 10; b5>c4 incluye el 14; b5>c5 incluye el 15; b6>c6 usa la 17
+T Estadio|Edad
+r Sensoriomotor|0-2 años|20
+r Preoperacional|2-7 años|20
+r Operaciones concretas|7-11 años|20
+@evolutiva-02|Área|Concepto|Detalle
+a1=Vygotski; a2=Lenguaje; a3=Teoría de la mente; a4=Dibujo y juego
+b1=Zona de desarrollo próximo; b2=Lenguaje interno; b3=Holofrase; b4=Sobreextensión; b5=Sobrerregularización; b6=Falsa creencia; b7=Realismo frustrado
+c1=Andamiaje; c2=Regula la conducta; c3=Una palabra, una frase; c4=Demasiados objetos; c5=Regla en irregulares; c6=Hacia los 4 o 5 años; c7=Falla la síntesis
+a1>b1 propuso la 1; a1>b2 estudió el 3; a2>b3 pasa por la 5; a2>b4 muestra la 6; a2>b5 muestra la 7; a3>b6 se mide con la 10; a4>b7 pasa por el 14; b1>c1 se trabaja con el 2; b2>c2 porque 3; b3>c3 vale 5; b4>c4 abarca 6; b5>c5 aplica la 7; b6>c6 se logra 10; b7>c7 porque 14
+T Error|Ejemplo
+r Sobrerregularización|«Sabo»|7
+r Sobreextensión|«Coche» para todo vehículo|6
+@evolutiva-03|Autor|Concepto|Rasgo
+a1=Bowlby; a2=Ainsworth; a3=Tronick; a4=Watson; a5=Main
+b1=Fases del apego; b2=Situación extraña; b3=Cara inmóvil; b4=Emociones innatas; b5=Desorganizado
+c1=Troquelado; c2=Seguro: el más frecuente; c3=Evitativo: no busca contacto; c4=Regulación mutua; c5=Amor, ira y miedo; c6=Conductas contradictorias; c7=Rechaza a extraños
+a1>b1 describió las 7,8; a2>b2 creó la 3; a3>b3 creó la 10; a4>b4 propuso las 15; a5>b5 describió el 17; b1>c1 se inspiran en el 2; b1>c7 en la tercera 8; b2>c2 detecta el 4; b2>c3 detecta el 5; b3>c4 mide la 10; b4>c5 son 15; b5>c6 muestra 18
+T Tipo|Al reencuentro
+r Seguro|Se calma|18
+r Evitativo|No busca contacto|5
+r Ambivalente|Busca y rechaza|18
+@evolutiva-04|Área|Hito|Detalle
+a1=Reflejos; a2=Sentidos; a3=Esfínteres; a4=Género; a5=Cerebro
+b1=Moro; b2=Babinski; b3=Búsqueda; b4=Vista; b5=Fecal nocturna; b6=Identidad de género; b7=Mielinización
+c1=Ruido o caída; c2=Dedos en abanico; c3=Roce en la mejilla; c4=La menos madura; c5=La primera continencia; c6=Entre los 2 y los 4 años; c7=Por zonas y a brotes
+a1>b1 incluyen el de 1; a1>b2 incluyen el de 2; a1>b3 incluyen el de 3; a2>b4 incluyen la 4; a3>b5 empiezan por la 5; a4>b6 empieza por la 7; a5>b7 madura con la 6; b1>c1 aparece ante 1; b2>c2 pone los 2; b3>c3 aparece con un 3; b4>c4 es 4; b5>c5 es 5; b6>c6 aparece 7; b7>c7 avanza 6
+T Continencia|Orden
+r Fecal nocturna|Primera|5
+r Urinaria nocturna|Última|5
+@evolutiva-05|Autor|Concepto|Rasgo
+a1=Kohlberg; a2=Marcia; a3=Elkind
+b1=Preconvencional; b2=Convencional; b3=Posconvencional; b4=Difusión; b5=Moratoria; b6=Audiencia imaginaria; b7=Fábula personal
+c1=Premio o castigo; c2=Aprobación de otros; c3=Principios universales; c4=Sin crisis ni compromiso; c5=Crisis sin compromiso; c6=Todos me miran; c7=Soy único
+a1>b1 empieza en el 1; a1>b2 sigue en 12,2; a1>b3 acaba en el 4; a2>b4 describe la 7; a2>b5 describe la 8; a3>b6 describe la 5; a3>b7 describe la 6; b1>c1 obedece por 1; b2>c2 busca la 2; b3>c3 sigue 4; b4>c4 está 7; b5>c5 está en 11; b6>c6 cree que 5; b7>c7 cree que 6
+T Estado de Marcia|Crisis y compromiso
+r Hipoteca|Solo compromiso|11
+r Logro|Las dos cosas|11
+@evolutiva-06|Marco|Concepto|Detalle
+a1=Erikson; a2=Baltes; a3=Bronfenbrenner; a4=Métodos
+b1=Autonomía; b2=Iniciativa; b3=Intimidad; b4=Integridad; b5=Optimización; b6=Sucesos no normativos; b7=Modelo contextual; b8=Longitudinal
+c1=De los 2 a los 3 años; c2=De los 4 a los 5 años; c3=Inicio de la edad adulta; c4=Vejez; c5=Selección y compensación; c6=Enfermedad infantil; c7=Cinco sistemas; c8=Cambio individual
+a1>b1 sitúa la 2; a1>b2 sitúa la 3; a1>b3 sitúa la 4; a1>b4 sitúa la 5; a2>b5 propone la 7; a2>b6 estudia los 10; a3>b7 propone un 11; a4>b8 incluyen el 14; b1>c1 aparece 2; b2>c2 aparece 3; b3>c3 aparece al 4; b4>c4 aparece en la 5; b5>c5 se une a 7; b6>c6 por ejemplo, 10; b7>c7 distingue 18; b8>c8 muestra el 14
+T Sistema|Ejemplo
+r Microsistema|Familia y escuela|18
+r Exosistema|Trabajo de los padres|18
